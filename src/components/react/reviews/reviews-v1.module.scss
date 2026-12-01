@@ -214,11 +214,10 @@
 
             /*
                 display               : grid;
-                grid-template-rows    : repeat( 2, auto );
+                grid-template-rows    : auto;
                 grid-template-columns : 1fr 1fr 1fr;
-                grid-gap              : 12.0rem 12.0rem;
-                grid-template-areas   : "div1 div2 div3"
-                                        "div4 .    .   ";
+                grid-gap              : 0 12.0rem;
+                grid-template-areas   : "div1 div2 div3";
 
                 @media all and ( max-width : $bp-1728 ) {
 
@@ -226,7 +225,7 @@
                     grid-template-columns : 1fr 1fr;
                     grid-gap              : 12.0rem 12.0rem;
                     grid-template-areas   : "div1 div2"
-                                            "div3 div4";
+                                            "div3    .";
         
                 } // end of container > div1 > div3 > bp-1728
 
@@ -237,60 +236,33 @@
                     grid-gap              : 12.0rem 0;
                     grid-template-areas   : "div1"
                                             "div2"
-                                            "div3"
-                                            "div4";
-        
-                } // end of container > div1 > div3 > bp-1280
-            */
-
-            /*
-                display               : grid;
-                grid-template-rows    : auto;
-                grid-template-columns : 1fr 1fr;
-                grid-gap              : 12.0rem 12.0rem;
-                grid-template-areas   : "div1 div2";
-
-                @media all and ( max-width : $bp-1728 ) {
-
-                    grid-template-rows    : auto;
-                    grid-template-columns : 1fr 1fr;
-                    grid-gap              : 12.0rem 12.0rem;
-                    grid-template-areas   : "div1 div2";
-        
-                } // end of container > div1 > div3 > bp-1728
-
-                @media all and ( max-width : $bp-1280 ) {
-
-                    grid-template-rows    : repeat( 2, auto );
-                    grid-template-columns : 1fr;
-                    grid-gap              : 12.0rem 0;
-                    grid-template-areas   : "div1"
-                                            "div2";
+                                            "div3"";
         
                 } // end of container > div1 > div3 > bp-1280
             */
 
             display               : grid;
             grid-template-rows    : auto;
-            grid-template-columns : 1fr;
-            grid-gap              : 0 0;
-            grid-template-areas   : "div1";
+            grid-template-columns : 1fr 1fr;
+            grid-gap              : 12.0rem 12.0rem;
+            grid-template-areas   : "div1 div2";
 
             @media all and ( max-width : $bp-1728 ) {
 
                 grid-template-rows    : auto;
-                grid-template-columns : 1fr;
-                grid-gap              : 0 0;
-                grid-template-areas   : "div1";
+                grid-template-columns : 1fr 1fr;
+                grid-gap              : 12.0rem 12.0rem;
+                grid-template-areas   : "div1 div2";
     
             } // end of container > div1 > div3 > bp-1728
 
             @media all and ( max-width : $bp-1280 ) {
 
-                grid-template-rows    : auto;
+                grid-template-rows    : repeat( 2, auto );
                 grid-template-columns : 1fr;
-                grid-gap              : 0 0;
-                grid-template-areas   : "div1";
+                grid-gap              : 12.0rem 0;
+                grid-template-areas   : "div1"
+                                        "div2";
     
             } // end of container > div1 > div3 > bp-1280
 
@@ -501,6 +473,201 @@
 
                 // children
                 display               : grid;
+                grid-template-rows    : min-content min-content auto;
+                grid-template-columns : auto 1fr;
+                align-items           : center;
+                justify-items         : start;
+                grid-gap              : 3.0rem 2.0rem;
+                grid-template-areas   : "span1 div2"
+                                        "div3  div3"
+                                        "p4     p4";
+
+                margin : 0;
+
+                // ==============================
+                // create a card
+                // ==============================
+
+                padding : 6.0rem;
+
+                border-radius : 6px;
+
+                // background : var( --yellow-120 );
+                // background : var( --green-07 );
+                background : var( --blue-61-1 );
+
+                // ==============================
+                // end of create a card
+                // ==============================
+
+                opacity: 0; // needed for the opacity and slide in animation
+
+                @media all and ( max-width : 400px ) {
+
+                    display               : grid;
+                    grid-template-rows    : min-content min-content auto auto;
+                    grid-template-columns : 1fr;
+                    align-items           : center;
+                    justify-items         : start;
+                    grid-gap              : 2.0rem 0;
+                    grid-template-areas   : "span1"
+                                            "div2"
+                                            "div3"
+                                            "p4";
+        
+                } // end of container > div1 > div3 > div1 > 400px
+
+                // ==============================
+                // container > div 1 > div 3 > div 2 > span 1
+                // ==============================
+
+                > span:nth-child( 1 ) {
+
+                    // parent
+                    grid-area : span1;
+
+                    @include h4-light-title;
+
+                    padding : 2.2rem;
+
+                    border-radius: 50%;
+
+                    color       : var( --gray-870 );
+                    line-height : 1.3; // visual preference and needed for when the
+                    // h1 splits into 2 lines
+
+                    background-color: var( --yellow-20 );
+
+                } // end of container > div1 > div3 > div2 > span
+
+                // ==============================
+                // container > div 1 > div 3 > div 2 > div 2
+                // ==============================
+
+                > div:nth-child( 2 ) {
+
+                    // parent
+                    grid-area : div2;
+
+                    // ==============================
+                    // container > div 1 > div 3 > div 2 > div 2 > h3
+                    // ==============================
+
+                    > h3 {
+
+                        @include h4-dark-title;
+
+                        padding : 0 0 0.5rem 0;
+
+                        line-height : 1.3; // visual preference and needed for when the
+                        // h1 splits into 2 lines
+
+                    } // end of container > div1 > div3 > div2 > div2 > h3
+        
+                    // ==============================
+                    // container > div 1 > div 3 > div 2 > div 2 > p
+                    // ==============================
+
+                    > p {
+
+                        @include text-base-dark;
+
+                    } // end of container > div1 > div3 > div2 > div2 > p
+
+                } // end of container > div1 > div3 > div2 > div2
+
+                // ==============================
+                // container > div 1 > div 3 > div 2 > div 3
+                // ==============================
+
+                > div:nth-child( 3 ) {
+
+                    // parent
+                    grid-area : div3;
+
+                    position : relative; // needed for ::before below
+                    height   : 3.2rem; // need to give the div a height that matches the
+                    // height of the star in ::before below
+
+                    > span {
+
+                        font-size : 2.0rem; // increase the default font size for the
+                        // generated content
+                        // color     : var( --orange-50 ); // give the generated content a color
+                        color     : var( --green-290 ); // give the generated content a color
+                        // color     : var( --coral ); // give the generated content a color
+
+                    } // end of container > div1 > div3 > div2 > div3 > span
+
+                    > span::before {
+
+                        content  : '\002605'; // css star unicode
+                        position : absolute;
+                        left     : 0;
+                        top      : 0;
+    
+                    } // end of container > div1 > div3 > div2 > div3 > span:before
+
+                    // ==============================
+                    // remember, the right margin needs to match the width of the
+                    // star when the font-size is 2.0rem
+                    // ==============================
+
+                    > span:nth-child( 2 )::before {
+
+                        margin : 0 0 0 2.0rem; // needed so we can place multiple stars
+                        // next to each other in a row
+    
+                    } // end of container > div1 > div3 > div2 > div3 > span:nth-child( 2 )::before
+
+                    > span:nth-child( 3 )::before {
+
+                        margin : 0 0 0 4.0rem; // needed so we can place multiple stars
+                        // next to each other in a row
+    
+                    } // end of container > div1 > div3 > div2 > div3 > span:nth-child( 3 )::before
+
+                    > span:nth-child( 4 )::before {
+
+                        margin : 0 0 0 6.0rem; // needed so we can place multiple stars
+                        // next to each other in a row
+    
+                    } // end of container > div1 > div3 > div2 > div3 > span:nth-child( 4 )::before
+
+                    > span:nth-child( 5 )::before {
+
+                        margin : 0 0 0 8.0rem; // needed so we can place multiple stars
+                        // next to each other in a row
+    
+                    } // end of container > div1 > div3 > div2 > div3 > span:nth-child( 5 )::before
+
+                } // end of container > div1 > div3 > div2 > div3
+
+                // ==============================
+                // container > div 1 > div 3 > div 2 > p 4
+                // ==============================
+
+                > p:nth-child( 4 ) {
+
+                    // parent
+                    grid-area : p4;
+
+
+                } // end of container > div1 > div3 > div2 > p4
+
+            } // end of container > div1 > div3 > div2
+
+            // ==============================
+            // container > div 1 ( wrapper div ) > div 3 ( wrapper div for badges ) > div 3
+            // ==============================
+
+            > div:nth-child( 3 ) {
+
+                // parent
+                grid-area : div3;
+
+                // children
+                display               : grid;
 
                 display               : none;
 
@@ -523,8 +690,9 @@
 
                 border-radius : 6px;
 
-                background : var( --yellow-120 );
-                background : var( --green-07 );
+                // background : var( --yellow-120 );
+                // background : var( --green-07 );
+                background : var( --blue-61-1 );
 
                 // ==============================
                 // end of create a card

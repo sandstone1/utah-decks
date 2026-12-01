@@ -49,7 +49,7 @@ export default function ReviewsComponent() {
     const p2Ref      = useRef( null );
     const badge1Ref  = useRef( null );
     const badge2Ref  = useRef( null );
-    // const badge3Ref  = useRef( null );
+    const badge3Ref  = useRef( null );
 
     // ==============================
     // useSession();
@@ -297,7 +297,7 @@ export default function ReviewsComponent() {
                                     }
 
                                 ); // end of badge1Ref.current.animate()
-/*
+
                                 // ==============================
                                 // badge 2
                                 // ==============================
@@ -320,7 +320,7 @@ export default function ReviewsComponent() {
 
                                         duration   : 400,
                                         easing     : "ease-out",
-                                        delay      : 600,
+                                        delay      : 300,
                                         iterations : 1, // this is the default but leave for reference purposes
                                         fill       : "forwards" // this lets the " element retain the style values
                                         // from the last keyframe when the animation ends "
@@ -328,7 +328,7 @@ export default function ReviewsComponent() {
                                     }
 
                                 ); // end of badge2Ref.current.animate()
-
+/*
                                 // ==============================
                                 // badge 3
                                 // ==============================
@@ -351,7 +351,7 @@ export default function ReviewsComponent() {
 
                                         duration   : 400,
                                         easing     : "ease-out",
-                                        delay      : 800,
+                                        delay      : 400,
                                         iterations : 1, // this is the default but leave for reference purposes
                                         fill       : "forwards" // this lets the " element retain the style values
                                         // from the last keyframe when the animation ends "
@@ -464,7 +464,7 @@ export default function ReviewsComponent() {
                                     }
 
                                 ); // end of badge1Ref.current.animate()
-/*
+
                                 // ==============================
                                 // badge 2
                                 // ==============================
@@ -487,7 +487,7 @@ export default function ReviewsComponent() {
 
                                         duration   : 400,
                                         easing     : "ease-out",
-                                        delay      : 0,
+                                        delay      : 300,
                                         iterations : 1, // this is the default but leave for reference purposes
                                         fill       : "forwards" // this lets the " element retain the style values
                                         // from the last keyframe when the animation ends "
@@ -495,7 +495,7 @@ export default function ReviewsComponent() {
                                     }
 
                                 ); // end of badge2Ref.current.animate()
-
+/*
                                 // ==============================
                                 // badge 3
                                 // ==============================
@@ -518,7 +518,7 @@ export default function ReviewsComponent() {
 
                                         duration   : 400,
                                         easing     : "ease-out",
-                                        delay      : 0,
+                                        delay      : 400,
                                         iterations : 1, // this is the default but leave for reference purposes
                                         fill       : "forwards" // this lets the " element retain the style values
                                         // from the last keyframe when the animation ends "
@@ -618,7 +618,7 @@ export default function ReviewsComponent() {
                     {
                         /*
                             // ==============================
-                            // container > div 1 > div 2 > div 1 ( badge 1 )
+                            // container > div 1 > div 3 > div 1 ( badge 1 )
                             // ==============================
                         */
                     }
@@ -660,7 +660,7 @@ export default function ReviewsComponent() {
                     {
                         /*
                             // ==============================
-                            // container > div 1 > div 2 > div 2 ( badge 2 )
+                            // container > div 1 > div 3 > div 2 ( badge 2 )
                             // ==============================
                         */
                     }
@@ -668,11 +668,56 @@ export default function ReviewsComponent() {
                         ref={ badge2Ref }
                     >
 
-                        <span>MM</span>
+                        <span>CL</span>
 
                         <div>
                         
-                            <h3>Matt M.</h3>
+                            <h3>Cassandra L.</h3>
+
+                            <p>Verified Google Review</p>
+
+                        </div>
+
+                        <div>
+
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+
+                        </div>
+
+                        <p>We hired Utah Decks and Pergolas to build our deck, and we
+                        couldn&apos;t be happier with the result. Jordan&apos;s designs
+                        are unique, and his attention to detail and precision are
+                        unmatched. Every element was thoughtfully planned and executed.
+                        We also had them fix our kitchen remodel, which another company
+                        had done poorly. Jordan and his team took care of the problems
+                        and made it right. His entire crew was friendly and respectful
+                        from start to finish. They treated our home with care and were
+                        a pleasure to have around. I highly recommend Utah Decks and
+                        Pergolas to anyone looking for quality craftsmanship and a
+                        team you can trust.</p>
+
+                    </div>
+
+                    {
+                        /*
+                            // ==============================
+                            // container > div 1 > div 3 > div 3 ( badge 3 )
+                            // ==============================
+                        */
+                    }
+                    <div
+                        ref={ badge3Ref }
+                    >
+
+                        <span>CL</span>
+
+                        <div>
+                        
+                            <h3>Cassandra L.</h3>
 
                             <p>Verified Google Review</p>
 
