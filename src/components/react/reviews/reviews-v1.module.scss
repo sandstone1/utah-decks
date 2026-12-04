@@ -141,7 +141,7 @@
         display               : grid;
         grid-template-rows    : auto;
         grid-template-columns : 1fr;
-        grid-gap              : 4.0rem 0;
+        grid-gap              : 2.0rem 0;
         grid-template-areas   : "h2-1"
                                 "p2"
                                 "div3";
@@ -651,7 +651,6 @@
 
                     // parent
                     grid-area : p4;
-
 
                 } // end of container > div1 > div3 > div2 > p4
 
