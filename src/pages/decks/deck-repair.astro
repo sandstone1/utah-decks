@@ -406,6 +406,14 @@ import styles from './deck-repair.module.scss';
 
     function setupGhlMessageListener() {
 
+        // store this page's form id in a global variable every time the page loads
+
+        // the booking listener is only attached once per visit, so it can't hold a
+        // fixed form id; instead it reads window.ghlFormId when a booking happens and
+        // without this, every booking would get the form id of the first calendar
+        // page the visitor loaded, even if they booked on a different page
+        window.ghlFormId = 'Calendar Booking - Pergolas Page';
+
         // use this to make sure we only attach one listener
         if ( window.ghlListenerAttached ) return;
         window.ghlListenerAttached = true;
@@ -439,7 +447,7 @@ import styles from './deck-repair.module.scss';
                 window.dataLayer.push(
                     {
                         'event'     : 'generate_lead',
-                        'form_id'   : 'Calendar Booking - Get Started Page',
+                        'form_id'   : window.ghlFormId,
                         'page_info' : 'Utah Decks & Pergolas | GHL Calendar | Schedule Meeting | Booking Complete'
                     }
                 );
