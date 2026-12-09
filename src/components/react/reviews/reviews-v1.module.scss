@@ -148,8 +148,8 @@
 
         // make this section sit above the animating gradient
         z-index : 1;
-        // width   : min( 192.0rem, 100% ); // browser will select the smaller of 192.0rem or 100%
-        width   : min( 128.0rem, 100% ); // browser will select the smaller of 192.0rem or 100%
+        width   : min( 192.0rem, 100% ); // browser will select the smaller of 192.0rem or 100%
+        // width   : min( 128.0rem, 100% ); // browser will select the smaller of 192.0rem or 100%
 
         // opacity : 0; // needed for the opacity and slide up animation
 
@@ -212,35 +212,34 @@
             // parent
             grid-area : div3;
 
+            display               : grid;
+            grid-template-rows    : auto;
+            grid-template-columns : 1fr 1fr 1fr;
+            grid-gap              : 0 12.0rem;
+            grid-template-areas   : "div1 div2 div3";
+
+            @media all and ( max-width : $bp-1728 ) {
+
+                grid-template-rows    : repeat( 2, auto );
+                grid-template-columns : 1fr 1fr;
+                grid-gap              : 12.0rem 12.0rem;
+                grid-template-areas   : "div1 div2"
+                                        "div3    .";
+    
+            } // end of container > div1 > div3 > bp-1728
+
+            @media all and ( max-width : $bp-1280 ) {
+
+                grid-template-rows    : repeat( 4, auto );
+                grid-template-columns : 1fr;
+                grid-gap              : 12.0rem 0;
+                grid-template-areas   : "div1"
+                                        "div2"
+                                        "div3";
+    
+            } // end of container > div1 > div3 > bp-1280
+
             /*
-                display               : grid;
-                grid-template-rows    : auto;
-                grid-template-columns : 1fr 1fr 1fr;
-                grid-gap              : 0 12.0rem;
-                grid-template-areas   : "div1 div2 div3";
-
-                @media all and ( max-width : $bp-1728 ) {
-
-                    grid-template-rows    : repeat( 2, auto );
-                    grid-template-columns : 1fr 1fr;
-                    grid-gap              : 12.0rem 12.0rem;
-                    grid-template-areas   : "div1 div2"
-                                            "div3    .";
-        
-                } // end of container > div1 > div3 > bp-1728
-
-                @media all and ( max-width : $bp-1280 ) {
-
-                    grid-template-rows    : repeat( 4, auto );
-                    grid-template-columns : 1fr;
-                    grid-gap              : 12.0rem 0;
-                    grid-template-areas   : "div1"
-                                            "div2"
-                                            "div3"";
-        
-                } // end of container > div1 > div3 > bp-1280
-            */
-
             display               : grid;
             grid-template-rows    : auto;
             grid-template-columns : 1fr 1fr;
@@ -265,6 +264,7 @@
                                         "div2";
     
             } // end of container > div1 > div3 > bp-1280
+            */
 
             // ==============================
             // container > div 1 ( wrapper div ) > div 3 ( wrapper div for badges ) > div 1
@@ -279,7 +279,6 @@
                 display               : grid;
                 grid-template-rows    : min-content min-content auto;
                 grid-template-columns : auto 1fr;
-                align-items           : center;
                 justify-items         : start;
                 grid-gap              : 3.0rem 2.0rem;
                 grid-template-areas   : "span1 div2"
@@ -332,6 +331,8 @@
                     grid-area : span1;
 
                     @include h4-light-title;
+
+                    align-self : center;
 
                     padding : 2.2rem;
 
@@ -475,7 +476,6 @@
                 display               : grid;
                 grid-template-rows    : min-content min-content auto;
                 grid-template-columns : auto 1fr;
-                align-items           : center;
                 justify-items         : start;
                 grid-gap              : 3.0rem 2.0rem;
                 grid-template-areas   : "span1 div2"
@@ -527,6 +527,8 @@
                     grid-area : span1;
 
                     @include h4-light-title;
+
+                    align-self : center;
 
                     padding : 2.2rem;
 
@@ -667,12 +669,8 @@
 
                 // children
                 display               : grid;
-
-                display               : none;
-
                 grid-template-rows    : min-content min-content auto;
                 grid-template-columns : auto 1fr;
-                align-items           : center;
                 justify-items         : start;
                 grid-gap              : 3.0rem 2.0rem;
                 grid-template-areas   : "span1 div2"
@@ -702,9 +700,6 @@
                 @media all and ( max-width : 400px ) {
 
                     display               : grid;
-
-                    display               : none;
-
                     grid-template-rows    : min-content min-content auto auto;
                     grid-template-columns : 1fr;
                     align-items           : center;
@@ -727,6 +722,8 @@
                     grid-area : span1;
 
                     @include h4-light-title;
+
+                    align-self : center;
 
                     padding : 2.2rem;
 

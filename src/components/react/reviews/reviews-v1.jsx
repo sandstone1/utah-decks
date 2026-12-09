@@ -328,7 +328,7 @@ export default function ReviewsComponent() {
                                     }
 
                                 ); // end of badge2Ref.current.animate()
-/*
+
                                 // ==============================
                                 // badge 3
                                 // ==============================
@@ -359,7 +359,6 @@ export default function ReviewsComponent() {
                                     }
 
                                 ); // end of badge3Ref.current.animate()
-*/
 
                             } // end of if ( browserWidth > 768 )
 
@@ -495,7 +494,7 @@ export default function ReviewsComponent() {
                                     }
 
                                 ); // end of badge2Ref.current.animate()
-/*
+
                                 // ==============================
                                 // badge 3
                                 // ==============================
@@ -526,7 +525,7 @@ export default function ReviewsComponent() {
                                     }
 
                                 ); // end of badge3Ref.current.animate()
-*/
+
                             } // end of if ( browserWidth <= 768 )
 
                             // ==============================
@@ -713,11 +712,11 @@ export default function ReviewsComponent() {
                         ref={ badge3Ref }
                     >
 
-                        <span>CL</span>
+                        <span>MD</span>
 
                         <div>
                         
-                            <h3>Cassandra L.</h3>
+                            <h3>Michael D.</h3>
 
                             <p>Verified Google Review</p>
 
@@ -733,7 +732,13 @@ export default function ReviewsComponent() {
 
                         </div>
 
-                        <p></p>
+                        <p>Jordan and his team at Utah Decks and Pergolas did an incredible
+                        job on our deck! Jordan is a perfectionist, and it really shows in
+                        the quality of his work and attention to detail. He genuinely cares
+                        about doing things right and takes pride in his craftsmanship. We
+                        couldn&apos;t be happier with how our deck turned out. I&apos;d
+                        highly recommend him to anyone looking to build a deck or
+                        pergola!</p>
 
                     </div>
 
