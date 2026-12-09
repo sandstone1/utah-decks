@@ -350,8 +350,10 @@
 
                         border-radius : 6px;
 
-                        width  : 100%;
-                        height : 100%;
+                        width      : 100%; // shrink to fit narrow screens
+                        height     : auto; // keep the square shape when it shrinks
+                        max-width  : 30.0rem;
+                        max-height : 30.0rem;
 
                         // this blends my Mid Journey pictures into the background color perfectly
                         // and makes white pixels completely transparent and keeps black pixels
@@ -476,8 +478,10 @@
 
                         border-radius : 6px;
 
-                        width  : 100%;
-                        height : 100%;
+                        width      : 100%; // shrink to fit narrow screens
+                        height     : auto; // keep the square shape when it shrinks
+                        max-width  : 30.0rem;
+                        max-height : 30.0rem;
 
                         // this blends my Mid Journey pictures into the background color perfectly
                         // and makes white pixels completely transparent and keeps black pixels
@@ -602,8 +606,10 @@
 
                         border-radius : 6px;
 
-                        width  : 100%;
-                        height : 100%;
+                        width      : 100%; // shrink to fit narrow screens
+                        height     : auto; // keep the square shape when it shrinks
+                        max-width  : 30.0rem;
+                        max-height : 30.0rem;
 
                         // this blends my Mid Journey pictures into the background color perfectly
                         // and makes white pixels completely transparent and keeps black pixels
@@ -728,8 +734,10 @@
 
                         border-radius : 6px;
 
-                        width  : 100%;
-                        height : 100%;
+                        width      : 100%; // shrink to fit narrow screens
+                        height     : auto; // keep the square shape when it shrinks
+                        max-width  : 30.0rem;
+                        max-height : 30.0rem;
 
                         // this blends my Mid Journey pictures into the background color perfectly
                         // and makes white pixels completely transparent and keeps black pixels

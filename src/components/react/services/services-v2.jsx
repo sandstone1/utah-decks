@@ -1218,33 +1218,28 @@ export default function ServicesComponent() {
                             backed by manufacturer warranties up to 50 years.
                         </p>
 
-                        {
-                            /*
-                                // ==============================
-                                // container > div 1 > div 2 > div 1 > picture
-                                // ==============================
-                            */
-                        }
-                        {
-                            /*
-                                // ==============================
-                                // remember, we had to put the picture first in the source code
-                                // and eliminate the grid at bp-1032 and do " float : right; "
-                                // on the picture at bp-1032 in order to get the text to wrap
-                                // around the picture
-                                // ==============================
-                            */
-                        }
                         <picture>
-                            <source 
-                                srcSet="/images/mj_decks_03_300.webp"
+                            {/* mobile */}
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_decks_03_392.webp"
+                                type="image/webp"
+                            />
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_decks_03_392.jpg"
+                                type="image/jpeg"
+                            />
+                        
+                            {/* desktop */}
+                            <source
+                                srcSet="/images/mj_decks_03_680.webp"
                                 type="image/webp"
                             />
                             <img
-                                className="service-1-picture"
-                                src="/images/mj_decks_03_300.jpg"
-                                width="300"
-                                height="300"
+                                src="/images/mj_decks_03_680.jpg"
+                                width="680"
+                                height="680"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast
@@ -1299,32 +1294,28 @@ export default function ServicesComponent() {
                             is built from quality materials and made to handle Utah&apos;s weather.
                         </p>
 
-                        {
-                            /*
-                                // ==============================
-                                // container > div 1 > div 2 > div 1 > picture
-                                // ==============================
-                            */
-                        }
-                        {
-                            /*
-                                // ==============================
-                                // remember, we had to put the picture first in the source code
-                                // and eliminate the grid at bp-1032 and do " float : right; "
-                                // on the picture at bp-1032 in order to get the text to wrap
-                                // around the picture
-                                // ==============================
-                            */
-                        }
                         <picture>
-                            <source 
-                                srcSet="/images/mj_pergolas_02_300.webp"
+                            {/* mobile */}
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_pergolas_02_392.webp"
+                                type="image/webp"
+                            />
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_pergolas_02_392.jpg"
+                                type="image/jpeg"
+                            />
+                        
+                            {/* desktop */}
+                            <source
+                                srcSet="/images/mj_pergolas_02_680.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_pergolas_02_300.jpg"
-                                width="300"
-                                height="300"
+                                src="/images/mj_pergolas_02_680.jpg"
+                                width="680"
+                                height="680"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast
@@ -1334,7 +1325,7 @@ export default function ServicesComponent() {
 
                         <div>
 
-                            <a href="/decks/deck-repair">
+                            <a href="/pergolas">
                                 <span data-content="Learn more" aria-hidden="true"></span>
                                 Learn more
                             </a>
@@ -1366,36 +1357,32 @@ export default function ServicesComponent() {
                             stays safe and solid for years.
                         </p>
 
-                        {
-                            /*
-                                // ==============================
-                                // container > div 1 > div 2 > div 1 > picture
-                                // ==============================
-                            */
-                        }
-                        {
-                            /*
-                                // ==============================
-                                // remember, we had to put the picture first in the source code
-                                // and eliminate the grid at bp-1032 and do " float : right; "
-                                // on the picture at bp-1032 in order to get the text to wrap
-                                // around the picture
-                                // ==============================
-                            */
-                        }
                         <picture>
-                            <source 
-                                srcSet="/images/mj_deck_repair_06_300.webp"
+                            {/* mobile */}
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_deck_repair_06_392.webp"
+                                type="image/webp"
+                            />
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_deck_repair_06_392.jpg"
+                                type="image/jpeg"
+                            />
+                        
+                            {/* desktop */}
+                            <source
+                                srcSet="/images/mj_deck_repair_06_680.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_deck_repair_06_300.jpg"
-                                width="300"
-                                height="300"
+                                src="/images/mj_deck_repair_06_680.jpg"
+                                width="680"
+                                height="680"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast
-                                alt="Image of a custom built fireplace"
+                                alt="Image of a custom built deck after repair"
                             />
                         </picture>
 
@@ -1433,32 +1420,28 @@ export default function ServicesComponent() {
                             from standard steps to wide-format.
                         </p>
 
-                        {
-                            /*
-                                // ==============================
-                                // container > div 1 > div 2 > div 1 > picture
-                                // ==============================
-                            */
-                        }
-                        {
-                            /*
-                                // ==============================
-                                // remember, we had to put the picture first in the source code
-                                // and eliminate the grid at bp-1032 and do " float : right; "
-                                // on the picture at bp-1032 in order to get the text to wrap
-                                // around the picture
-                                // ==============================
-                            */
-                        }
                         <picture>
-                            <source 
-                                srcSet="/images/mj_decks_railings_01_300.webp"
+                            {/* mobile */}
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_decks_railings_01_392.webp"
+                                type="image/webp"
+                            />
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_decks_railings_01_392.jpg"
+                                type="image/jpeg"
+                            />
+                        
+                            {/* desktop */}
+                            <source
+                                srcSet="/images/mj_decks_railings_01_680.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_decks_railings_01_300.jpg"
-                                width="300"
-                                height="300"
+                                src="/images/mj_decks_railings_01_680.jpg"
+                                width="680"
+                                height="680"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast
@@ -1499,32 +1482,28 @@ export default function ServicesComponent() {
                             as the rest of your home.
                         </p>
 
-                        {
-                            /*
-                                // ==============================
-                                // container > div 1 > div 2 > div 1 > picture
-                                // ==============================
-                            */
-                        }
-                        {
-                            /*
-                                // ==============================
-                                // remember, we had to put the picture first in the source code
-                                // and eliminate the grid at bp-1032 and do " float : right; "
-                                // on the picture at bp-1032 in order to get the text to wrap
-                                // around the picture
-                                // ==============================
-                            */
-                        }
                         <picture>
-                            <source 
-                                srcSet="/images/mj_decks_basement_02_300.webp"
+                            {/* mobile */}
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_decks_basement_02_392.webp"
+                                type="image/webp"
+                            />
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_decks_basement_02_392.jpg"
+                                type="image/jpeg"
+                            />
+                        
+                            {/* desktop */}
+                            <source
+                                srcSet="/images/mj_decks_basement_02_680.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_decks_basement_02_300.jpg"
-                                width="300"
-                                height="300"
+                                src="/images/mj_decks_basement_02_680.jpg"
+                                width="680"
+                                height="680"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast
@@ -1565,32 +1544,28 @@ export default function ServicesComponent() {
                             materials that fit your home and lifestyle.
                         </p>
 
-                        {
-                            /*
-                                // ==============================
-                                // container > div 1 > div 2 > div 1 > picture
-                                // ==============================
-                            */
-                        }
-                        {
-                            /*
-                                // ==============================
-                                // remember, we had to put the picture first in the source code
-                                // and eliminate the grid at bp-1032 and do " float : right; "
-                                // on the picture at bp-1032 in order to get the text to wrap
-                                // around the picture
-                                // ==============================
-                            */
-                        }
                         <picture>
-                            <source 
-                                srcSet="/images/mj_decks_design_01_300.webp"
+                            {/* mobile */}
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_decks_design_01_392.webp"
+                                type="image/webp"
+                            />
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_decks_design_01_392.jpg"
+                                type="image/jpeg"
+                            />
+                        
+                            {/* desktop */}
+                            <source
+                                srcSet="/images/mj_decks_design_01_680.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_decks_design_01_300.jpg"
-                                width="300"
-                                height="300"
+                                src="/images/mj_decks_design_01_680.jpg"
+                                width="680"
+                                height="680"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast

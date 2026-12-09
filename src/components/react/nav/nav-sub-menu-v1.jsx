@@ -353,8 +353,8 @@ export default function NavComponent() {
                                 // in place even after my cursor leaves the a element area but once my modal is
                                 // removed then the underline slides off
                                 onClick={ () => setIsServicesOpen( !isServicesOpen ) }
-                                // keep underline if on this page
-                                className={ currentPath.startsWith( '/decks' ) ? styles.navActive : '' }
+                                // keep underline if on a decks or pergolas page
+                                className={ currentPath.startsWith( '/decks' ) || currentPath.startsWith( '/pergolas' ) ? styles.navActive : '' }
                             >
                                 <span data-content="Services" aria-hidden="true"></span>
                                 Services
@@ -401,7 +401,7 @@ export default function NavComponent() {
                                     {
                                         /*
                                             // ==============================
-                                            // modal block 1 - deck services
+                                            // modal block 1 - deck builder services
                                             // ==============================
                                         */
                                     }
@@ -441,10 +441,71 @@ export default function NavComponent() {
                                         // underline this text if on this page or a sub page
                                         // className={ currentPath.startsWith( '/decks' ) ? styles.navActive : '' }
                                     >
-                                        <span data-content="Deck Services" aria-hidden="true"></span>
+                                        <span data-content="Deck Builder Services" aria-hidden="true"></span>
                                         Deck Builder Services
                                     </span>
                                     <p>Custom decks, repair, replacement & railings</p>
+
+                                </a>
+
+                                <a
+                                    href='/pergolas'
+                                    // add state for the blue background for the /pergolas sub menu when on that page
+                                    className={ currentPath.startsWith( '/pergolas' ) ? styles.pergolasOpen : '' }
+                                    onClick={ () => {
+                                        setSkipFade( true ); // close instantly, no fade
+                                        setIsServicesOpen( false ); // close the model after clicking on
+                                        // Deck Services
+                                    } }
+                                >
+
+                                    {
+                                        /*
+                                            // ==============================
+                                            // modal block 1 - pergolas builder services
+                                            // ==============================
+                                        */
+                                    }
+                                    {
+                                        /*
+                                            // ==============================
+                                            // container > picture ( picture of a deck )
+                                            // ==============================
+                    
+                                            // ==============================
+                                            // remember, add the width and height to the image tag so
+                                            // that the content below this div does not appear for a
+                                            // split second on page load
+                                            // ==============================
+                    
+                                            // ==============================
+                                            // remember, in order to make the width and height responsive,
+                                            // we had to set the width figure in the css file
+                                            // ==============================
+                                        */
+                                    }
+                                    <picture>
+                                        <source 
+                                            srcSet="/images/mj_icon_deck_03_120.webp"
+                                            type="image/webp"
+                                        />
+                                        <img
+                                            src="/images/mj_icon_deck_03_120.png"
+                                            width={ 120 }
+                                            height={ 120 }
+                                            loading="eager"
+                                            fetchpriority="high"
+                                            alt="Picture of a deck"
+                                        />
+                                    </picture>
+                                    <span
+                                        // underline this text if on this page or a sub page
+                                        // className={ currentPath.startsWith( '/decks' ) ? styles.navActive : '' }
+                                    >
+                                        <span data-content="Pergolas Builder Services" aria-hidden="true"></span>
+                                        Pergola Builder Services
+                                    </span>
+                                    <p>Custom vinyl, cedar, aluminum & louvered pergolas</p>
 
                                 </a>
 

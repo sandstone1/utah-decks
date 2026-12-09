@@ -1087,17 +1087,17 @@ export default function BuiltForUtahComponent() {
 
                         <picture>
                             <source
-                                srcSet="/images/mj_pergola_built_01_300.webp"
+                                srcSet="/images/mj_pergola_built_14_600.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_pergola_built_01_300.jpg"
+                                src="/images/mj_pergola_built_14_600.jpg"
                                 width="300"
                                 height="300"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast
-                                alt="White vinyl pergola on a composite deck with snow-capped mountains in the background"
+                                alt="Pergola post on a metal base set in a deep concrete footing below ground"
                             />
                         </picture>
 
@@ -1124,11 +1124,11 @@ export default function BuiltForUtahComponent() {
 
                         <picture>
                             <source
-                                srcSet="/images/mj_pergola_built_01_300.webp"
+                                srcSet="/images/mj_pergola_built_13_600.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_pergola_built_01_300.jpg"
+                                src="/images/mj_pergola_built_13_600.jpg"
                                 width="300"
                                 height="300"
                                 loading="lazy"
@@ -1160,17 +1160,17 @@ export default function BuiltForUtahComponent() {
 
                         <picture>
                             <source
-                                srcSet="/images/mj_pergola_built_01_300.webp"
+                                srcSet="/images/mj_pergola_built_16_600.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_pergola_built_01_300.jpg"
+                                src="/images/mj_pergola_built_16_600.jpg"
                                 width="300"
                                 height="300"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast
-                                alt="White vinyl pergola on a composite deck with snow-capped mountains in the background"
+                                alt="Pergola post on a metal base set in a deep concrete footing below ground"
                             />
                         </picture>
 
@@ -1195,11 +1195,11 @@ export default function BuiltForUtahComponent() {
 
                         <picture>
                             <source
-                                srcSet="/images/mj_pergola_built_01_300.webp"
+                                srcSet="/images/mj_pergola_built_12_600.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_pergola_built_01_300.jpg"
+                                src="/images/mj_pergola_built_12_600.jpg"
                                 width="300"
                                 height="300"
                                 loading="lazy"

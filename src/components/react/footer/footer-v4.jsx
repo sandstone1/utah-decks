@@ -17,6 +17,8 @@ import HighlightTextComponentLink5 from './highlight-text-link-5';
 import HighlightTextComponentLink6 from './highlight-text-link-6';
 // import in the Highlight text component link 7
 import HighlightTextComponentLink7 from './highlight-text-link-7';
+// import in the Highlight text component link 8
+import HighlightTextComponentLink8 from './highlight-text-link-8';
 // import in the Font Awesome phone icon
 import { FaPhoneAlt } from "react-icons/fa";
 // import in the Font Awesome location icon
@@ -164,7 +166,9 @@ export default function Footer() {
                         <div>
                             <HighlightTextComponentLink6 />
                         </div>
-                        <p>Pergolas</p>
+                        <div>
+                            <HighlightTextComponentLink8 />
+                        </div>
                         <div>
                             <HighlightTextComponentLink7 />
                         </div>
