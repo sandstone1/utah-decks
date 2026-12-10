@@ -201,15 +201,15 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
 
                     {
                         visibility : "hidden",
-                        width      : '32vw',
-                        transform  : "translateX( 32vw )" // the side menu starts off the screen
-                        // to the right by 32vw
+                        width      : '35vw',
+                        transform  : "translateX( 35vw )" // the side menu starts off the screen
+                        // to the right by 35vw
                     }, 
                     {
                         visibility : "visible",
-                        width      : '32vw',
+                        width      : '35vw',
                         transform  : "translateX( 0 )" // this moves the side menu to the left by
-                        // 26vw, thereby filling the viewport with the side menu
+                        // 35vw, thereby filling the viewport with the side menu
                     }
     
                 ],
@@ -282,13 +282,13 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
 
                     {
                         visibility : "hidden",
-                        width      : '38vw',
-                        transform  : "translateX( 38vw )" // the side menu starts off the screen
-                        // to the right by 38vw
+                        width      : '42vw',
+                        transform  : "translateX( 42vw )" // the side menu starts off the screen
+                        // to the right by 42vw
                     }, 
                     {
                         visibility : "visible",
-                        width      : '38vw',
+                        width      : '42vw',
                         transform  : "translateX( 0 )" // this moves the side menu to the left by
                         // 32vw, thereby filling the viewport with the side menu
                     }
@@ -363,13 +363,13 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
 
                     {
                         visibility : "hidden",
-                        width      : '38vw',
-                        transform  : "translateX( 38vw )" // the side menu starts off the screen
-                        // to the right by 38vw
+                        width      : '42vw',
+                        transform  : "translateX( 42vw )" // the side menu starts off the screen
+                        // to the right by 42vw
                     }, 
                     {
                         visibility : "visible",
-                        width      : '38vw',
+                        width      : '42vw',
                         transform  : "translateX( 0 )" // this moves the side menu to the left by
                         // 38vw, thereby filling the viewport with the side menu
                     }
@@ -444,13 +444,13 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
 
                     {
                         visibility : "hidden",
-                        width      : '44vw',
-                        transform  : "translateX( 44vw )" // the side menu starts off the screen
-                        // to the right by 44vw
+                        width      : '50vw',
+                        transform  : "translateX( 50vw )" // the side menu starts off the screen
+                        // to the right by 50vw
                     }, 
                     {
                         visibility : "visible",
-                        width      : '44vw',
+                        width      : '50vw',
                         transform  : "translateX( 0 )" // this moves the side menu to the left by
                         // 44vw, thereby filling the viewport with the side menu
                     }
@@ -525,13 +525,13 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
 
                     {
                         visibility : "hidden",
-                        width      : '55vw',
-                        transform  : "translateX( 55vw )" // the side menu starts off the screen
-                        // to the right by 55vw
+                        width      : '60vw',
+                        transform  : "translateX( 60vw )" // the side menu starts off the screen
+                        // to the right by 60vw
                     }, 
                     {
                         visibility : "visible",
-                        width      : '55vw',
+                        width      : '60vw',
                         transform  : "translateX( 0 )" // this moves the side menu to the left by
                         // 55vw, thereby filling the viewport with the side menu
                     }
@@ -699,15 +699,15 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
 
                     {
                         visibility : "visible",
-                        width      : '32vw',
+                        width      : '35vw',
                         transform  : "translateX( 0 )" // this starts with the side menu filling
                         // the viewport
                     },
                     {
                         visibility : "hidden",
-                        width      : '32vw',
-                        transform  : "translateX( 32vw )" // this moves the side menu off the
-                        // screen to the right by 32vw
+                        width      : '35vw',
+                        transform  : "translateX( 35vw )" // this moves the side menu off the
+                        // screen to the right by 35vw
                     }
 
                 ],
@@ -791,15 +791,15 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
 
                     {
                         visibility : "visible",
-                        width      : '38vw',
+                        width      : '42vw',
                         transform  : "translateX( 0 )" // this starts with the side menu filling
                         // the viewport
                     },
                     {
                         visibility : "hidden",
-                        width      : '38vw',
-                        transform  : "translateX( 38vw )" // this moves the side menu off the
-                        // screen to the right by 38vw
+                        width      : '42vw',
+                        transform  : "translateX( 42vw )" // this moves the side menu off the
+                        // screen to the right by 42vw
                     }
 
                 ],
@@ -883,15 +883,15 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
 
                     {
                         visibility : "visible",
-                        width      : '38vw',
+                        width      : '42vw',
                         transform  : "translateX( 0 )" // this starts with the side menu filling
                         // the viewport
                     },
                     {
                         visibility : "hidden",
-                        width      : '38vw',
-                        transform  : "translateX( 38vw )" // this moves the side menu off the
-                        // screen to the right by 38vw
+                        width      : '42vw',
+                        transform  : "translateX( 42vw )" // this moves the side menu off the
+                        // screen to the right by 42vw
                     }
 
                 ],
@@ -975,15 +975,15 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
 
                     {
                         visibility : "visible",
-                        width      : '44vw',
+                        width      : '50vw',
                         transform  : "translateX( 0 )" // this starts with the side menu filling
                         // the viewport
                     },
                     {
                         visibility : "hidden",
-                        width      : '44vw',
-                        transform  : "translateX( 44vw )" // this moves the side menu off the
-                        // screen to the right by 44vw
+                        width      : '50vw',
+                        transform  : "translateX( 50vw )" // this moves the side menu off the
+                        // screen to the right by 50vw
                     }
 
                 ],
@@ -1067,15 +1067,15 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
 
                     {
                         visibility : "visible",
-                        width      : '55vw',
+                        width      : '60vw',
                         transform  : "translateX( 0 )" // this starts with the side menu filling
                         // the viewport
                     },
                     {
                         visibility : "hidden",
-                        width      : '55vw',
-                        transform  : "translateX( 55vw )" // this moves the side menu off the
-                        // screen to the right by 55vw
+                        width      : '60vw',
+                        transform  : "translateX( 60vw )" // this moves the side menu off the
+                        // screen to the right by 60vw
                     }
 
                 ],
@@ -1529,6 +1529,35 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
                                         {
 
                                             window.innerWidth <= 375 ? 'Deck Builder' : 'Deck Builder Services'
+
+                                        }
+                                    </a>
+
+                                    <a
+                                        onClick={ async ( e)  => 
+                                            {
+                                                e.preventDefault(); // stop the browser from navigating immediately
+        
+                                                resetShowSideMenu(); // open or close the side menu and this state is in the Nav
+                                                // component
+        
+                                                // wait for the slide-off animation to finish before navigating
+                                                await new Promise( resolve => setTimeout( resolve, side_menu_cross_fade_duration ) );
+        
+                                                // then close the sub menu
+                                                setIsServicesOpen( false );
+
+                                                // now navigate, after the slide has visually completed
+                                                navigate( '/pergolas' );
+                                            } 
+                                        } // reset showSideMenu or close the side menu
+                                    >
+                                        <span>
+                                            <FiLayers style={ { fontSize: '2.4rem' } } />
+                                        </span>
+                                        {
+
+                                            window.innerWidth <= 375 ? 'Pergolas Builder' : 'Pergolas Builder Services'
 
                                         }
                                     </a>

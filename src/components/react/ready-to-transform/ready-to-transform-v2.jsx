@@ -41,6 +41,8 @@ export default function ReadyToTransformComponent() {
     // define variables
     // ==============================
 
+    let browserWidth;
+
     // ==============================
     // useRef();
     // ==============================
@@ -782,6 +784,48 @@ export default function ReadyToTransformComponent() {
         }; // end of return
 
     }, [] ); // end of useEffect 1
+
+    // ==============================
+    // useEffect 2
+    // ==============================
+
+    // ==============================
+    // make sure the content shows when we switch screen sizes during testing
+    // ==============================
+
+    useEffect( () => {
+
+        // define browserWidth
+        browserWidth = window.innerWidth;
+
+        // ==============================
+        // add an event listener for the browser resize event
+        // ==============================
+        const handleResize = () => {
+
+            if ( wrapperRef.current ) {
+
+                wrapperRef.current.style.opacity     = 1;
+
+            } // end of if
+        
+        }; // end of handleResize()
+
+        // if browserWidth exist then add the resize listener
+        if ( browserWidth ) {
+
+            window.addEventListener( 'resize', handleResize, false );
+
+            // remove the same listener when the component unmounts
+            return () => {
+
+                window.removeEventListener( 'resize', handleResize, false );
+
+            };
+
+        } // end of if
+
+    }, [ browserWidth ] ); // end of useEffect 2
 
     // ==============================
     // useLoader();

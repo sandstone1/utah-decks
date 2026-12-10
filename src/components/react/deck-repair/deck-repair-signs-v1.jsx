@@ -838,7 +838,7 @@ export default function DeckRepairSignsComponent() {
     }, [] ); // end of useEffect 1
 
     // ==============================
-    // useEffect(); 2
+    // useEffect 2
     // ==============================
 
     // ==============================
@@ -853,41 +853,36 @@ export default function DeckRepairSignsComponent() {
         // ==============================
         // add an event listener for the browser resize event
         // ==============================
+        const handleResize = () => {
 
-        // if browserWidth exist then call the handleResize function
+            if ( 
+
+                h2Ref.current &&
+                p2Ref.current &&
+                p3Ref.current &&  
+                div4Ref.current &&      
+                p5Ref.current &&
+                img6Ref.current  
+
+            ) {
+
+                h2Ref.current.style.opacity   = 1;
+                p2Ref.current.style.opacity   = 1;
+                p3Ref.current.style.opacity   = 1;
+                div4Ref.current.style.opacity = 1;
+                p5Ref.current.style.opacity   = 1;
+                img6Ref.current.style.opacity = 1;
+
+            } // end of if
+        
+        }; // end of handleResize()
+
+        // if browserWidth exist then add the resize listener
         if ( browserWidth ) {
 
-            // remember, " Both methods achieve the same outcome, allowing you to pass arguments
-            // to the function called by the event listener. It's important to avoid calling the
-            // function directly in the addEventListener method like
-            // window.addEventListener( 'click', myFunction( 'argument' ) ) because this will
-            // execute the function immediately, instead of when the event occurs. "
-            window.addEventListener( 'resize', () => { 
-                
-                if ( 
+            window.addEventListener( 'resize', handleResize, false );
 
-                    h2Ref.current &&
-                    p2Ref.current &&
-                    p3Ref.current &&  
-                    div4Ref.current &&      
-                    p5Ref.current &&
-                    img6Ref.current  
-
-                ) {
-
-                    h2Ref.current.style.opacity   = 1;
-                    p2Ref.current.style.opacity   = 1;
-                    p3Ref.current.style.opacity   = 1;
-                    div4Ref.current.style.opacity = 1;
-                    p5Ref.current.style.opacity   = 1;
-                    img6Ref.current.style.opacity = 1;
-
-                } // end of if
-            
-            }, false ); // end of window.addEventListener()
-
-            // make sure we remove the event listener after we call the handleResize
-            // function
+            // remove the same listener when the component unmounts
             return () => {
 
                 window.removeEventListener( 'resize', handleResize, false );

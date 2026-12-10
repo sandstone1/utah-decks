@@ -1350,8 +1350,9 @@ export default function WhyChooseUsComponent() {
                         <h3>Local Northern Utah Expertise</h3>
 
                         <p>
-                            7+ years building decks across Midvale and Northern Utah, designed to
-                            handle Utah&apos;s intense sun, heavy snow and freeze-thaw cycles.
+                            7+ years building decks and pergolas across Midvale and Northern Utah,
+                            designed to handle Utah&apos;s intense sun, heavy snow and freeze-thaw
+                            cycles.
                         </p>
 
                         {

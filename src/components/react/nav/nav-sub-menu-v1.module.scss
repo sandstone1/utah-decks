@@ -680,12 +680,11 @@
                             > img { 
         
                                 display : block; // remove the bottom spacing
-        
-                                // make sure to give the image a width so when I shrink it as the screen
-                                // size becomes smaller it does not chop off the top and bottom of
-                                // the image
-                                width  : 12.0rem;
-                                height : 12.0rem;
+
+                                width      : 100%; // shrink to fit narrow screens
+                                height     : auto; // keep the square shape when it shrinks
+                                max-width  : 12.0rem;
+                                max-height : 12.0rem;
         
                                 // now let add the object-fit property and remember for object-fit to work we have to add
                                 // the width and the height to the element

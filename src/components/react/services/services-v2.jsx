@@ -1181,7 +1181,7 @@ export default function ServicesComponent() {
                 <h2
                     ref={ h2Ref }
                 >
-                    Decks & Pergolas Are What We Do
+                    Decks, Pergolas & More
                 </h2>
 
                 {
@@ -1272,7 +1272,7 @@ export default function ServicesComponent() {
                         ref={ badge2Ref }
                     >
 
-                        <h3>Pergolas</h3>
+                        <h3>Pergola Builder</h3>
 
                         {
                             /*
@@ -1289,9 +1289,10 @@ export default function ServicesComponent() {
                             */
                         }
                         <p>
-                            We build custom cedar and louvered pergolas, plus patio covers, to give
-                            your backyard shade and structure that fits your space. Every project
-                            is built from quality materials and made to handle Utah&apos;s weather.
+                            We build custom vinyl, cedar, aluminum and louvered pergolas, attached
+                            to your home or freestanding, to give your backyard shade and
+                            structure that fits your space. Every pergola is built from quality
+                            materials and engineered to handle Utah&apos;s snow, sun and wind.
                         </p>
 
                         <picture>

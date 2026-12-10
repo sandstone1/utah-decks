@@ -392,10 +392,16 @@
 
             > div:nth-child( 2 ) {
 
-                width  : 25.0rem; // match the other li widths
+                width  : 27.2rem; // need enough room to hold Pergolas Builder Services on one line
                 height : auto; // keep the height flexiable
                 // 39.59px is the width of the svg icons + marginRight
                 margin : 0 0 0 39.59px; 
+
+                @media all and ( max-width : $bp-375 ) {
+
+                    width : 20.0rem; // keep within 2/22
+            
+                } // end of container > div1 > ul > li > a > bp-375
 
                 > a {
 

@@ -430,8 +430,8 @@ export default function NavComponent() {
                                         />
                                         <img
                                             src="/images/mj_icon_deck_03_120.png"
-                                            width={ 120 }
-                                            height={ 120 }
+                                            width="120"
+                                            height="120"
                                             loading="eager"
                                             fetchpriority="high"
                                             alt="Picture of a deck"
@@ -486,13 +486,13 @@ export default function NavComponent() {
                                     }
                                     <picture>
                                         <source 
-                                            srcSet="/images/mj_icon_deck_03_120.webp"
+                                            srcSet="/images/mj_icon_pergola_01_240.webp"
                                             type="image/webp"
                                         />
                                         <img
-                                            src="/images/mj_icon_deck_03_120.png"
-                                            width={ 120 }
-                                            height={ 120 }
+                                            src="/images/mj_icon_pergola_01_240.jpg"
+                                            width="120"
+                                            height="120"
                                             loading="eager"
                                             fetchpriority="high"
                                             alt="Picture of a deck"

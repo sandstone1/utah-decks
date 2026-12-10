@@ -824,11 +824,11 @@ export default function ContactUsComponent() {
                         }
                         <picture>
                             <source 
-                                srcSet="/images/mj_pergola_01_800_60_round.webp"
+                                srcSet="/images/mj_pergola_06_1600.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_pergola_01_800_60_round.jpg"
+                                src="/images/mj_pergola_06_1600.jpg"
                                 width="800"
                                 height="800"
                                 loading="lazy"
