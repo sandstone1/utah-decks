@@ -555,13 +555,17 @@
                     > img {
     
                         display : block; // remove the bottom spacing
-    
+
                         // ==============================
                         // Make the image stretch horizontally to fit the column height
                         // ==============================
     
-                        width  : 100%;
-                        height : auto;
+                        width      : 100%;
+                        height     : auto;
+                        max-width  : 80.0rem;
+                        max-height : 80.0rem;
+
+                        border-radius : 0 0 6.0rem 6.0rem;
     
                         // now let add the object-fit property and remember for object-fit to work we have to add
                         // the width and the height to the element
