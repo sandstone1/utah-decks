@@ -425,11 +425,11 @@ export default function NavComponent() {
                                     }
                                     <picture>
                                         <source 
-                                            srcSet="/images/mj_icon_deck_03_120.webp"
+                                            srcSet="/images/mj_icon_deck_05_240.webp"
                                             type="image/webp"
                                         />
                                         <img
-                                            src="/images/mj_icon_deck_03_120.png"
+                                            src="/images/mj_icon_deck_05_240.jpg"
                                             width="120"
                                             height="120"
                                             loading="eager"
@@ -486,11 +486,11 @@ export default function NavComponent() {
                                     }
                                     <picture>
                                         <source 
-                                            srcSet="/images/mj_icon_pergola_01_240.webp"
+                                            srcSet="/images/mj_icon_pergola_02_240.webp"
                                             type="image/webp"
                                         />
                                         <img
-                                            src="/images/mj_icon_pergola_01_240.jpg"
+                                            src="/images/mj_icon_pergola_02_240.jpg"
                                             width="120"
                                             height="120"
                                             loading="eager"
