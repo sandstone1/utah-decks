@@ -1162,7 +1162,7 @@ export default function BestTimeOfTheYearToRepairComponent() {
         // container
         // ==============================
 
-        <div className={ styles.bestTimeOfTheYearToRepairContainer }>
+        <div className={ styles.bestTimeOfTheYearToRepairContainer } id="best-time">
 
             {
                 /*

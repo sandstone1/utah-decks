@@ -912,7 +912,7 @@ export default function DeckRepairSignsComponent() {
         // container
         // ==============================
 
-        <div className={ styles.deckRepairSignsContainer }>
+        <div className={ styles.deckRepairSignsContainer } id="repair-signs">
 
             {
                 /*
