@@ -86,7 +86,7 @@ export default function RecentWorkComponent() {
 
         <div 
             className={ styles.recentWorkContainer }
-            id="recent-work"    
+            id="recent-work"
         >
 
             {
