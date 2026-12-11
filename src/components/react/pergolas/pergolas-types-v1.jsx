@@ -1033,7 +1033,7 @@ export default function PergolasTypesComponent() {
         // container
         // ==============================
 
-        <div className={ styles.pergolasTypesContainer }>
+        <div className={ styles.pergolasTypesContainer } id="pergola-types">
 
             {
                 /*

@@ -1160,7 +1160,7 @@ export default function GetStartedComponent() {
         // container
         // ==============================
 
-        <div className={ styles.getStartedContainer }>
+        <div className={ styles.getStartedContainer } id="build-process">
 
             {
                 /*
