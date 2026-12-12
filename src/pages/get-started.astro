@@ -5,6 +5,8 @@
 import Layout from '../layouts/main-layout.astro';
 // import in the Hero header component
 import HeroHeaderComponent from '../components/react/hero/hero-header';
+// import in the Trust Signals component
+import TrustSignalsComponent from '../components/react/trust-signals/trust-signals-v1';
 // import in the Recent Work component
 import RecentWorkComponent from '../components/react/recent-work/recent-work-v1';
 // import in the By The Numbers component
@@ -21,20 +23,6 @@ import OurPledgeComponent from '../components/react/our-pledge/our-pledge-v1';
 import AreasWeServeComponent from '../components/react/areas-we-serve/areas-we-serve-v2';
 // import in the Ready To Transform component
 import ReadyToTransformComponent from '../components/react/ready-to-transform/ready-to-transform-v2';
-// import in the Material Design phone icon
-import { MdOutlinePhoneAndroid } from "react-icons/md";
-// import in the Bootstrap shield icon
-import { BsShieldCheck } from "react-icons/bs";
-// import in the Font Awesome star icon
-import { FaRegStar } from "react-icons/fa6";
-// import in the Feather layer outline icon
-import { FiLayers } from "react-icons/fi";
-// import in the Bootstrap pin map icon
-import { BsPinMap } from "react-icons/bs";
-// import in the Font Awesome map marker icon
-import { FaMapMarkerAlt } from "react-icons/fa";
-// import in the Font Awesome map icon
-import { FaRegMap } from "react-icons/fa";
 // import in our stylesheet
 import styles from './get-started.module.scss';
 
@@ -109,53 +97,16 @@ import styles from './get-started.module.scss';
         {
             /*
                 // ==============================
-                // container > div 2 ( trust signals )
+                // container ( trust signals )
                 // ==============================
             */
         }
-        <div>
-
-            <div>
-
-                <MdOutlinePhoneAndroid style={ { verticalAlign : '-5.0px', fontSize : '2.2rem', margin : '0 -1.1rem 0 0' } } />
-
-                <a
-                    href="tel:385-425-2299"
-                >
-                    &#40;385&#41; 425&#45;2299
-                </a>
-
-            </div>
-
-            <div>
-
-                <FaRegStar style={ { verticalAlign: '-5.5px', fontSize: '2.3rem', margin: '0 1.0rem 0 0' } } />
-
-                <span>300+ Happy Customers</span>
-
-            </div>
-
-            <div>
-                <span>
-                    <FiLayers style={ { verticalAlign: '-5.5px', fontSize: '2.4rem', margin: '0 1.0rem 0 0' } } />
-                    Trex & TimberTech Decks
-                </span>
-            </div>
-
-            <div>
-
-                <FaRegMap style={ { verticalAlign: '-5.5px', fontSize: '2.25rem', margin: '0 1.0rem 0 0' } } />
-
-                <span>Northern Utah Deck Builder</span>
-
-            </div>
-
-        </div>
+        <TrustSignalsComponent client:load />
 
         {
             /*
                 // ==============================
-                // container > div 3 ( wrapper div )
+                // container > div 2 ( wrapper div )
                 // ==============================
             */
         }
@@ -164,7 +115,7 @@ import styles from './get-started.module.scss';
             {
                 /*
                     // ==============================
-                    // container > div 3 ( wrapper div ) > div 1 ( section title )
+                    // container > div 2 ( wrapper div ) > div 1 ( section title )
                     // ==============================
                 */
             }
@@ -198,7 +149,7 @@ import styles from './get-started.module.scss';
             {
                 /*
                     // ==============================
-                    // container > div 3 > div 2 ( GHL calendar )
+                    // container > div 2 > div 2 ( GHL calendar )
                     // ==============================
                 */
             }
@@ -272,91 +223,74 @@ import styles from './get-started.module.scss';
         {
             /*
                 // ==============================
-                // container > div 4 ( recent work )
+                // container > ( recent work )
                 // ==============================
             */
         }
-        <div>
-            <RecentWorkComponent client:visible />
-        </div>
+        <RecentWorkComponent client:visible />
 
         {
             /*
                 // ==============================
-                // container > div 5 ( by the numbers )
+                // container > ( by the numbers )
                 // ==============================
             */
         }
-        <div>
-            <ByTheNumbersComponent client:visible />
-        </div>
+        <ByTheNumbersComponent client:visible />
 
         {
             /*
                 // ==============================
-                // container > div 6 ( reviews )
+                // container > ( reviews )
                 // ==============================
             */
         }
-        <div>
-            <ReviewsComponent client:visible />
-        </div>
+        <ReviewsComponent client:visible />
 
         {
             /*
                 // ==============================
-                // container > div 7 ( owners story )
+                // container > ( owners story )
                 // ==============================
             */
         }
-        <div>
-            <OwnersStoryComponent client:visible />
-        </div>
+        <OwnersStoryComponent client:visible />
 
         {
             /*
                 // ==============================
-                // container > div 8 ( get started )
+                // container > ( get started )
                 // ==============================
             */
         }
-        <div>
-            <GetStartedComponent client:visible />
-        </div>
+        <GetStartedComponent client:visible />
 
         {
             /*
                 // ==============================
-                // container > div 9 ( our pledge to respect )
+                // container > ( our pledge to respect )
                 // ==============================
             */
         }
-        <div>
-            <OurPledgeComponent client:visible />
-        </div>
+        <OurPledgeComponent client:visible />
 
         {
             /*
                 // ==============================
-                // container > div 10 ( areas we serve )
+                // container > ( areas we serve )
                 // ==============================
             */
         }
-        <div>
-            <AreasWeServeComponent client:visible />
-        </div>
-
+        <AreasWeServeComponent client:visible />
 
         {
             /*
                 // ==============================
-                // container > div 11 ( ready to transform )
+                // container > ( ready to transform )
                 // ==============================
             */
         }
-        <div>
-            <ReadyToTransformComponent client:visible />
-        </div>
+        <ReadyToTransformComponent client:visible />
 
     </div>
 

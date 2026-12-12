@@ -5,6 +5,8 @@
 import Layout from '../layouts/main-layout.astro';
 // import in the Hero header component
 import HeroHeaderComponent from '../components/react/hero/hero-header';
+// import in the Trust Signals component
+import TrustSignalsComponent from '../components/react/trust-signals/trust-signals-v1';
 // import in the Pergola Services Intro component
 import PergolaServicesIntroComponent from '../components/react/services/pergola-services-intro-v3';
 // import in the Pergolas Types component
@@ -152,48 +154,11 @@ const srcset = `${ img480 } 480w, ${ img768 } 768w, ${ img1032 } 1032w, ${ img13
         {
             /*
                 // ==============================
-                // container > div 2 ( trust signals )
+                // container ( trust signals )
                 // ==============================
             */
         }
-        <div>
-
-            <div>
-
-                <MdOutlinePhoneAndroid style={ { verticalAlign : '-5.0px', fontSize : '2.2rem', margin : '0 -1.1rem 0 0' } } />
-
-                <a
-                    href="tel:385-425-2299"
-                >
-                    &#40;385&#41; 425&#45;2299
-                </a>
-
-            </div>
-
-            <div>
-
-                <FaRegStar style={ { verticalAlign: '-5.5px', fontSize: '2.3rem', margin: '0 1.0rem 0 0' } } />
-
-                <span>300+ Happy Customers</span>
-
-            </div>
-
-            <div>
-                <span>
-                    <FiLayers style={ { verticalAlign: '-5.5px', fontSize: '2.4rem', margin: '0 1.0rem 0 0' } } />
-                    Trex & TimberTech Decks
-                </span>
-            </div>
-
-            <div>
-
-                <FaRegMap style={ { verticalAlign: '-5.5px', fontSize: '2.25rem', margin: '0 1.0rem 0 0' } } />
-
-                <span>Northern Utah Deck Builder</span>
-
-            </div>
-
-        </div>
+        <TrustSignalsComponent client:load />
 
         {
             /*

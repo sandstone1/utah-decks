@@ -123,54 +123,8 @@
     // ==============================
 
     // ==============================
-    // container > div 2 ( trust signals )
+    // container > div 2 - trust signals
     // ==============================
-
-    // ==============================
-    // content div
-    // ==============================
-
-    > div:nth-child( 2 ) {
-
-        // parent
-        grid-column : 2 / 22; // position against the parent and see notes in parent above
-
-        // children
-        display         : flex;
-        justify-content : center;
-        gap             : 0 4.0rem;
-
-        width   : min( 144.0rem, 100% ); // browser will select the smaller of 172.0rem or 100%
-        padding : 3.0rem 0 6.0rem 0;
-
-        @include text-small-dark;
-
-        font-weight : 200;
-
-        @media all and ( max-width : $bp-768 ) {
-
-            display       : grid;
-            justify-items : start;
-            gap           : 1.0rem 0;
-
-        } // end of container > div2 > bp-768
-
-        > div:nth-child( 1 ) {
-
-            // children
-            display     : flex;
-            align-items : center;
-            gap         : 0 2.0rem;
-
-            > a {
-
-                color : var( --gray-770 );
-
-            } // end of container > div2 > div1
-
-        } // end of container > div2 > div1
-
-    } // end of container > div2
 
     // ==============================
     // container > div 3 ( wrapper div )
@@ -210,7 +164,7 @@
         } // end of container > div3 > bp-1032
 
         // ==============================
-        // container > div 3 > div 1 ( section title )
+        // container > div 2 > div 1 ( section title )
         // ==============================
 
         > div:nth-child( 1 ) {
@@ -370,126 +324,6 @@
         } // end of container > div3 > div2
 
     } // end of container > div3
-
-    // ==============================
-    // container > div 4 ( recent work )
-    // ==============================
-
-    // ==============================
-    // content div
-    // ==============================
-
-    > div:nth-child( 4 ) {
-
-        // parent
-        grid-column : 1 / -1; // position against the parent and see notes in parent above
-
-    } // end of container > div4
-
-    // ==============================
-    // container > div 5 ( by the numbers )
-    // ==============================
-
-    // ==============================
-    // content div
-    // ==============================
-
-    > div:nth-child( 5 ) {
-
-        // parent
-        grid-column : 1 / -1; // position against the parent and see notes in parent above
-
-    } // end of container > div5
-
-    // ==============================
-    // container > div 6 ( reviews )
-    // ==============================
-
-    // ==============================
-    // content div
-    // ==============================
-
-    > div:nth-child( 6 ) {
-
-        // parent
-        grid-column : 1 / -1; // position against the parent and see notes in parent above
-
-    } // end of container > div6
-
-    // ==============================
-    // container > div 7 ( owners story )
-    // ==============================
-
-    // ==============================
-    // content div
-    // ==============================
-
-    > div:nth-child( 7 ) {
-
-        // parent
-        grid-column : 1 / -1; // position against the parent and see notes in parent above
-
-    } // end of container > div7
-
-    // ==============================
-    // container > div8 ( get started )
-    // ==============================
-
-    // ==============================
-    // content div
-    // ==============================
-
-    > div:nth-child( 8 ) {
-
-        // parent
-        grid-column : 1 / -1; // position against the parent and see notes in parent above
-
-    } // end of container > div7
-
-    // ==============================
-    // container > div 9 ( our pledge )
-    // ==============================
-
-    // ==============================
-    // content div
-    // ==============================
-
-    > div:nth-child( 9 ) {
-
-        // parent
-        grid-column : 1 / -1; // position against the parent and see notes in parent above
-
-    } // end of container > div8
-
-    // ==============================
-    // container > div 10 ( areas we serve )
-    // ==============================
-
-    // ==============================
-    // content div
-    // ==============================
-
-    > div:nth-child( 10 ) {
-
-        // parent
-        grid-column : 1 / -1; // position against the parent and see notes in parent above
-
-    } // end of container > div9
-
-    // ==============================
-    // container > div 11 ( ready to transform )
-    // ==============================
-
-    // ==============================
-    // content div
-    // ==============================
-
-    > div:nth-child( 11 ) {
-
-        // parent
-        grid-column : 1 / -1; // position against the parent and see notes in parent above
-
-    } // end of container > div10
 
 } // end of container
 

@@ -3,6 +3,20 @@
 
 // import in the Font Awesome calendar check icon
 import { FaRegCalendarCheck } from "react-icons/fa6";
+// import in the Material Design phone icon
+import { MdOutlinePhoneAndroid } from "react-icons/md";
+// import in the Bootstrap shield icon
+import { BsShieldCheck } from "react-icons/bs";
+// import in the Font Awesome star icon
+import { FaRegStar } from "react-icons/fa6";
+// import in the Feather layer outline icon
+import { FiLayers } from "react-icons/fi";
+// import in the Bootstrap pin map icon
+import { BsPinMap } from "react-icons/bs";
+// import in the Font Awesome map marker icon
+import { FaMapMarkerAlt } from "react-icons/fa";
+// import in the Font Awesome map icon
+import { FaRegMap } from "react-icons/fa";
 // import in our stylesheet
 import styles from './trust-signals-v1.module.scss';
 
@@ -75,137 +89,49 @@ export default function TrustSignalsComponent() {
             {
                 /*
                     // ==============================
-                    // container > div 1 ( wrapper div )
+                    // container > div 1 ( trust signals )
                     // ==============================
                 */
             }
             <div>
-
-                <h2>
-                    A Glimpse Into <span style={ { color : 'var( --green-290 )' } }>Our Work</span>
-                </h2>
-
-                {
-                    /*
-                        // ==============================
-                        // container > div 1 ( wrapper div ) > div 2 ( picture wrapper )
-                        // ==============================
-                    */
-                }
+    
                 <div>
-
-                    {
-                        /*
-                            // ==============================
-                            // container > div 1 > div 2 > picture 1
-                            // ==============================
-                        */
-                    }
-                    <picture>
-                        <source
-                            media="( max-width : 620px )"
-                            srcSet="/images/recent_work/recent_08_620.webp"
-                            type="image/webp"
-                        />
-                        <source
-                            srcSet="/images/recent_work/recent_08_1440.webp"
-                            type="image/webp"
-                        />
-                        <img
-                            src="/images/recent_work/recent_08_1440.jpg"
-                            width={ 1440 }
-                            height={ 810 }
-                            loading="lazy"
-                            // fetchpriority={ "high" } // needed in case someone scrolls down the
-                            // page super fast
-                            alt="Recently completed deck project"
-                        />
-                    </picture>
-
-                    {
-                        /*
-                            // ==============================
-                            // container > div 1 > div 2 > picture 2
-                            // ==============================
-                        */
-                    }
-                    <picture>
-                        <source
-                            media="( max-width : 620px )"
-                            srcSet="/images/recent_work/recent_24_620.webp"
-                            type="image/webp"
-                        />
-                        <source
-                            srcSet="/images/recent_work/recent_24_1440.webp"
-                            type="image/webp"
-                        />
-                        <img
-                            src="/images/recent_work/recent_24_1440.jpg"
-                            width={ 1440 }
-                            height={ 958 }
-                            loading="lazy"
-                            // fetchpriority={ "high" } // needed in case someone scrolls down the
-                            // page super fast
-                            alt="Recently completed deck project"
-                        />
-                    </picture>
-
-                    {
-                        /*
-                            // ==============================
-                            // container > div 1 > div 2 > picture 3
-                            // ==============================
-                        */
-                    }
-                    <picture>
-                        <source
-                            media="( max-width : 620px )"
-                            srcSet="/images/recent_work/recent_20_620.webp"
-                            type="image/webp"
-                        />
-                        <source
-                            srcSet="/images/recent_work/recent_20_1440.webp"
-                            type="image/webp"
-                        />
-                        <img
-                            src="/images/recent_work/recent_20_1440.jpg"
-                            width={ 1440 }
-                            height={ 958 }
-                            loading="lazy"
-                            // fetchpriority={ "high" } // needed in case someone scrolls down the
-                            // page super fast
-                            alt="Recently completed deck project"
-                        />
-                    </picture>
-
+    
+                    <MdOutlinePhoneAndroid style={ { verticalAlign : '-5.0px', fontSize : '2.2rem', margin : '0 -1.1rem 0 0' } } />
+    
+                    <a
+                        href="tel:385-425-2299"
+                    >
+                        &#40;385&#41; 425&#45;2299
+                    </a>
+    
                 </div>
-
-            </div>
-
-            {
-                /*
-                    // ==============================
-                    // container > div 2 ( schedule your free estimate button )
-                    // ==============================
-                */
-            }
-            <div>
-
-                <a
-                    href="#"
-                    onClick={ 
-                        ( e ) => {
-                            e.preventDefault();
-                            document.getElementById( 'calendar-section' ).scrollIntoView( { behavior : 'smooth' } ); 
-                        }
-                    }
-                >
-                    <FaRegCalendarCheck style={ { verticalAlign: '-3.0px', fontSize: '2.25rem', margin: '0 1.0rem 0 0' } } />
-                    Schedule Your Free Estimate
-                </a>
+    
+                <div>
+    
+                    <FaRegStar style={ { verticalAlign: '-5.5px', fontSize: '2.3rem', margin: '0 1.0rem 0 0' } } />
+    
+                    <span>300+ Happy Customers</span>
+    
+                </div>
+    
+                <div>
+                    <span>
+                        <FiLayers style={ { verticalAlign: '-5.5px', fontSize: '2.4rem', margin: '0 1.0rem 0 0' } } />
+                        Trex & TimberTech Decks
+                    </span>
+                </div>
+    
+                <div>
+    
+                    <FaRegMap style={ { verticalAlign: '-5.5px', fontSize: '2.25rem', margin: '0 1.0rem 0 0' } } />
+    
+                    <span>Northern Utah Deck Builder</span>
+    
+                </div>
     
             </div>
-
+    
         </div>
 
     );
