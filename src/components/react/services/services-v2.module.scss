@@ -238,7 +238,7 @@
 
                 // children
                 display               : grid;
-                grid-template-rows    : auto auto 1fr;
+                grid-template-rows    : repeat( auto, 4 );
                 grid-template-columns : 1fr;
                 align-content         : start;
                 grid-gap              : 2.0rem 0;
@@ -264,7 +264,7 @@
                 // ==============================
 
                 opacity: 0; // needed for the opacity and slide in animation
-
+/*
                 @media all and ( max-width : $bp-1280 ) {
 
                     grid-template-columns : 2fr 1fr;
@@ -288,7 +288,7 @@
                                             "div4";
 
                 }  // end of container > div1 > div2 > div1 > bp-768
-
+*/
                 // ==============================
                 // container > div 1 > div 2 > div 1 > h3
                 // ==============================
@@ -368,7 +368,7 @@
 
                     @media all and ( max-width : $bp-1280 ) {
 
-                        justify-self : start;
+                        // justify-self : start;
 
                         padding : 0 0 0 0;
             
@@ -518,7 +518,7 @@
 
                 // children
                 display               : grid;
-                grid-template-rows    : auto auto 1fr;
+                grid-template-rows    : repeat( auto, 4 );
                 grid-template-columns : 1fr;
                 align-content         : start;
                 grid-gap              : 2.0rem 0;
@@ -544,30 +544,6 @@
                 // ==============================
 
                 opacity: 0; // needed for the opacity and slide in animation
-
-                @media all and ( max-width : $bp-1280 ) {
-
-                    grid-template-columns : 2fr 1fr;
-                    grid-gap              : 2.0rem 6.0rem;
-                    grid-template-areas   : "h3      h3"
-                                            "p2 picture"
-                                            "div4 div4";
-        
-                } // end of container > div1 > div2 > div2 > bp-1280
-
-                @media all and ( max-width : $bp-768 ) {
-
-                    display               : grid;
-                    grid-template-rows    : repeat( 3, auto );
-                    grid-template-columns : 1fr;
-                    align-items           : start;
-                    grid-gap              : 2.0rem 0;
-                    grid-template-areas   : "h3"
-                                            "p2"
-                                            "picture"
-                                            "div4";
-
-                } // end of container > div1 > div2 > div2 > bp-768
 
                 // ==============================
                 // container > div 1 > div 2 > div 2 > h3
@@ -647,8 +623,6 @@
                     padding : 2.0rem 0 0 0;
 
                     @media all and ( max-width : $bp-1280 ) {
-
-                        justify-self : start;
 
                         padding : 0 0 0 0;
             
@@ -798,7 +772,7 @@
 
                 // children
                 display               : grid;
-                grid-template-rows    : auto auto 1fr;
+                grid-template-rows    : repeat( auto, 4 );
                 grid-template-columns : 1fr;
                 align-content         : start;
                 grid-gap              : 2.0rem 0;
@@ -933,8 +907,6 @@
                     padding : 2.0rem 0 0 0;
 
                     @media all and ( max-width : $bp-1280 ) {
-
-                        justify-self : start;
 
                         padding : 0 0 0 0;
             
@@ -1084,7 +1056,7 @@
 
                 // children
                 display               : grid;
-                grid-template-rows    : auto auto 1fr;
+                grid-template-rows    : repeat( auto, 4 );
                 grid-template-columns : 1fr;
                 align-content         : start;
                 grid-gap              : 2.0rem 0;
@@ -1216,8 +1188,6 @@
                     padding : 2.0rem 0 0 0;
 
                     @media all and ( max-width : $bp-1280 ) {
-
-                        justify-self : start;
 
                         padding : 0 0 0 0;
             
@@ -1367,7 +1337,7 @@
 
                 // children
                 display               : grid;
-                grid-template-rows    : auto auto 1fr;
+                grid-template-rows    : repeat( auto, 4 );
                 grid-template-columns : 1fr;
                 align-content         : start;
                 grid-gap              : 2.0rem 0;
@@ -1505,8 +1475,6 @@
                     padding : 2.0rem 0 0 0;
 
                     @media all and ( max-width : $bp-1280 ) {
-
-                        justify-self : start;
 
                         padding : 0 0 0 0;
             
@@ -1656,7 +1624,7 @@
 
                 // children
                 display               : grid;
-                grid-template-rows    : auto auto 1fr;
+                grid-template-rows    : repeat( auto, 4 );
                 grid-template-columns : 1fr;
                 align-content         : start;
                 grid-gap              : 2.0rem 0;
@@ -1794,8 +1762,6 @@
                     padding : 2.0rem 0 0 0;
 
                     @media all and ( max-width : $bp-1280 ) {
-
-                        justify-self : start;
 
                         padding : 0 0 0 0;
             
