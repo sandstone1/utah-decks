@@ -215,7 +215,7 @@
             grid-template-columns : 1fr 1fr 1fr;
             grid-gap              : 12.0rem 12.0rem;
             grid-template-areas   : "div1 div2 div3"
-                                    "div4 .       .";
+                                    "div4    .    .";
 
             @media all and ( max-width : $bp-1728 ) {
 
@@ -250,11 +250,11 @@
 
                 // children
                 display               : grid;
-                grid-template-rows    : auto auto 1fr;
+                grid-template-rows    : repeat( 3, auto );
                 grid-template-columns : 1fr;
                 align-items           : center;
                 justify-items         : start;
-                grid-gap              : 2.0rem 2.0rem;
+                grid-gap              : 2.0rem 0;
                 grid-template-areas   : "h3"
                                         "p"
                                         "picture";
@@ -276,32 +276,6 @@
                 // ==============================
 
                 opacity: 0; // needed for the opacity and slide in animation
-
-                @media all and ( max-width : $bp-1280 ) {
-
-                    grid-template-rows    : auto auto 1fr;
-                    grid-template-columns : auto 1fr;
-                    align-items           : center;
-                    justify-items         : start;
-                    grid-gap              : 2.0rem 0;
-                    grid-template-areas   : "h3"
-                                            "p"
-                                            "picture";
-        
-                } // end of container > div1 > div3 > div1 > bp-1280
-
-                @media all and ( max-width : $bp-375 ) {
-
-                    grid-template-rows    : repeat( 3, auto );
-                    grid-template-columns : 1fr;
-                    align-items           : center;
-                    justify-items         : start;
-                    grid-gap              : 2.0rem 0;
-                    grid-template-areas   : "h3"
-                                            "p"
-                                            "picture";
-
-                }  // end of container > div1 > div3 > div1 > bp-375
 
                 // ==============================
                 // container > div 1 > div 3 > div 1 > h3
@@ -376,11 +350,11 @@
 
                 // children
                 display               : grid;
-                grid-template-rows    : auto auto 1fr;
+                grid-template-rows    : repeat( 3, auto );
                 grid-template-columns : 1fr;
                 align-items           : center;
                 justify-items         : start;
-                grid-gap              : 2.0rem 2.0rem;
+                grid-gap              : 2.0rem 0;
                 grid-template-areas   : "h3"
                                         "p"
                                         "picture";
@@ -402,32 +376,6 @@
                 // ==============================
 
                 opacity: 0; // needed for the opacity and slide in animation
-
-                @media all and ( max-width : $bp-1280 ) {
-
-                    grid-template-rows    : auto auto 1fr;
-                    grid-template-columns : auto 1fr;
-                    align-items           : center;
-                    justify-items         : start;
-                    grid-gap              : 2.0rem 0;
-                    grid-template-areas   : "h3"
-                                            "p"
-                                            "picture";
-        
-                } // end of container > div1 > div3 > div2 > bp-1280
-
-                @media all and ( max-width : $bp-375 ) {
-
-                    grid-template-rows    : repeat( 3, auto );
-                    grid-template-columns : 1fr;
-                    align-items           : center;
-                    justify-items         : start;
-                    grid-gap              : 2.0rem 0;
-                    grid-template-areas   : "h3"
-                                            "p"
-                                            "picture";
-
-                }  // end of container > div1 > div3 > div2 > bp-375
 
                 // ==============================
                 // container > div 1 > div 3 > div 2 > h3
@@ -502,11 +450,11 @@
 
                 // children
                 display               : grid;
-                grid-template-rows    : auto auto 1fr;
+                grid-template-rows    : repeat( 3, auto );
                 grid-template-columns : 1fr;
                 align-items           : center;
                 justify-items         : start;
-                grid-gap              : 2.0rem 2.0rem;
+                grid-gap              : 2.0rem 0;
                 grid-template-areas   : "h3"
                                         "p"
                                         "picture";
@@ -528,32 +476,6 @@
                 // ==============================
 
                 opacity: 0; // needed for the opacity and slide in animation
-
-                @media all and ( max-width : $bp-1280 ) {
-
-                    grid-template-rows    : auto auto 1fr;
-                    grid-template-columns : auto 1fr;
-                    align-items           : center;
-                    justify-items         : start;
-                    grid-gap              : 2.0rem 0;
-                    grid-template-areas   : "h3"
-                                            "p"
-                                            "picture";
-        
-                } // end of container > div1 > div3 > div3 > bp-1280
-
-                @media all and ( max-width : $bp-375 ) {
-
-                    grid-template-rows    : repeat( 3, auto );
-                    grid-template-columns : 1fr;
-                    align-items           : center;
-                    justify-items         : start;
-                    grid-gap              : 2.0rem 0;
-                    grid-template-areas   : "h3"
-                                            "p"
-                                            "picture";
-
-                }  // end of container > div1 > div3 > div3 > bp-375
 
                 // ==============================
                 // container > div 1 > div 3 > div 3 > h3
@@ -628,11 +550,11 @@
 
                 // children
                 display               : grid;
-                grid-template-rows    : auto auto 1fr;
+                grid-template-rows    : repeat( 3, auto );
                 grid-template-columns : 1fr;
                 align-items           : center;
                 justify-items         : start;
-                grid-gap              : 2.0rem 2.0rem;
+                grid-gap              : 2.0rem 0;
                 grid-template-areas   : "h3"
                                         "p"
                                         "picture";
@@ -654,32 +576,6 @@
                 // ==============================
 
                 opacity: 0; // needed for the opacity and slide in animation
-
-                @media all and ( max-width : $bp-1280 ) {
-
-                    grid-template-rows    : auto auto 1fr;
-                    grid-template-columns : auto 1fr;
-                    align-items           : center;
-                    justify-items         : start;
-                    grid-gap              : 2.0rem 0;
-                    grid-template-areas   : "h3"
-                                            "p"
-                                            "picture";
-        
-                } // end of container > div1 > div3 > div4 > bp-1280
-
-                @media all and ( max-width : $bp-375 ) {
-
-                    grid-template-rows    : repeat( 3, auto );
-                    grid-template-columns : 1fr;
-                    align-items           : center;
-                    justify-items         : start;
-                    grid-gap              : 2.0rem 0;
-                    grid-template-areas   : "h3"
-                                            "p"
-                                            "picture";
-
-                }  // end of container > div1 > div3 > div4 > bp-375
 
                 // ==============================
                 // container > div 1 > div 3 > div 4 > h3

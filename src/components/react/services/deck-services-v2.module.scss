@@ -350,6 +350,8 @@
 
                     justify-self : center;
 
+                    visibility : hidden;
+
                     padding : 2.0rem 0 0 0;
 
                     @media all and ( max-width : $bp-1280 ) {
@@ -886,6 +888,8 @@
 
                     justify-self : center;
 
+                    visibility : hidden;
+
                     padding : 2.0rem 0 0 0;
 
                     @media all and ( max-width : $bp-1280 ) {
@@ -911,8 +915,6 @@
                         // clip the absolutely positioned span so that it doesn't bleed outside to other
                         // nearby links
                         overflow : hidden;
-
-                        display : none;
 
                         @include text-base-dark;
 
@@ -1144,6 +1146,8 @@
                     grid-area : div4;
 
                     justify-self : center;
+
+                    visibility : hidden;
 
                     padding : 2.0rem 0 0 0;
 

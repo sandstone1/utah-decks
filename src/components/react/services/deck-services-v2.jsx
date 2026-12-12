@@ -980,33 +980,28 @@ export default function DeckServicesComponent() {
                             to last, with no staining or sealing and manufacturer warranties up to 50 years.
                         </p>
 
-                        {
-                            /*
-                                // ==============================
-                                // container > div 1 > div 2 > div 1 > picture
-                                // ==============================
-                            */
-                        }
-                        {
-                            /*
-                                // ==============================
-                                // remember, we had to put the picture first in the source code
-                                // and eliminate the grid at bp-1032 and do " float : right; "
-                                // on the picture at bp-1032 in order to get the text to wrap
-                                // around the picture
-                                // ==============================
-                            */
-                        }
                         <picture>
-                            <source 
-                                srcSet="/images/mj_decks_06_300.webp"
+                            {/* mobile */}
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_decks_06_392.webp"
+                                type="image/webp"
+                            />
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_decks_06_392.jpg"
+                                type="image/jpeg"
+                            />
+                        
+                            {/* desktop */}
+                            <source
+                                srcSet="/images/mj_decks_06_680.webp"
                                 type="image/webp"
                             />
                             <img
-                                className="service-1-picture"
-                                src="/images/mj_decks_06_300.jpg"
-                                width={ 300 }
-                                height={ 300 }
+                                src="/images/mj_decks_06_680.jpg"
+                                width="680"
+                                height="680"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast
@@ -1015,39 +1010,14 @@ export default function DeckServicesComponent() {
                         </picture>
 
                         <div>
-                            <a
-                                // provide the fallback and accessibility with href='/'
-                                href=''
-                                onClick={ ( e ) => {
 
-                                    // stop the default browser navigation so navigate() handles it instead
-                                    e.preventDefault();
-
-                                    // ==============================
-                                    // morph video container to blue box on the contact page
-                                    // ==============================
-
-                                    const service1H3 = document.querySelector( '.service-1-h3' );
-                                    service1H3.style.viewTransitionName = 'category-page-h1';
-
-                                    const service1P = document.querySelector( '.service-1-p' );
-                                    service1P.style.viewTransitionName = 'category-page-image-underline';
-
-                                    const service1Picture = document.querySelector( '.service-1-picture' );
-                                    service1Picture.style.viewTransitionName = 'category-page-picture';
-
-                                    // ==============================
-                                    // end of morph video container to blue box on the contact page
-                                    // ==============================
-
-                                    // navigate to the home page
-                                    navigate( '' );
-
-                                } }
-                            >
+                            <a href="">
                                 <span data-content="Learn more" aria-hidden="true"></span>
                                 Learn more
                             </a>
+                            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+                                <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"></path>
+                            </svg>
 
                         </div>
 
@@ -1086,36 +1056,32 @@ export default function DeckServicesComponent() {
                             2-year workmanship guarantee.
                         </p>
 
-                        {
-                            /*
-                                // ==============================
-                                // container > div 1 > div 2 > div 1 > picture
-                                // ==============================
-                            */
-                        }
-                        {
-                            /*
-                                // ==============================
-                                // remember, we had to put the picture first in the source code
-                                // and eliminate the grid at bp-1032 and do " float : right; "
-                                // on the picture at bp-1032 in order to get the text to wrap
-                                // around the picture
-                                // ==============================
-                            */
-                        }
                         <picture>
-                            <source 
-                                srcSet="/images/mj_deck_repair_02_300.webp"
+                            {/* mobile */}
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_deck_repair_02_392.webp"
+                                type="image/webp"
+                            />
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_deck_repair_02.jpg"
+                                type="image/jpeg"
+                            />
+                        
+                            {/* desktop */}
+                            <source
+                                srcSet="/images/mj_deck_repair_02_680.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_deck_repair_02_300.jpg"
-                                width={ 300 }
-                                height={ 300 }
+                                src="/images/mj_deck_repair_02_680.jpg"
+                                width="680"
+                                height="680"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast
-                                alt="Image of a custom built pergola"
+                                alt="Image of a contractor repairing a deck"
                             />
                         </picture>
 
@@ -1153,39 +1119,47 @@ export default function DeckServicesComponent() {
                             and built to handle Utah's sun and snow.
                         </p>
 
-                        {
-                            /*
-                                // ==============================
-                                // container > div 1 > div 2 > div 1 > picture
-                                // ==============================
-                            */
-                        }
-                        {
-                            /*
-                                // ==============================
-                                // remember, we had to put the picture first in the source code
-                                // and eliminate the grid at bp-1032 and do " float : right; "
-                                // on the picture at bp-1032 in order to get the text to wrap
-                                // around the picture
-                                // ==============================
-                            */
-                        }
                         <picture>
-                            <source 
-                                srcSet="/images/mj_deck_replacement_05_300.webp"
+                            {/* mobile */}
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_deck_replacement_05_392.webp"
+                                type="image/webp"
+                            />
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_deck_replacement_05_392.jpg"
+                                type="image/jpeg"
+                            />
+                        
+                            {/* desktop */}
+                            <source
+                                srcSet="/images/mj_deck_replacement_05_680.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_deck_replacement_05_300.jpg"
-                                width={ 300 }
-                                height={ 300 }
+                                src="/images/mj_deck_replacement_05_680.jpg"
+                                width="680"
+                                height="680"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast
-                                alt="Image of railings and lighting"
+                                alt="Image of a new deck"
                             />
                         </picture>
 
+                        <div>
+
+                            <a href="">
+                                <span data-content="Learn more" aria-hidden="true"></span>
+                                Learn more
+                            </a>
+                            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+                                <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"></path>
+                            </svg>
+
+                        </div>
+    
                         <div>
 
                             <a href="">
@@ -1216,32 +1190,28 @@ export default function DeckServicesComponent() {
                             from standard steps to wide-format.
                         </p>
 
-                        {
-                            /*
-                                // ==============================
-                                // container > div 1 > div 2 > div 1 > picture
-                                // ==============================
-                            */
-                        }
-                        {
-                            /*
-                                // ==============================
-                                // remember, we had to put the picture first in the source code
-                                // and eliminate the grid at bp-1032 and do " float : right; "
-                                // on the picture at bp-1032 in order to get the text to wrap
-                                // around the picture
-                                // ==============================
-                            */
-                        }
                         <picture>
-                            <source 
-                                srcSet="/images/mj_decks_railings_01_300.webp"
+                            {/* mobile */}
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_decks_railings_01_392.webp"
+                                type="image/webp"
+                            />
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_decks_railings_01_392.jpg"
+                                type="image/jpeg"
+                            />
+                        
+                            {/* desktop */}
+                            <source
+                                srcSet="/images/mj_decks_railings_01_680.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_decks_railings_01_300.jpg"
-                                width={ 300 }
-                                height={ 300 }
+                                src="/images/mj_decks_railings_01_680.jpg"
+                                width="680"
+                                height="680"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast
@@ -1255,6 +1225,9 @@ export default function DeckServicesComponent() {
                                 <span data-content="Learn more" aria-hidden="true"></span>
                                 Learn more
                             </a>
+                            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+                                <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"></path>
+                            </svg>
 
                         </div>
 
