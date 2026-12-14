@@ -1,0 +1,1222 @@
+
+
+
+// ==============================
+// partial imports / style imports
+// ==============================
+
+@use '../../../styles/_mixins.scss' as *;
+@use '../../../styles/_responsive_breakpoints.scss' as *;
+
+
+
+
+
+
+
+// ==============================
+// keyframes 1
+// ==============================
+
+// ==============================
+// rotate the circle
+// ==============================
+
+// ==============================
+// purpose : rotate the circle
+// ==============================
+
+@keyframes rotate-1 {
+
+    from {
+
+        transform : rotate( 0deg );
+
+    } // end of from
+  
+    to {
+
+        transform : rotate( 360deg );
+
+    } // end of to
+  
+} // end of rotate-1
+
+
+
+
+
+
+
+
+
+
+// ==============================
+// faqs home container
+// ==============================
+
+.faqsHomeContainer {
+
+    // parent
+    grid-column : 1 / -1; // position against the parent
+
+    // ==============================
+    // note 
+    // ==============================
+
+    // ==============================
+    // 1 - in the content div use grid-column to position against the parent grid and until we
+    // can use sub grid we may need to duplicate the parent grid and bring it down to the
+    // content div where we can position against it
+    // 2 - now our content div is sitting empty inside the parent grid we need to give the
+    // content div a width and height so we can create the content box and
+    // 3 - then set up a grid within the content box so that we can layout the content
+    // inside the content box as needed and
+    // 4 - the only cavet to 3 above, is that sometimes we need to go with a horizontal layout
+    // and in those cases, flexbox may be the better choice than css grid
+    // ==============================
+
+    display               : grid;
+    grid-template-rows    : repeat( 2, auto );
+    grid-template-columns : minmax( 8rem, 1fr )                          // col 1 - 2   ( column 1 )
+                            repeat( 20, minmax( min-content, 12.0rem ) ) // col 2 - 22  ( column 2 - 22 )
+                            minmax( 8rem, 1fr );                         // col 22 - 23 ( column 23 )
+
+    // ==============================
+    // remember, I can center the wrapper div by using either " justify-items : center; "
+    // in the parent div ( see below ) or by using " margin : 0 auto; " in the
+    // wrapper div
+    // ==============================
+
+    justify-items         : center;
+
+    position : relative; // needed for wave shape
+    padding  : 12.0rem 0 12.0rem 0;
+
+    // ==============================
+    // background
+    // ==============================
+
+    background : var( --blue-83 );
+    background : var( --blue-84 );
+    // background : var( --blue-85-2 );
+    // background : var( --blue-85-2 );
+    background : var( --gray-872 );
+    // background : var( --yellow-20 );
+
+    // ==============================
+    // end of background
+    // ==============================
+
+    // ==============================
+    // tighten up side margins
+    // ==============================
+
+    @media all and ( max-width : $bp-1280 ) {
+
+        grid-template-columns : minmax( 6rem, 1fr )                          // col 1 - 2   ( column 1 )
+                                repeat( 20, minmax( min-content, 12.0rem ) ) // col 2 - 22  ( column 2 - 22 )
+                                minmax( 6rem, 1fr );                         // col 22 - 23 ( column 23 )
+
+    } // end of container > bp-1280
+
+    // ==============================
+    // end of tighten up side margins
+    // ==============================
+
+    // ==============================
+    // container > div 1 ( wrapper div )
+    // ==============================
+
+    // ==============================
+    // content div
+    // ==============================
+
+    > div:nth-child( 1 ) {
+
+        // parent
+        grid-column : 2 / 22; // position against the parent and see notes in parent above
+
+        // children
+        display               : grid;
+        grid-template-rows    : auto;
+        grid-template-columns : 1fr;
+        grid-gap              : 2.0rem 0;
+        grid-template-areas   : "h2-1"
+                                "p2"
+                                "div3"
+                                "div4";
+
+        // make this section sit above the animating gradient
+        z-index : 1;
+        width   : min( 128.0rem, 100% ); // browser will select the smaller of 192.0rem or 100%
+
+        // opacity : 0; // needed for the opacity and slide up animation
+
+        @media all and ( max-width : $bp-1280 ) {
+
+            width   : min( 80.0rem, 100% ); // browser will select the smaller of 80.0rem or 100%
+
+        } // end of container > div1 > bp-1280
+
+        > h2 {
+
+            // parent
+            grid-area : h2-1;
+
+            @include h2-light-title;
+
+            opacity : 0; // needed for the opacity and slide up animation
+
+            @media all and ( max-width : $bp-1536 ) {
+
+                justify-self : left;
+    
+            } // end of container > div1 > h2 > bp-1536
+    
+        }  // end of container > div1 > h2
+
+        > p:nth-child( 2 ) {
+
+            // parent
+            grid-area : p2;
+
+            @include text-base-light;
+
+            width  : min( 80.0rem, 100% ); // browser will select the smaller of 80.0rem or 100%
+            margin : 0 0 2.0rem 0;
+
+            opacity : 0; // needed for the opacity and slide up animation
+
+            @media all and ( max-width : $bp-1536 ) {
+
+                justify-self : left;
+    
+            } // end of container > div1 > p2 > bp-1536
+    
+        }  // end of container > div1 > p2
+
+        // ==============================
+        // container > div 1 > div 3 ( phone number button )
+        // ==============================
+
+        > div:nth-child( 3 ) {
+
+            display : grid;
+
+            width  : fit-content; // browser will select the smaller of 80.0rem or 100%
+            margin : 0 0 2.0rem 0;
+
+            border        : 0.15rem solid var( --gray-225 );
+            border-radius : 0.6rem;
+
+            opacity : 0; // needed for the opacity and slide up animation
+
+            > a {
+
+                padding : 1.725rem 2.925rem; // given a 0.05 rem border, we need to substract 0.05rem
+                // from the button padding in order to equal the size of the first button
+
+                font-family    : var( --font-primary-5 );
+                font-size      : 1.85rem;
+                font-weight    : 600;
+                color          : var( --gray-225 );
+                // color          : var( --black ); 
+                letter-spacing : 0.1rem;
+                text-align     : center;
+
+                background : none;
+                background : rgba( 0, 0, 0, 0.2 );
+
+                transition : all 0.3s ease-out; // provide for a nice hover animation
+
+                // hover selector for the navigation tabs
+                &:hover {
+
+                    background : rgba( 0, 0, 0, 0.4 );
+                    // color : var( --gray-335 );
+
+                    cursor : pointer;
+
+                    // move the nav item up just a little to add a nice hover effect
+                    // transform : translate3d( 0, -0.1rem, 0 );
+
+                    // remove the animation effect for screen sizes under 1376 pixels
+                    @media all and ( max-width : $bp-1376 ) {
+
+                        // background-color : inherit;
+
+                        // transform: none;
+                
+                    } // end of container > div1 > div3 > a, .phone-icon > &:hover > bp-1376
+
+                } // end of container > div1 > div3 > a, .phone-icon > &:hover
+
+            } // end of container > div1 > div3 > a
+
+        } // end of container > div1 > div3
+
+        // ==============================
+        // container > div 1 ( wrapper div ) > div 4 ( wrapper div for the questions )
+        // ==============================
+
+        > div:nth-child( 4 ) {
+
+            // parent
+            grid-area : div4;
+
+            display               : grid;
+            grid-template-rows    : auto;
+            grid-template-columns : 1fr;
+            grid-gap              : 2.0rem 0;
+            grid-template-areas   : "div1"
+                                    "div2"
+                                    "div3"
+                                    "div4"
+                                    "div5"
+                                    "div6"
+                                    "div7";
+
+            // ==============================
+            // container > div 1 ( wrapper div ) > div 4 ( wrapper div for badges ) > div 1 ( question 1 )
+            // ==============================
+
+            > div:nth-child( 1 ) {
+
+                // parent
+                grid-area : div1;
+
+                // children
+                display               : grid;
+                grid-template-rows    : auto auto; // answer row starts collapsed
+                grid-template-columns : 1fr auto;
+                align-items           : center;
+                justify-items         : start;
+                grid-gap              : 2.0rem 2.0rem;
+                grid-template-areas   : "h6 span"
+                                        "p     p";
+
+                position : relative;
+                width    : min( 80.0rem, 100% ); // browser will select the smaller of 80.0rem or 100%
+
+                opacity : 0; // needed for the opacity and slide up animation
+
+                transition : grid-template-rows 300ms ease-out;
+
+                > h6 {
+
+                    // parent
+                    grid-area : h6;
+
+                    @include h6-light-title;
+
+                    font-size : 2.2rem;
+
+                    transition : color 300ms ease-out;
+    
+                    @media all and ( max-width : $bp-1536 ) {
+
+                        justify-self : left;
+            
+                    } // end of container > div1 > div4 > div1 > h6 > bp-1536
+            
+                } // end of container > div1  > div4 > div1 > h6
+
+                span {
+                    
+                    // parent
+                    grid-area : span;
+
+                    display : inline-block;
+
+                    transition : opacity 300ms ease-out;
+
+                    svg {
+
+                        color : var( --gray-225 );
+
+                    } // end of container > div1 > div4 > div1 > span > svg
+
+                } // end of container > div1 > div4 > div1 > span
+
+                > p:nth-child( 3 ) {
+
+                    // parent
+                    grid-area : p;
+
+                    @include text-base-light;
+
+                    max-height : 0;
+
+                    opacity : 0;
+
+                    transition : max-height 300ms ease-out, opacity 300ms ease-out;
+
+                    @media all and ( max-width : $bp-1536 ) {
+
+                        justify-self : left;
+            
+                    } // end of container > div1 > div4 > div1 > p > bp-1536
+            
+                }  // end of container > div1 > div4 > div1 > p
+/*
+                // add the green-23-9 line on the left side using &::before
+                &::before {
+
+                    content    : '';
+                    position   : absolute;
+                    top        : 0;
+                    bottom     : 0;
+                    left       : -2.0rem;
+                    width      : 0.4rem;
+                    background : var( --green-23-9 );
+                    opacity    : 0;
+                    transition : opacity 300ms ease-out;
+
+                    @media all and ( max-width : $bp-920 ) {
+
+                        display : none;
+                
+                    } // end of container > div1 > div4 > div1 > &::before > bp-920
+
+                } // end of container > div1 > div4 > div1 > &::before
+
+                &.open::before { 
+                    
+                    opacity : 1;
+                
+                } // end of container > div1 > div4 > div1 > &.open::before
+*/
+                
+                &.open {
+
+                    grid-template-rows : auto 1fr;   // answer row grows to fit the text
+
+                }
+
+                &.open h6 { 
+
+                    color : var( --green-23-9 );
+                
+                } // end of container > div1 > div4 > div1 > &.open::before
+
+                &.open svg { 
+
+                    color : var( --green-23-9 );
+
+                    transform : rotate( 45deg ); 
+
+                } // end of container > div1 > div4 > div1 > &.open svg
+
+                &.open p:nth-child( 3 ) { 
+
+                    max-height : 5.919rem;
+
+                    opacity : 1;
+
+                    @media all and ( max-width : 679px ) {
+
+                        max-height : 79.9px;
+            
+                    } // end of container > div1 > div4 > div1 > &.open p:nth-child( 3 ) > 679px
+
+                    @media all and ( max-width : 509px ) {
+
+                        max-height : 106.53px;
+            
+                    } // end of container > div1 > div4 > div1 > &.open p:nth-child( 3 ) > 509px
+
+                    @media all and ( max-width : 411px ) {
+
+                        max-height : 133.16px;
+            
+                    } // end of container > div1 > div4 > div1 > &.open p:nth-child( 3 ) > 411px
+
+                    @media all and ( max-width : 356px ) {
+
+                        max-height : 159.8px;
+            
+                    } // end of container > div1 > div4 > div1 > &.open p:nth-child( 3 ) > 356px
+
+                } // end of container > div1 > div4 > div1 > &.open p:nth-child( 3 )
+
+            } // end of container > div1 > div4 > div1
+
+            // ==============================
+            // container > div 1 ( wrapper div ) > div 4 ( wrapper div for badges ) > div 2 ( question 2 )
+            // ==============================
+
+            > div:nth-child( 2 ) {
+
+                // parent
+                grid-area : div2;
+
+                // children
+                display               : grid;
+                grid-template-rows    : auto auto;
+                grid-template-columns : 1fr auto;
+                align-items           : center;
+                justify-items         : start;
+                grid-gap              : 2.0rem 2.0rem;
+                grid-template-areas   : "h6 span"
+                                        "p     p";
+
+                position : relative;
+                width    : min( 80.0rem, 100% ); // browser will select the smaller of 80.0rem or 100%
+
+                opacity : 0; // needed for the opacity and slide up animation
+
+                > h6 {
+
+                    // parent
+                    grid-area : h6;
+
+                    @include h6-light-title;
+
+                    font-size : 2.2rem;
+
+                    transition : color 300ms ease-out;
+
+                    @media all and ( max-width : $bp-1536 ) {
+
+                        justify-self : left;
+            
+                    } // end of container > div1 > div4 > div2 > h6 > bp-1536
+            
+                } // end of container > div1  > div4 > div2 > h6
+
+                span {
+                    
+                    // parent
+                    grid-area : span;
+
+                    display : inline-block;
+                    
+                    transition : opacity 300ms ease-out;
+
+                    svg {
+
+                        color : var( --gray-225 );
+
+                    } // end of container > div1 > div4 > div2 > span > svg
+
+                } // end of container > div1 > div4 > div2 > span
+
+                > p:nth-child( 3 ) {
+
+                    // parent
+                    grid-area : p;
+
+                    @include text-base-light;
+
+                    max-height : 0;
+
+                    opacity : 0;
+
+                    transition : max-height 300ms ease-out, opacity 300ms ease-out;
+
+                    @media all and ( max-width : $bp-1536 ) {
+
+                        justify-self : left;
+            
+                    } // end of container > div1 > div4 > div2 > p > bp-1536
+            
+                } // end of container > div1 > div4 > div2 > p
+
+                &.open h6 { 
+
+                    color : var( --green-23-9 );
+                
+                } // end of container > div1 > div4 > div2 > &.open::before
+    
+                &.open svg {
+
+                    color : var( --green-23-9 );
+
+                    transform : rotate( 45deg ); 
+
+                } // end of container > div1 > div4 > div2 > &.open svg
+
+                &.open p:nth-child( 3 ) { 
+
+                    max-height : 5.919rem;
+
+                    opacity : 1;
+
+                    @media all and ( max-width : 589px ) {
+
+                        max-height : 79.9px;
+            
+                    } // end of container > div1 > div4 > div2 > &.open p:nth-child( 3 ) > 589px
+
+                    @media all and ( max-width : 444px ) {
+
+                        max-height : 106.53px;
+            
+                    } // end of container > div1 > div4 > div2 > &.open p:nth-child( 3 ) > 444px
+
+                    @media all and ( max-width : 348px ) {
+
+                        max-height : 133.16px;
+            
+                    } // end of container > div1 > div4 > div2 > &.open p:nth-child( 3 ) > 348px
+
+                } // end of container > div1 > div4 > div2 > &.open p:nth-child( 3 )
+
+            } // end of container > div1 > div4 > div2
+
+            // ==============================
+            // container > div 1 ( wrapper div ) > div 4 ( wrapper div for badges ) > div 3 ( question 3 )
+            // ==============================
+
+            > div:nth-child( 3 ) {
+
+                // parent
+                grid-area : div3;
+
+                // children
+                display               : grid;
+                grid-template-rows    : auto auto;
+                grid-template-columns : 1fr auto;
+                align-items           : center;
+                justify-items         : start;
+                grid-gap              : 2.0rem 2.0rem;
+                grid-template-areas   : "h6 span"
+                                        "p     p";
+
+                position : relative;
+                width    : min( 80.0rem, 100% ); // browser will select the smaller of 80.0rem or 100%
+
+                opacity : 0; // needed for the opacity and slide up animation
+
+                > h6 {
+
+                    // parent
+                    grid-area : h6;
+
+                    @include h6-light-title;
+
+                    font-size : 2.2rem;
+
+                    transition : color 300ms ease-out;
+
+                    @media all and ( max-width : $bp-1536 ) {
+
+                        justify-self : left;
+            
+                    } // end of container > div1 > div4 > div3 > h6 > bp-1536
+            
+                } // end of container > div1  > div4 > div3 > h6
+
+                span {
+                    
+                    // parent
+                    grid-area : span;
+
+                    display : inline-block;
+                    
+                    transition : opacity 300ms ease-out;
+
+                    svg {
+
+                        color : var( --gray-225 );
+
+                    } // end of container > div1 > div4 > div3 > span > svg
+
+                } // end of container > div1 > div4 > div3 > span
+
+                > p:nth-child( 3 ) {
+
+                    // parent
+                    grid-area : p;
+
+                    @include text-base-light;
+
+                    max-height : 0;
+
+                    opacity : 0;
+
+                    transition : max-height 300ms ease-out, opacity 300ms ease-out;
+
+                    @media all and ( max-width : $bp-1536 ) {
+
+                        justify-self : left;
+            
+                    } // end of container > div1 > div4 > div3 > p > bp-1536
+            
+                } // end of container > div1 > div4 > div3 > p
+
+                &.open h6 { 
+
+                    color : var( --green-23-9 );
+                
+                } // end of container > div1 > div4 > div2 > &.open::before
+
+                &.open svg {
+
+                    color : var( --green-23-9 );
+
+                    transform : rotate( 45deg ); 
+
+                } // end of container > div1 > div4 > div3 > &.open svg
+
+                &.open p:nth-child( 3 ) { 
+
+                    max-height : 5.919rem;
+
+                    opacity : 1;
+
+                    @media all and ( max-width : 517px ) {
+
+                        max-height : 79.9px;
+            
+                    } // end of container > div1 > div4 > div3 > &.open p:nth-child( 3 ) > 517px
+
+                    @media all and ( max-width : 377px ) {
+
+                        max-height : 106.53px;
+            
+                    } // end of container > div1 > div4 > div3 > &.open p:nth-child( 3 ) > 377px
+
+                    @media all and ( max-width : 325px ) {
+
+                        max-height : 133.16px;
+            
+                    } // end of container > div1 > div4 > div3 > &.open p:nth-child( 3 ) > 325px
+
+                } // end of container > div1 > div4 > div3 > &.open p:nth-child( 3 )
+
+            } // end of container > div1 > div4 > div3
+
+            // ==============================
+            // container > div 1 ( wrapper div ) > div 4 ( wrapper div for badges ) > div 4 ( question 4 )
+            // ==============================
+
+            > div:nth-child( 4 ) {
+
+                // parent
+                grid-area : div4;
+
+                // children
+                display               : grid;
+                grid-template-rows    : auto auto;
+                grid-template-columns : 1fr auto;
+                align-items           : center;
+                justify-items         : start;
+                grid-gap              : 2.0rem 2.0rem;
+                grid-template-areas   : "h6 span"
+                                        "p     p";
+
+                position : relative;
+                width    : min( 80.0rem, 100% ); // browser will select the smaller of 80.0rem or 100%
+
+                opacity : 0; // needed for the opacity and slide up animation
+
+                > h6 {
+
+                    // parent
+                    grid-area : h6;
+
+                    @include h6-light-title;
+
+                    font-size : 2.2rem;
+
+                    transition : color 300ms ease-out;
+
+                    @media all and ( max-width : $bp-1536 ) {
+
+                        justify-self : left;
+            
+                    } // end of container > div1 > div4 > div4 > h6 > bp-1536
+            
+                } // end of container > div1  > div4 > div4 > h6
+
+                span {
+                    
+                    // parent
+                    grid-area : span;
+
+                    display : inline-block;
+                    
+                    transition : opacity 300ms ease-out;
+
+                    svg {
+
+                        color : var( --gray-225 );
+
+                    } // end of container > div1 > div4 > div4 > span > svg
+
+                } // end of container > div1 > div4 > div4 > span
+
+                > p:nth-child( 3 ) {
+
+                    // parent
+                    grid-area : p;
+
+                    @include text-base-light;
+
+                    max-height : 0;
+
+                    opacity : 0;
+
+                    transition : max-height 300ms ease-out, opacity 300ms ease-out;
+
+                    @media all and ( max-width : $bp-1536 ) {
+
+                        justify-self : left;
+            
+                    } // end of container > div1 > div4 > div4 > p > bp-1536
+            
+                } // end of container > div1 > div4 > div4 > p
+
+                &.open h6 { 
+
+                    color : var( --green-23-9 );
+                
+                } // end of container > div1 > div4 > div2 > &.open::before
+
+                &.open svg {
+
+                    color : var( --green-23-9 );
+
+                    transform : rotate( 45deg ); 
+
+                } // end of container > div1 > div4 > div4 > &.open svg
+
+                &.open p:nth-child( 3 ) { 
+
+                    max-height : 5.919rem;
+
+                    opacity : 1;
+
+                    @media all and ( max-width : 779px ) {
+
+                        max-height : 79.9px;
+            
+                    } // end of container > div1 > div4 > div4 > &.open p:nth-child( 3 ) > 779px
+
+                    @media all and ( max-width : 547px ) {
+
+                        max-height : 106.53px;
+            
+                    } // end of container > div1 > div4 > div4 > &.open p:nth-child( 3 ) > 547px
+
+                    @media all and ( max-width : 449px ) {
+
+                        max-height : 133.16px;
+            
+                    } // end of container > div1 > div4 > div4 > &.open p:nth-child( 3 ) > 449px
+
+                    @media all and ( max-width : 392px ) {
+
+                        max-height : 159.8px;
+            
+                    } // end of container > div1 > div4 > div4 > &.open p:nth-child( 3 ) > 392px
+
+                    @media all and ( max-width : 345px ) {
+
+                        max-height : 186.43px;
+            
+                    } // end of container > div1 > div4 > div4 > &.open p:nth-child( 3 ) > 345px
+
+                } // end of container > div1 > div4 > div4 > &.open p:nth-child( 3 )
+
+            } // end of container > div1 > div4 > div4
+
+            // ==============================
+            // container > div 1 ( wrapper div ) > div 4 ( wrapper div for badges ) > div 5 ( question 5 )
+            // ==============================
+
+            > div:nth-child( 5 ) {
+
+                // parent
+                grid-area : div5;
+
+                // children
+                display               : grid;
+                grid-template-rows    : auto auto;
+                grid-template-columns : 1fr auto;
+                align-items           : center;
+                justify-items         : start;
+                grid-gap              : 2.0rem 2.0rem;
+                grid-template-areas   : "h6 span"
+                                        "p     p";
+
+                position : relative;
+                width    : min( 80.0rem, 100% ); // browser will select the smaller of 80.0rem or 100%
+
+                opacity : 0; // needed for the opacity and slide up animation
+
+                > h6 {
+
+                    // parent
+                    grid-area : h6;
+
+                    @include h6-light-title;
+
+                    font-size : 2.2rem;
+
+                    transition : color 300ms ease-out;
+
+                    @media all and ( max-width : $bp-1536 ) {
+
+                        justify-self : left;
+            
+                    } // end of container > div1 > div4 > div5 > h6 > bp-1536
+            
+                } // end of container > div1  > div4 > div5 > h6
+
+                span {
+                    
+                    // parent
+                    grid-area : span;
+
+                    display : inline-block;
+                    
+                    transition : opacity 300ms ease-out;
+
+                    svg {
+
+                        color : var( --gray-225 );
+
+                    } // end of container > div1 > div4 > div5 > span > svg
+
+                } // end of container > div1 > div4 > div5 > span
+
+                > p:nth-child( 3 ) {
+
+                    // parent
+                    grid-area : p;
+
+                    @include text-base-light;
+
+                    max-height : 0;
+
+                    opacity : 0;
+
+                    transition : max-height 300ms ease-out, opacity 300ms ease-out;
+
+                    @media all and ( max-width : $bp-1536 ) {
+
+                        justify-self : left;
+            
+                    } // end of container > div1 > div4 > div5 > p > bp-1536
+            
+                } // end of container > div1 > div4 > div5 > p
+
+                &.open h6 { 
+
+                    color : var( --green-23-9 );
+                
+                } // end of container > div1 > div4 > div2 > &.open::before
+
+                &.open svg {
+
+                    color : var( --green-23-9 );
+
+                    transform : rotate( 45deg ); 
+
+                } // end of container > div1 > div4 > div5 > &.open svg
+
+                &.open p:nth-child( 3 ) { 
+
+                    max-height : 5.919rem;
+
+                    opacity : 1;
+
+                    @media all and ( max-width : 609px ) {
+
+                        max-height : 79.9px;
+            
+                    } // end of container > div1 > div4 > div5 > &.open p:nth-child( 3 ) > 609px
+
+                    @media all and ( max-width : 451px ) {
+
+                        max-height : 106.53px;
+            
+                    } // end of container > div1 > div4 > div5 > &.open p:nth-child( 3 ) > 451px
+
+                    @media all and ( max-width : 360px ) {
+
+                        max-height : 133.16px;
+            
+                    } // end of container > div1 > div4 > div5 > &.open p:nth-child( 3 ) > 360px
+
+                    @media all and ( max-width : 322px ) {
+
+                        max-height : 159.8px;
+            
+                    } // end of container > div1 > div4 > div5 > &.open p:nth-child( 3 ) > 322px
+
+                } // end of container > div1 > div4 > div5 > &.open p:nth-child( 3 )
+
+            } // end of container > div1 > div4 > div5
+
+            // ==============================
+            // container > div 1 ( wrapper div ) > div 4 ( wrapper div for badges ) > div 6 ( question 6 )
+            // ==============================
+
+            > div:nth-child( 6 ) {
+
+                // parent
+                grid-area : div6;
+
+                // children
+                display               : grid;
+                grid-template-rows    : auto auto;
+                grid-template-columns : 1fr auto;
+                align-items           : center;
+                justify-items         : start;
+                grid-gap              : 2.0rem 2.0rem;
+                grid-template-areas   : "h6 span"
+                                        "p     p";
+
+                position : relative;
+                width    : min( 80.0rem, 100% ); // browser will select the smaller of 80.0rem or 100%
+
+                opacity : 0; // needed for the opacity and slide up animation
+
+                > h6 {
+
+                    // parent
+                    grid-area : h6;
+
+                    @include h6-light-title;
+
+                    font-size : 2.2rem;
+
+                    transition : color 300ms ease-out;
+
+                    @media all and ( max-width : $bp-1536 ) {
+
+                        justify-self : left;
+            
+                    } // end of container > div1 > div4 > div6 > h6 > bp-1536
+            
+                } // end of container > div1  > div4 > div6 > h6
+
+                span {
+                    
+                    // parent
+                    grid-area : span;
+
+                    display : inline-block;
+                    
+                    transition : opacity 300ms ease-out;
+
+                    svg {
+
+                        color : var( --gray-225 );
+
+                    } // end of container > div1 > div4 > div6 > span > svg
+
+                } // end of container > div1 > div4 > div6 > span
+
+                > p:nth-child( 3 ) {
+
+                    // parent
+                    grid-area : p;
+
+                    @include text-base-light;
+
+                    max-height : 0;
+
+                    opacity : 0;
+
+                    transition : max-height 300ms ease-out, opacity 300ms ease-out;
+
+                    @media all and ( max-width : $bp-1536 ) {
+
+                        justify-self : left;
+            
+                    } // end of container > div1 > div4 > div6 > p > bp-1536
+            
+                } // end of container > div1 > div4 > div6 > p
+
+                &.open h6 { 
+
+                    color : var( --green-23-9 );
+                
+                } // end of container > div1 > div4 > div2 > &.open::before
+
+                &.open svg {
+
+                    color : var( --green-23-9 );
+
+                    transform : rotate( 45deg ); 
+
+                } // end of container > div1 > div4 > div6 > &.open svg
+
+                &.open p:nth-child( 3 ) { 
+
+                    max-height : 5.919rem;
+
+                    opacity : 1;
+
+                    @media all and ( max-width : 534px ) {
+
+                        max-height : 79.9px;
+            
+                    } // end of container > div1 > div4 > div6 > &.open p:nth-child( 3 ) > 534px
+
+                    @media all and ( max-width : 418px ) {
+
+                        max-height : 106.53px;
+            
+                    } // end of container > div1 > div4 > div6 > &.open p:nth-child( 3 ) > 418px
+
+                    @media all and ( max-width : 327px ) {
+
+                        max-height : 133.16px;
+            
+                    } // end of container > div1 > div4 > div6 > &.open p:nth-child( 3 ) > 327px
+
+                } // end of container > div1 > div4 > div6 > &.open p:nth-child( 3 )
+
+            } // end of container > div1 > div4 > div6
+
+            // ==============================
+            // container > div 1 ( wrapper div ) > div 4 ( wrapper div for badges ) > div 7 ( question 7 )
+            // ==============================
+
+            > div:nth-child( 7 ) {
+
+                // parent
+                grid-area : div7;
+
+                // children
+                display               : grid;
+                grid-template-rows    : auto auto;
+                grid-template-columns : 1fr auto;
+                align-items           : center;
+                justify-items         : start;
+                grid-gap              : 2.0rem 2.0rem;
+                grid-template-areas   : "h6 span"
+                                        "p     p";
+
+                position : relative;
+                width    : min( 80.0rem, 100% ); // browser will select the smaller of 80.0rem or 100%
+
+                opacity : 0; // needed for the opacity and slide up animation
+
+                > h6 {
+
+                    // parent
+                    grid-area : h6;
+
+                    @include h6-light-title;
+
+                    font-size : 2.2rem;
+
+                    transition : color 300ms ease-out;
+
+                    @media all and ( max-width : $bp-1536 ) {
+
+                        justify-self : left;
+            
+                    } // end of container > div1 > div4 > div7 > h6 > bp-1536
+            
+                } // end of container > div1  > div4 > div7 > h6
+
+                span {
+                    
+                    // parent
+                    grid-area : span;
+
+                    display : inline-block;
+                    
+                    transition : opacity 300ms ease-out;
+
+                    svg {
+
+                        color : var( --gray-225 );
+
+                    } // end of container > div1 > div4 > div7 > span > svg
+
+                } // end of container > div1 > div4 > div7 > span
+
+                > p:nth-child( 3 ) {
+
+                    // parent
+                    grid-area : p;
+
+                    @include text-base-light;
+
+                    max-height : 0;
+
+                    opacity : 0;
+
+                    transition : max-height 300ms ease-out, opacity 300ms ease-out;
+
+                    @media all and ( max-width : $bp-1536 ) {
+
+                        justify-self : left;
+            
+                    } // end of container > div1 > div4 > div7 > p > bp-1536
+            
+                } // end of container > div1 > div4 > div7 > p
+
+                &.open h6 { 
+
+                    color : var( --green-23-9 );
+                
+                } // end of container > div1 > div4 > div2 > &.open::before
+
+                &.open svg {
+
+                    color : var( --green-23-9 );
+
+                    transform : rotate( 45deg ); 
+
+                } // end of container > div1 > div4 > div7 > &.open svg
+
+                &.open p:nth-child( 3 ) { 
+
+                    max-height : 2.959rem;
+
+                    opacity : 1;
+
+                    @media all and ( max-width : 559px ) {
+
+                        max-height : 53.16px;
+            
+                    } // end of container > div1 > div4 > div6 > &.open p:nth-child( 3 ) > 559px
+
+                    @media all and ( max-width : 336px ) {
+
+                        max-height : 79.9px;
+            
+                    } // end of container > div1 > div4 > div6 > &.open p:nth-child( 3 ) > 336px
+
+                } // end of container > div1 > div4 > div7 > &.open p:nth-child( 3 )
+
+            } // end of container > div1 > div4 > div7
+
+        } // end of container > div1 > div4
+
+    } // end of container > div1
+
+    // ==============================
+    // container > div 2 ( animating backgrounds )
+    // ==============================
+
+    > div:nth-child( 2 ) {
+
+        display : block; // hide the blob and show the animating backgrounds
+        z-index : 0; // remember, this container has to sit behind the parent container
+        // which has a z-index of 1
+
+        opacity : 1;
+
+        display : none;
+
+        @media all and ( max-width : $bp-1536 ) {
+
+            //margin : 40.0rem 0 0 0;
+
+        } // end of container > div2 > bp-1536
+
+    } // end of container > div2
+
+} // end of container
+

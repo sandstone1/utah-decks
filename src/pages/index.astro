@@ -22,6 +22,8 @@ import ServicesComponent from '../components/react/services/services-v2';
 import WhyChooseUsComponent from '../components/react/why-choose-us/why-choose-us-v4';
 // import in the Owners Story component
 import OwnersStoryComponent from '../components/react/owners-story/owners-story-v2';
+// import in the Faqs component
+import FaqsHomeComponent from '../components/react/faqs/faqs-home-v2';
 // import in the Areas We Serve component
 import AreasWeServeComponent from '../components/react/areas-we-serve/areas-we-serve-v2';
 // import in the Ready To Transform component
@@ -209,7 +211,7 @@ const srcset = `${ img480 } 480w, ${ img1032 } 1032w, ${ img1376 } 1376w, ${ img
         {
             /*
                 // ==============================
-                // container > div 3 ( why choose us )
+                // container > div 7 ( why choose us )
                 // ==============================
             */
         }
@@ -218,7 +220,7 @@ const srcset = `${ img480 } 480w, ${ img1032 } 1032w, ${ img1376 } 1376w, ${ img
         {
             /*
                 // ==============================
-                // container > div 7 ( owners story )
+                // container > div 8 ( owners story )
                 // ==============================
             */
         }
@@ -227,7 +229,16 @@ const srcset = `${ img480 } 480w, ${ img1032 } 1032w, ${ img1376 } 1376w, ${ img
         {
             /*
                 // ==============================
-                // container > div 8 ( areas we serve )
+                // container > div 9 ( faqs )
+                // ==============================
+            */
+        }
+        <FaqsHomeComponent client:visible />
+
+        {
+            /*
+                // ==============================
+                // container > div 10 ( areas we serve )
                 // ==============================
             */
         }
@@ -236,7 +247,7 @@ const srcset = `${ img480 } 480w, ${ img1032 } 1032w, ${ img1376 } 1376w, ${ img
         {
             /*
                 // ==============================
-                // container > div 9 ( ready to transform )
+                // container > div 11 ( ready to transform )
                 // ==============================
             */
         }
