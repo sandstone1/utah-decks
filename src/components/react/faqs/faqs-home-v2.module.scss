@@ -102,8 +102,8 @@
     // background : var( --blue-85-2 );
     background : var( --gray-872 );
     // background : var( --yellow-20 );
-    // background : var( --gray-868 );
-    // background-image : linear-gradient( to bottom, rgba( 32, 40, 52, 0.975 ),  rgba( 32, 40, 52, 0.975 ) ), url( /images/mj_tree_bark_04_500.webp );
+    background : var( --gray-868 );
+    background-image : linear-gradient( to bottom, rgba( 32, 40, 52, 0.975 ),  rgba( 32, 40, 52, 0.975 ) ), url( /images/mj_tree_bark_04_500.webp );
     // background-size  : cover;
     // background-image : linear-gradient( to bottom, rgba( 32, 40, 52, 0.80 ),  rgba( 32, 40, 52, 0.80 ) ), url( /textures/brick_wall.png ); // green-290
 
@@ -1067,7 +1067,7 @@
 
         opacity : 1;
 
-        // display : none;
+        display : none;
 
         @media all and ( max-width : $bp-1536 ) {
 
