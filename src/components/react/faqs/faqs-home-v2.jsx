@@ -3,8 +3,10 @@
 
 // import in the useEffect, useRef hooks
 import { useEffect, useRef } from 'react';
-// import in Animating Gradient Blur Component
-import AnimatingGradientBackground from '../animations/animating-gradient/animating-gradient-background-v24';
+// import in Animating Gradient Blur component
+import AnimatingGradientBackground from '../animations/animating-gradient/animating-gradient-background-v26';
+// import in the Circle component
+import CircleComponent from '../animations/circle/circle-v8';
 // import in the Material Design phone icon
 import { MdOutlinePhoneAndroid } from 'react-icons/md';
 // import in the Font Awesome plus icon
@@ -1792,6 +1794,7 @@ export default function FaqsHomeComponent() {
             {
                 /*
                     <AnimatingGradientBackground />
+                    <CircleComponent />
                 */
             }
             <div>

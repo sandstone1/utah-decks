@@ -100,9 +100,12 @@
     background : var( --blue-83 );
     background : var( --blue-84 );
     // background : var( --blue-85-2 );
-    // background : var( --blue-85-2 );
     background : var( --gray-872 );
     // background : var( --yellow-20 );
+    // background : var( --gray-868 );
+    // background-image : linear-gradient( to bottom, rgba( 32, 40, 52, 0.975 ),  rgba( 32, 40, 52, 0.975 ) ), url( /images/mj_tree_bark_04_500.webp );
+    // background-size  : cover;
+    // background-image : linear-gradient( to bottom, rgba( 32, 40, 52, 0.80 ),  rgba( 32, 40, 52, 0.80 ) ), url( /textures/brick_wall.png ); // green-290
 
     // ==============================
     // end of background
@@ -122,6 +125,20 @@
 
     // ==============================
     // end of tighten up side margins
+    // ==============================
+
+    // ==============================
+    // remove or decrease the opacity of the tree bark background on mobile devices
+    // ==============================
+
+    @media all and ( max-width : $bp-620 ) {
+
+        background : var( --gray-872 );
+    
+    } // end of container > bp-620
+
+    // ==============================
+    // end of remove or decrease the decrease opacity of the tree bark background on mobile devices
     // ==============================
 
     // ==============================
@@ -1050,7 +1067,7 @@
 
         opacity : 1;
 
-        display : none;
+        // display : none;
 
         @media all and ( max-width : $bp-1536 ) {
 
