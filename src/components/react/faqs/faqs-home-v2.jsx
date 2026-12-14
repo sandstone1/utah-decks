@@ -1799,7 +1799,7 @@ export default function FaqsHomeComponent() {
             }
             <div>
 
-                <CircleComponent />
+                <AnimatingGradientBackground />
 
             </div>
 
