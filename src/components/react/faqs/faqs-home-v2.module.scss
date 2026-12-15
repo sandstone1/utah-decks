@@ -90,7 +90,7 @@
 
     justify-items         : center;
 
-    position : relative; // needed for wave shape
+    position : relative; // needed for wave shape and for the &::before selector
     padding  : 12.0rem 0 12.0rem 0;
 
     // ==============================
@@ -105,7 +105,31 @@
     //background : var( --gray-868 );
     //background-image : linear-gradient( to bottom, rgba( 32, 40, 52, 0.975 ),  rgba( 32, 40, 52, 0.975 ) ), url( /images/mj_tree_bark_04_500.webp );
     // background-size  : cover;
-    // background-image : linear-gradient( to bottom, rgba( 32, 40, 52, 0.80 ),  rgba( 32, 40, 52, 0.80 ) ), url( /textures/brick_wall.png ); // green-290
+    // background-image : linear-gradient( to bottom, rgba( 32, 40, 52, 0.80 ),  rgba( 32, 40, 52, 0.80 ) ), url( /textures/brick_wall.png ); // gray-872
+    /*
+    background : linear-gradient(
+        to bottom,
+        var( --gray-872 ) 40%,
+        var( --blue-85 ) 40% 60%,
+        var( --gray-872 ) 60%
+    );
+    */
+    /*
+    &::before {
+        content    : '';
+        position   : absolute;
+        top        : 40%;
+        left       : 0;
+        right      : 0;
+        height     : 20%;
+        // background : linear-gradient( rgba( 0, 74, 173, 0.80 ), rgba( 0, 74, 173, 0.80 ) ), url( /textures/brick_wall.png ); // --blue-84 and --blue-85-2
+        background : linear-gradient( to bottom, rgba( 32, 40, 52, 0.975 ),  rgba( 32, 40, 52, 0.975 ) ), url( /images/mj_tree_bark_04_500.webp );
+        background : linear-gradient( to bottom, rgba( 32, 40, 52, 0.95 ),  rgba( 32, 40, 52, 0.95 ) ), url( /images/mj_abstract_16_2560.webp );
+        //background : linear-gradient( to bottom, rgba( 32, 40, 52, 0.90 ),  rgba( 32, 40, 52, 0.90 ) ), url( /images/adobe_preview_79.jpg );
+        //background : linear-gradient( rgba( 0, 74, 173, 0.80 ), rgba( 0, 74, 173, 0.80 ) ), url( /textures/linen.png );
+        //background : linear-gradient( to bottom, rgba( 0, 74, 173, 0.90 ),  rgba( 0, 74, 173, 0.90 ) ), url( /images/mj_abstract_16_2560.webp );
+    }
+    */
 
     // ==============================
     // end of background
