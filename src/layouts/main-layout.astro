@@ -196,7 +196,7 @@ const { user } = Astro.locals;
                 // utm code - part 1 of 3
                 const params = new URLSearchParams( window.location.search );
 
-                [ 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'gclid' ].forEach( key => {
+                [ 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid' ].forEach( key => {
                     if ( params.has( key ) ) sessionStorage.setItem( key, params.get( key ) );
                 } );
 

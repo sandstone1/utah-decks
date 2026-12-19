@@ -176,17 +176,32 @@ import styles from './get-started.module.scss';
                         const baseUrl = 'https://api.leadconnectorhq.com/widget/booking/RrMEXlzJ4Y5xHRCSJ0OP';
                         const utmParams = new URLSearchParams();
 
-                        [ 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid' ].forEach( key =>
+                        [ 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid' ].forEach( key =>
                             {
-                                if ( params.has( key ) ) utmParams.set( key, params.get( key ) );
+                                // if the current URL has the value ( for example gclid=abc123 ),
+                                // it saves it in the browser's sessionStorage, a small storage
+                                // area that lasts until the visitor closes the tab
+                                if ( params.has( key ) ) sessionStorage.setItem( key, params.get( key ) );
+                                // it reads back whatever is saved for that key. That could be
+                                // the value just saved from this page, or one saved earlier when
+                                // the visitor first landed on another page
+                                const value = sessionStorage.getItem( key );
+                                // if a saved value exists, it adds it to the calendar's URL so GHL receives it
+
+                                // for Scott, that means:
+                                // 1 - he lands on /get-started from the ad, gclid=abc123 is in the URL, and it gets saved
+                                // 2 - he clicks over to /pergolas, where the URL no longer has the gclid, but it's still saved
+                                // 3 - the pergolas calendar loads with the saved gclid, so GHL records him as a Google Ads lead
+                                if ( value ) utmParams.set( key, value );
                             }
                         );
 
+                        // this line builds the calendar URL with the above list :
+                        // https://api.leadconnectorhq.com/widget/booking/RrMEXlzJ4Y5xHRCSJ0OP??utm_source=google&utm_medium=cpc&gclid=Cj0KCQiA123xyz
+                        // so when the person books, GHL reads those parameters from the calendar URL and saves
+                        // them to the contact's UTM and Google Click ID fields
                         iframe.src = utmParams.toString() ? `${ baseUrl }?${ utmParams.toString() }` : baseUrl;
                     }
-
-                    // run on initial page load
-                    // loadCalendarWithUtms();
 
                     // re-run on every Astro client-side navigation
                     document.addEventListener( 'astro:page-load', loadCalendarWithUtms );

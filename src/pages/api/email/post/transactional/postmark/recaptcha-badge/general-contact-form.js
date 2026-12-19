@@ -165,6 +165,7 @@ export async function POST( { request, cookies } ) {
     const utm_medium   = body.utm_medium;
     const utm_campaign = body.utm_campaign;
     const utm_term     = body.utm_term;
+    const utm_content  = body.utm_content;
     const gclid        = body.gclid;
     // organic search tracking for website form submissions - part 3 of 3
     const referrer     = body.referrer;
@@ -578,6 +579,7 @@ export async function POST( { request, cookies } ) {
                         utm_medium   : utm_medium,
                         utm_campaign : utm_campaign,
                         utm_term     : utm_term,
+                        utm_content  : utm_content,
                         gclid        : gclid,
                         // facebook ad click id and browser id from the pixel cookies, saved on the
                         // contact so later pipeline events can be sent back to Meta

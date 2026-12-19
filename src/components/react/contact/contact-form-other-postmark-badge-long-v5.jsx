@@ -869,6 +869,7 @@ export default function ContactFormComponent() {
         } // end of if
 
         // STEP 5
+        // utm code - part 2 of 3
         /*
             Add UTM parameters to our forms so that we know where each lead came from
             ( Google, Facebook, etc. ) and which campaign brought them in. Saved to
@@ -879,6 +880,7 @@ export default function ContactFormComponent() {
         const utm_medium   = sessionStorage.getItem( 'utm_medium' )   || '';
         const utm_campaign = sessionStorage.getItem( 'utm_campaign' ) || '';
         const utm_term     = sessionStorage.getItem( 'utm_term' )     || '';
+        const utm_content  = sessionStorage.getItem( 'utm_content' )  || '';
         const gclid        = sessionStorage.getItem( 'gclid' )        || '';
 
         // STEP 6
@@ -912,6 +914,7 @@ export default function ContactFormComponent() {
                         utm_medium   : utm_medium,
                         utm_campaign : utm_campaign,
                         utm_term     : utm_term,
+                        utm_content  : utm_content,
                         gclid        : gclid,
                         referrer     : referrer
                     }
