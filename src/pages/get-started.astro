@@ -313,11 +313,15 @@ import styles from './get-started.module.scss';
     */
 }
 
-<!--
-    this script's job is to tell Facebook's browser-side pixel "a real booking just happened"
-    the moment someone completes a booking inside the GHL calendar iframe, the same way our
-    contact form already does for its own contact form submissions
--->
+{
+    /*
+        <!--
+            this script's job is to tell Facebook's browser-side pixel "a real booking just happened"
+            the moment someone completes a booking inside the GHL calendar iframe, the same way our
+            contact form already does for its own contact form submissions
+        -->
+    */
+}
 <script is:inline>
 
     function setupGhlMessageListener() {
@@ -328,7 +332,7 @@ import styles from './get-started.module.scss';
         // fixed form id; instead it reads window.ghlFormId when a booking happens and
         // without this, every booking would get the form id of the first calendar
         // page the visitor loaded, even if they booked on a different page
-        window.ghlFormId = 'Calendar Booking - Pergolas Page';
+        window.ghlFormId = 'Calendar Booking - Get Started Page';
 
         // use this to make sure we only attach one listener
         if ( window.ghlListenerAttached ) return;

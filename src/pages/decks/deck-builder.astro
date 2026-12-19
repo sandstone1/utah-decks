@@ -1,0 +1,419 @@
+---
+
+
+// import in the Layout component
+import Layout from '../../layouts/main-layout.astro';
+// import in the Hero header component
+import HeroHeaderComponent from '../../components/react/hero/hero-header';
+// import in the Trust Signals component
+import TrustSignalsComponent from '../../components/react/trust-signals/trust-signals-v1';
+// import in the Recent Work component
+import RecentWorkComponent from '../../components/react/recent-work/recent-work-v1';
+// import in the Deck Builder Intro component
+import DeckBuilderIntroComponent from '../../components/react/deck-builder/deck-builder-intro-v1';
+// import in the Deck Repair Includes component
+import DeckRepairIncludesComponent from '../../components/react/deck-repair/deck-repair-includes-v1';
+// import in the Deck Repair Signs component
+import DeckRepairSignsComponent from '../../components/react/deck-repair/deck-repair-signs-v1';
+// import in the Get Started component
+import GetStartedComponent from '../../components/react/get-started/get-started-v2';
+// import in the Best Time of the Year to Repair component
+import BestTimeOfTheYearToRepairComponent from '../../components/react/deck-repair/best-time-of-the-year-to-repair-v2';
+// import in the Reviews component
+import ReviewsComponent from '../../components/react/reviews/reviews-v1';
+// import in the Owners Story component
+import OwnersStoryComponent from '../../components/react/owners-story/owners-story-v3';
+// import in the Our Pledge component
+import OurPledgeComponent from '../../components/react/our-pledge/our-pledge-v2';
+// import in the Areas We Serve component
+import AreasWeServeComponent from '../../components/react/areas-we-serve/areas-we-serve-v2';
+// import in the Ready To Transform component
+import ReadyToTransformComponent from '../../components/react/ready-to-transform/ready-to-transform-v3';
+// import in our stylesheet
+import styles from './deck-builder.module.scss';
+
+---
+
+<Layout>
+
+    {
+        /*
+            page specific meta tags
+        */
+    }
+    <!-- page specific meta tags -->
+    <meta slot="head" name="keywords" content='custom deck builder Midvale, deck builder Salt Lake City, deck builder Utah, composite deck installation Utah, Trex deck installer Utah, TimberTech deck builder Utah, custom deck stairs, composite deck railing installation, deck builder Salt Lake County, deck builder Utah County, deck builder Davis County, Utah Decks' />
+    <meta slot="head" name="description" content='Custom deck builder in Midvale serving Northern Utah. Trex & TimberTech composite decks with no staining or sealing. Free on-site design and estimate.' />
+    <meta slot="head" property="og:image" content='https://utahdecks.net/images/mj_decks_replacement_05_1200.jpg' />
+    <meta slot="head" property="og:title" content='Custom Deck Builder in Midvale, UT | Utah Decks & Pergolas' />
+    <meta slot="head" property="og:description" content='Custom deck builder in Midvale serving Northern Utah. Trex & TimberTech composite decks with no staining or sealing. Free on-site design and estimate.' />
+    <meta slot="head" property="og:site_name" content='Utah Decks & Pergolas' />
+    <meta slot="head" property="og:url" content='https://utahdecks.net/decks/deck-builder' />
+    <meta slot="head" property="og:type" content='website' />
+    <meta slot="head" property="og:locale" content="en_US" />
+    <link slot="head" rel="canonical" href="https://utahdecks.net/decks/deck-builder" />
+    <title slot="head">Custom Deck Builder in Midvale, UT | Utah Decks & Pergolas</title>
+
+    <!-- stop Google from crawling this site until I have an office address on the site -->
+    <!-- remove this line of code and think about updating my public/robots.txt file when I'm ready -->
+    <!-- <meta name="robots" content="noindex, nofollow" /> -->
+
+    <!-- speed optimization -->
+    <!-- wood hero preload : mobile -->
+    <link
+        slot="head"
+        rel="preload"
+        as="image"
+        href="/images/mj_wood_texture_02_512.webp"
+        media="( max-width : 480px )"
+        fetchpriority="high"
+    />
+
+    <!-- wood hero preload : larger screens -->
+    <link
+        slot="head"
+        rel="preload"
+        as="image"
+        href="/images/mj_wood_texture_02_1024.webp"
+        media="( min-width : 481px )"
+        fetchpriority="high"
+    />
+    <!-- end of speed optimization -->
+
+    <!-- page content -->
+    {
+        /*
+            // ==============================
+            // container
+            // ==============================
+        */
+    }
+
+    <div class={ styles.deckBuilderContainer } id="calendar-section">
+
+        {
+            /*
+                // ==============================
+                // container > ( hero component )
+                // ==============================
+            */
+        }
+        <HeroHeaderComponent client:load />
+
+        {
+            /*
+                // ==============================
+                // container ( trust signals )
+                // ==============================
+            */
+        }
+        <TrustSignalsComponent client:load />
+
+        {
+            /*
+                // ==============================
+                // container > div 3 ( wrapper div )
+                // ==============================
+            */
+        }
+        <div>
+
+            {
+                /*
+                    // ==============================
+                    // container > div 3 ( wrapper div ) > div 1 ( section title )
+                    // ==============================
+                */
+            }
+            <div>
+    
+                <h1 class="deck-builder-page-h1">Free Custom <span style={ { color : 'var( --green-290 )' } }>Deck Design & Estimate</span> in Midvale, UT</h1>
+    
+                <picture>
+                    <source 
+                        srcset="/images/underline_gray_870_02_512.png"
+                        type="image/png"
+                    />
+                    <img
+                        class="contact-page-image-underline"
+                        src="/images/underline_gray_870_02_512.png"
+                        width="512"
+                        height="48"
+                        loading="eager"
+                        fetchpriority="high"
+                        alt="Gray underline"
+                    />
+                </picture>
+    
+                <p class="drop-cap">
+                    Planning a new deck? We'll come out, design it around your home and yard,
+                    and give you clear, upfront pricing on a low-maintenance composite
+                    deck — free, fast, and no pressure. Just pick a time below.
+                </p>
+
+            </div>
+
+            {
+                /*
+                    // ==============================
+                    // container > div 3 > div 2 ( GHL calendar )
+                    // ==============================
+                */
+            }
+            <div>
+
+                <iframe allow="payment" style="width: 100%;border:none;overflow: hidden;" scrolling="no" id="ghl-calendar"></iframe>
+
+                <!--
+                    comment out the script below and replace with the following 2 scripts
+                -->
+                <!-- <script is:inline src="https://link.msgsndr.com/js/form_embed.js" type="text/javascript"></script> -->
+
+                <!--
+                    the loadCalendarWithUtms() function sets the iframe's src to include UTM parameters, fixing
+                    the UTM Facebook lead attribution issue; in other words, we should be able to see the FB UTM
+                    parameters inside GHL and thereby know when a FB lead books an appointment
+                -->
+                <script is:inline>
+                    function loadCalendarWithUtms() {
+                        const iframe = document.getElementById( 'ghl-calendar' );
+                        if ( !iframe ) return;
+
+                        const params = new URLSearchParams( window.location.search );
+                        const baseUrl = 'https://api.leadconnectorhq.com/widget/booking/RrMEXlzJ4Y5xHRCSJ0OP';
+                        const utmParams = new URLSearchParams();
+
+                        [ 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid' ].forEach( key =>
+                            {
+                                if ( params.has( key ) ) utmParams.set( key, params.get( key ) );
+                            }
+                        );
+
+                        iframe.src = utmParams.toString() ? `${ baseUrl }?${ utmParams.toString() }` : baseUrl;
+                    }
+
+                    // run on initial page load
+                    // loadCalendarWithUtms();
+
+                    // re-run on every Astro client-side navigation
+                    document.addEventListener( 'astro:page-load', loadCalendarWithUtms );
+                </script>
+
+                <!-- 
+                    due to using Astro view transitions, we had to modify the script tag above to
+                    re-inject the script tag fresh on every navigation in order for the calendar
+                    to work
+                -->
+                <script is:inline>
+                    function loadGhlEmbedScript() {
+                        // remove any existing copy so we get a clean re-run
+                        const existing = document.querySelector( 'script[ src*="form_embed.js" ]' );
+                        if ( existing ) existing.remove();
+                
+                        const s = document.createElement( 'script' );
+                        s.src  = 'https://link.msgsndr.com/js/form_embed.js';
+                        s.type = 'text/javascript';
+                        document.body.appendChild( s );
+                    }
+
+                    // run on initial page load
+                    // loadGhlEmbedScript();
+
+                    // re-run on every Astro client-side navigation
+                    document.addEventListener( 'astro:page-load', loadGhlEmbedScript );
+                </script>
+
+            </div>
+
+        </div>
+
+        {
+            /*
+                // ==============================
+                // container > ( recent work )
+                // ==============================
+            */
+        }
+        <RecentWorkComponent client:visible />
+
+        {
+            /*
+                // ==============================
+                // container > ( deck builder intro )
+                // ============================
+            */
+        }
+        <DeckBuilderIntroComponent client:visible />
+
+        {
+            /*
+                // ==============================
+                // container > ( deck repair includes )
+                // ==============================
+            */
+        }
+        <DeckRepairIncludesComponent client:visible />
+
+        {
+            /*
+                // ==============================
+                // container > ( deck repair signs )
+                // ==============================
+            */
+        }
+        <DeckRepairSignsComponent client:visible />
+
+        {
+            /*
+                // ==============================
+                // container > ( get started )
+                // ==============================
+            */
+        }
+        <GetStartedComponent client:visible />
+
+        {
+            /*
+                // ==============================
+                // container > ( get started )
+                // ==============================
+            */
+        }
+        <BestTimeOfTheYearToRepairComponent client:visible />
+
+        {
+            /*
+                // ==============================
+                // container > ( reviews )
+                // ==============================
+            */
+        }
+        <ReviewsComponent client:visible />
+
+        {
+            /*
+                // ==============================
+                // container > ( owners story )
+                // ==============================
+            */
+        }
+        <OwnersStoryComponent client:visible />
+
+        {
+            /*
+                // ==============================
+                // container > ( our pledge to respect )
+                // ==============================
+            */
+        }
+        <OurPledgeComponent client:visible />
+
+        {
+            /*
+                // ==============================
+                // container > ( areas we serve )
+                // ==============================
+            */
+        }
+        <AreasWeServeComponent client:visible />
+
+
+        {
+            /*
+                // ==============================
+                // container > ( ready to transform )
+                // ==============================
+            */
+        }
+        <ReadyToTransformComponent client:visible />
+
+    </div>
+
+</Layout>
+
+
+{
+    /*
+        // ==============================
+        // browser side FB booking confirmation tracking code
+        // ==============================
+    */
+}
+
+{
+    /*
+        // ==============================
+        // dataLayer push for GHL booking calendar
+        // ==============================
+    */
+}
+
+{
+    /*
+        <!--
+            this script's job is to tell Facebook's browser-side pixel "a real booking just happened"
+            the moment someone completes a booking inside the GHL calendar iframe, the same way our
+            contact form already does for its own contact form submissions
+        -->
+    */
+}
+<script is:inline>
+
+    function setupGhlMessageListener() {
+
+        // store this page's form id in a global variable every time the page loads
+
+        // the booking listener is only attached once per visit, so it can't hold a
+        // fixed form id; instead it reads window.ghlFormId when a booking happens and
+        // without this, every booking would get the form id of the first calendar
+        // page the visitor loaded, even if they booked on a different page
+        window.ghlFormId = 'Calendar Booking - Deck Builder Page';
+
+        // use this to make sure we only attach one listener
+        if ( window.ghlListenerAttached ) return;
+        window.ghlListenerAttached = true;
+
+        window.addEventListener( 'message', ( event ) => {
+
+            if ( Array.isArray( event.data ) && event.data[ 0 ] === 'msgsndr-booking-complete' ) {
+
+                const eventId = crypto.randomUUID();
+
+                // ==============================
+                // facebook pixel lead event
+                // ==============================
+                if ( typeof fbq !== 'undefined' ) {
+
+                    fbq( 'track', 'Lead', {}, { eventID : eventId } );
+    
+                };
+
+                // ==============================
+                // dataLayer push
+                // ==============================
+
+                // ==============================
+                // purpose : to push information into the dataLayer method so that we can track
+                // this calendar booking event in GTM and GA4
+                // ==============================
+
+                window.dataLayer = window.dataLayer || [];
+
+                window.dataLayer.push(
+                    {
+                        'event'     : 'generate_lead',
+                        'form_id'   : window.ghlFormId,
+                        'page_info' : 'Utah Decks & Pergolas | GHL Calendar | Schedule Meeting | Booking Complete'
+                    }
+                );
+
+            }
+
+        } );
+
+    }
+
+    document.addEventListener( 'astro:page-load', setupGhlMessageListener );
+
+</script>
+
