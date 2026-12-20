@@ -8,11 +8,11 @@ import { navigate } from 'astro:transitions/client';
 // import in Animating Gradient Blur Component
 import AnimatingGradientBackground from '../animations/animating-gradient/animating-gradient-background-v25';
 // import in our stylesheet
-import styles from './pergolas-types-v1.module.scss';
+import styles from './deck-types-v1.module.scss';
 
 
 
-export default function PergolasTypesComponent() {
+export default function DeckTypesComponent() {
 
     // ==============================
     // component state
@@ -49,6 +49,7 @@ export default function PergolasTypesComponent() {
     const badge2Ref  = useRef( null );
     const badge3Ref  = useRef( null );
     const badge4Ref  = useRef( null );
+    const badge5Ref  = useRef( null );
 
     // ==============================
     // useSession();
@@ -389,6 +390,37 @@ export default function PergolasTypesComponent() {
 
                                 ); // end of badge4Ref.current.animate()
 
+                                // ==============================
+                                // badge 5
+                                // ==============================
+
+                                badge5Ref.current.animate(
+
+                                    [
+
+                                        {
+                                            opacity   : 0,
+                                            transform : "translateX( -20.0rem )"
+                                        }, 
+                                        {
+                                            opacity   : 1,
+                                            transform : "translateX( 0 )"
+                                        }
+
+                                    ],
+                                    {
+
+                                        duration   : 400,
+                                        easing     : "ease-out",
+                                        delay      : 200,
+                                        iterations : 1, // this is the default but leave for reference purposes
+                                        fill       : "forwards" // this lets the " element retain the style values
+                                        // from the last keyframe when the animation ends "
+                    
+                                    }
+
+                                ); // end of badge5Ref.current.animate()
+
                             } // end of if ( browserWidth > 1728 )
 
                             // ==============================
@@ -585,6 +617,37 @@ export default function PergolasTypesComponent() {
                                     }
 
                                 ); // end of badge4Ref.current.animate()
+
+                                // ==============================
+                                // badge 5
+                                // ==============================
+
+                                badge5Ref.current.animate(
+
+                                    [
+
+                                        {
+                                            opacity   : 0,
+                                            transform : "translateX( -20.0rem )"
+                                        }, 
+                                        {
+                                            opacity   : 1,
+                                            transform : "translateX( 0 )"
+                                        }
+
+                                    ],
+                                    {
+
+                                        duration   : 400,
+                                        easing     : "ease-out",
+                                        delay      : 200,
+                                        iterations : 1, // this is the default but leave for reference purposes
+                                        fill       : "forwards" // this lets the " element retain the style values
+                                        // from the last keyframe when the animation ends "
+                    
+                                    }
+
+                                ); // end of badge5Ref.current.animate()
 
                             } // end of if ( browserWidth > 1280 && browserWidth <= 1728 )
 
@@ -783,6 +846,37 @@ export default function PergolasTypesComponent() {
 
                                 ); // end of badge4Ref.current.animate()
 
+                                // ==============================
+                                // badge 5
+                                // ==============================
+
+                                badge5Ref.current.animate(
+
+                                    [
+
+                                        {
+                                            opacity   : 0,
+                                            transform : "translateY( 6.0rem )"
+                                        }, 
+                                        {
+                                            opacity   : 1,
+                                            transform : "translateX( 0 )"
+                                        }
+
+                                    ],
+                                    {
+
+                                        duration   : 400,
+                                        easing     : "ease-out",
+                                        delay      : 600,
+                                        iterations : 1, // this is the default but leave for reference purposes
+                                        fill       : "forwards" // this lets the " element retain the style values
+                                        // from the last keyframe when the animation ends "
+                    
+                                    }
+
+                                ); // end of badge5Ref.current.animate()
+
                             } // end of if ( browserWidth > 768 && browserWidth <= 1280 )
 
                             // ==============================
@@ -980,6 +1074,37 @@ export default function PergolasTypesComponent() {
 
                                 ); // end of badge4Ref.current.animate()
 
+                                // ==============================
+                                // badge 5
+                                // ==============================
+
+                                badge5Ref.current.animate(
+
+                                    [
+
+                                        {
+                                            opacity   : 0,
+                                            transform : "translateY( 4.0rem )"
+                                        }, 
+                                        {
+                                            opacity   : 1,
+                                            transform : "translateX( 0 )"
+                                        }
+
+                                    ],
+                                    {
+
+                                        duration   : 400,
+                                        easing     : "ease-out",
+                                        delay      : 600,
+                                        iterations : 1, // this is the default but leave for reference purposes
+                                        fill       : "forwards" // this lets the " element retain the style values
+                                        // from the last keyframe when the animation ends "
+                    
+                                    }
+
+                                ); // end of badge5Ref.current.animate()
+
                             } // end of if ( browserWidth <= 768 )
 
                             // ==============================
@@ -1033,7 +1158,7 @@ export default function PergolasTypesComponent() {
         // container
         // ==============================
 
-        <div className={ styles.pergolasTypesContainer } id="pergola-types">
+        <div className={ styles.deckTypesContainer } id="pergola-types">
 
             {
                 /*
@@ -1049,11 +1174,12 @@ export default function PergolasTypesComponent() {
                 <h2
                     ref={ h2Ref }
                 >
-                    <span style={ { color : 'var( --green-23-9 )' } }>Pergola Styles</span> We Build
+                    <span style={ { color : 'var( --green-23-9 )' } }>Deck Types</span> We Build
                 </h2>
 
                 <p ref={ p2Ref }>
-                    Four options, each built for Utah sun and snow.
+                    Every yard is different, so every deck we build is designed around
+                    your home, your lot, and how you want to use the space.
                 </p>
 
                 {
@@ -1076,42 +1202,41 @@ export default function PergolasTypesComponent() {
                         ref={ badge1Ref }
                     >
 
-                        <h3>Vinyl Pergolas</h3>
+                        <h3>Ground-Level Decks</h3>
 
                         <p>
-                            Our most popular choice. Vinyl is clean, bright and nearly
-                            maintenance-free. It won&apos;t rot, splinter or need
-                            painting, and it holds its color through hot Utah summers.
-                            Choose classic white or a neutral tone to match your home,
-                            with no upkeep to worry about.
+                            A low-profile deck that sits just above the ground, perfect for
+                            flat yards and patios. Ground-level decks are a great way to create
+                            an outdoor living space without stairs or tall railings, and
+                            they&apos;re often the most budget-friendly option.
                         </p>
 
                         <picture>
                             {/* mobile */}
                             <source
                                 media="( max-width : 620px )"
-                                srcSet="/images/mj_types_pergola_vinyl_04_392.webp"
+                                srcSet="/images/mj_deck_types_01_392.webp"
                                 type="image/webp"
                             />
                             <source
                                 media="( max-width : 620px )"
-                                srcSet="/images/mj_types_pergola_vinyl_04_392.jpg"
+                                srcSet="/images/mj_deck_types_01_392.jpg"
                                 type="image/jpeg"
                             />
                         
                             {/* desktop */}
                             <source
-                                srcSet="/images/mj_types_pergola_vinyl_04_680.webp"
+                                srcSet="/images/mj_deck_types_01_680.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_types_pergola_vinyl_04_680.jpg"
+                                src="/images/mj_deck_types_01_680.jpg"
                                 width="680"
                                 height="680"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast
-                                alt="White vinyl pergola on a composite deck with snow-capped mountains in the background"
+                                alt="Custom ground level deck"
                             />
                         </picture>
 
@@ -1128,13 +1253,13 @@ export default function PergolasTypesComponent() {
                         ref={ badge2Ref }
                     >
 
-                        <h3>Cedar Pergolas</h3>
+                        <h3>Elevated & Second-Story Decks</h3>
 
                         <p>
-                            Cedar brings the warmth, rich color and grain of real wood, and
-                            it naturally resists rot and insects. It looks great next to
-                            a deck or patio and can be stained to match your home. Plan
-                            on resealing it every few years to keep it looking its best.
+                            Built off a walkout basement or upper floor, an elevated deck gives
+                            you an outdoor space right outside your door, plus great views. We
+                            engineer the footings and framing for height and add sturdy,
+                            code-compliant railings for safety.
                         </p>
 
                         <picture>
@@ -1179,13 +1304,13 @@ export default function PergolasTypesComponent() {
                         ref={ badge3Ref }
                     >
 
-                        <h3>Aluminum Pergolas</h3>
+                        <h3>Multi-Level Decks</h3>
 
                         <p>
-                            Powder-coated aluminum gives you a sleek, modern look that won&apos;t
-                            rust, warp or crack. It&apos;s lightweight but strong and needs
-                            almost no upkeep, which makes it a good choice for contemporary
-                            homes and clean lines.
+                            Multi-level decks use two or more connected levels to create
+                            separate spaces for grilling, dining, and relaxing. They&apos;re
+                            ideal for sloped Utah yards and larger homes that need room
+                            for everyone.
                         </p>
 
                         <picture>
@@ -1230,13 +1355,12 @@ export default function PergolasTypesComponent() {
                         ref={ badge4Ref }
                     >
 
-                        <h3>Louvered Pergolas</h3>
+                        <h3>Covered Decks</h3>
 
                         <p>
-                            Shade when you want it, sun when you don&apos;t. Adjustable
-                            roof slats open for sunlight or close for full shade and
-                            rain protection. We build custom louvered pergolas or install
-                            manufactured systems, depending on your space and budget.
+                            Add a solid roof over your deck for shade from the summer sun
+                            and protection from rain and snow. A covered deck lets you use
+                            your outdoor space more months of the year.
                         </p>
 
                         <picture>
@@ -1259,6 +1383,61 @@ export default function PergolasTypesComponent() {
                             />
                             <img
                                 src="/images/mj_types_pergola_louvered_01_680.jpg"
+                                width="680"
+                                height="680"
+                                loading="lazy"
+                                // fetchpriority={ "high" } // needed in case someone scrolls down the
+                                // page super fast
+                                alt="Louvered pergola on a composite deck"
+                            />
+                        </picture>
+
+                    </div>
+
+                    {
+                        /*
+                            // ==============================
+                            // container > div 1 > div 2 > div 5 ( type 5 )
+                            // ==============================
+                        */
+                    }
+                    <div
+                        ref={ badge5Ref }
+                    >
+
+                        <h3>Decks with Pergolas</h3>
+
+                        <p>
+                            Pair your new deck with a {' '}
+                            <a href="/pergolas">
+                                <span data-content="custom pergola" aria-hidden="true"></span>
+                                custom pergola
+                            </a>{' '}
+                            for partial shade, style, and a defined outdoor room. We
+                            build both, so your deck and pergola are designed together
+                            from the start.
+                        </p>
+
+                        <picture>
+                            {/* mobile */}
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_deck_types_01_392.webp"
+                                type="image/webp"
+                            />
+                            <source
+                                media="( max-width : 620px )"
+                                srcSet="/images/mj_deck_types_01_392.jpg"
+                                type="image/jpeg"
+                            />
+                        
+                            {/* desktop */}
+                            <source
+                                srcSet="/images/mj_deck_types_01_680.webp"
+                                type="image/webp"
+                            />
+                            <img
+                                src="/images/mj_deck_types_01_680.jpg"
                                 width="680"
                                 height="680"
                                 loading="lazy"
@@ -1296,5 +1475,5 @@ export default function PergolasTypesComponent() {
 
     );
 
-} // end of PergolasTypesComponent
+} // end of DeckTypesComponent
 
