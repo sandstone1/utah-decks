@@ -5,6 +5,8 @@
 import { useEffect, useRef } from 'react';
 // import in Animating Gradient Blur component
 import AnimatingGradientBackground from '../animations/animating-gradient/animating-gradient-background-v26';
+// import in Animating Gradient Blur component
+import AnimatingGradientBackground2 from '../animations/animating-gradient/animating-gradient-background-v27';
 // import in the Circle component
 import CircleComponent from '../animations/circle/circle-v9';
 // import in the Material Design phone icon
@@ -1800,6 +1802,19 @@ export default function FaqsHomeComponent() {
             <div>
                 
                 <AnimatingGradientBackground />
+
+            </div>
+
+            {
+                /*
+                    // ==============================
+                    // container > div 3 ( animating backgrounds )
+                    // ==============================
+                */
+            }
+            <div>
+                
+                <AnimatingGradientBackground2 />
 
             </div>
 
