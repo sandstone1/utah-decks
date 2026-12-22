@@ -1266,28 +1266,28 @@ export default function DeckTypesComponent() {
                             {/* mobile */}
                             <source
                                 media="( max-width : 620px )"
-                                srcSet="/images/mj_types_pergola_cedar_04_392.webp"
+                                srcSet="/images/mj_decks_11_392.webp"
                                 type="image/webp"
                             />
                             <source
                                 media="( max-width : 620px )"
-                                srcSet="/images/mj_types_pergola_cedar_04_392.jpg"
+                                srcSet="/images/mj_decks_11_392.jpg"
                                 type="image/jpeg"
                             />
                         
                             {/* desktop */}
                             <source
-                                srcSet="/images/mj_types_pergola_cedar_04_680.webp"
+                                srcSet="/images/mj_decks_11_680.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_types_pergola_cedar_04_680.jpg"
+                                src="/images/mj_decks_11_680.jpg"
                                 width="680"
                                 height="680"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast
-                                alt="Cedar pergola on a composite deck"
+                                alt="Elevated deck"
                             />
                         </picture>
 
@@ -1317,28 +1317,28 @@ export default function DeckTypesComponent() {
                             {/* mobile */}
                             <source
                                 media="( max-width : 620px )"
-                                srcSet="/images/mj_types_pergola_aluminum_01_392.webp"
+                                srcSet="/images/mj_decks_12_392.webp"
                                 type="image/webp"
                             />
                             <source
                                 media="( max-width : 620px )"
-                                srcSet="/images/mj_types_pergola_aluminum_01_392.jpg"
+                                srcSet="/images/mj_decks_12_392.jpg"
                                 type="image/jpeg"
                             />
                         
                             {/* desktop */}
                             <source
-                                srcSet="/images/mj_types_pergola_aluminum_01_680.webp"
+                                srcSet="/images/mj_decks_12_680.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_types_pergola_aluminum_01_680.jpg"
+                                src="/images/mj_decks_12_680.jpg"
                                 width="680"
                                 height="680"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast
-                                alt="Aluminum pergola on a composite deck"
+                                alt="Multi level deck"
                             />
                         </picture>
 
@@ -1367,28 +1367,28 @@ export default function DeckTypesComponent() {
                             {/* mobile */}
                             <source
                                 media="( max-width : 620px )"
-                                srcSet="/images/mj_types_pergola_louvered_01_392.webp"
+                                srcSet="/images/mj_decks_13_392.webp"
                                 type="image/webp"
                             />
                             <source
                                 media="( max-width : 620px )"
-                                srcSet="/images/mj_types_pergola_louvered_01_392.jpg"
+                                srcSet="/images/mj_decks_13_392.jpg"
                                 type="image/jpeg"
                             />
                         
                             {/* desktop */}
                             <source
-                                srcSet="/images/mj_types_pergola_louvered_01_680.webp"
+                                srcSet="/images/mj_decks_13_680.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_types_pergola_louvered_01_680.jpg"
+                                src="/images/mj_decks_13_680.jpg"
                                 width="680"
                                 height="680"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast
-                                alt="Louvered pergola on a composite deck"
+                                alt="Covered deck"
                             />
                         </picture>
 
@@ -1422,28 +1422,28 @@ export default function DeckTypesComponent() {
                             {/* mobile */}
                             <source
                                 media="( max-width : 620px )"
-                                srcSet="/images/mj_deck_types_01_392.webp"
+                                srcSet="/images/mj_decks_14_392.webp"
                                 type="image/webp"
                             />
                             <source
                                 media="( max-width : 620px )"
-                                srcSet="/images/mj_deck_types_01_392.jpg"
+                                srcSet="/images/mj_decks_14_392.jpg"
                                 type="image/jpeg"
                             />
                         
                             {/* desktop */}
                             <source
-                                srcSet="/images/mj_deck_types_01_680.webp"
+                                srcSet="/images/mj_decks_14_680.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_deck_types_01_680.jpg"
+                                src="/images/mj_decks_14_680.jpg"
                                 width="680"
                                 height="680"
                                 loading="lazy"
                                 // fetchpriority={ "high" } // needed in case someone scrolls down the
                                 // page super fast
-                                alt="Louvered pergola on a composite deck"
+                                alt="Deck with pergola"
                             />
                         </picture>
 

@@ -96,7 +96,7 @@ export default function TrustSignalsComponent() {
             <div>
     
                 <div>
-    
+
                     <MdOutlinePhoneAndroid style={ { verticalAlign : '-5.0px', fontSize : '2.2rem', margin : '0 -1.1rem 0 0' } } />
     
                     <a
