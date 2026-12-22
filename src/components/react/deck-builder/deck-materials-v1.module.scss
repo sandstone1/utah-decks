@@ -360,7 +360,7 @@
                     grid-area : img;
 
                     display : block;
-                    height  : 3.0rem;
+                    height  : 6.0rem;
                     width   : auto;
 
                 } // end of container > div1 > div3 > div2 > img
@@ -406,7 +406,7 @@
                 align-items           : start;
                 justify-items         : start;
                 grid-gap              : 2.0rem 0;
-                grid-template-areas   : "img"
+                grid-template-areas   : "svg"
                                         "h3"
                                         "p";
 
@@ -429,14 +429,16 @@
 
                 opacity: 0; // needed for the opacity and slide in animation
 
-                > img {
+                > svg {
 
                     // parent
-                    grid-area : img;
+                    grid-area : svg;
 
                     display : block;
                     height  : 3.0rem;
                     width   : auto;
+
+                    color : var( --gray-225 );
 
                 } // end of container > div1 > div3 > div3 > img
 
@@ -481,7 +483,7 @@
                 align-items           : start;
                 justify-items         : start;
                 grid-gap              : 2.0rem 0;
-                grid-template-areas   : "img"
+                grid-template-areas   : "svg"
                                         "h3"
                                         "p";
 
@@ -504,16 +506,18 @@
 
                 opacity: 0; // needed for the opacity and slide in animation
 
-                > img {
+                > svg {
 
                     // parent
-                    grid-area : img;
+                    grid-area : svg;
 
                     display : block;
                     height  : 3.0rem;
                     width   : auto;
 
-                } // end of container > div1 > div3 > div4 > img
+                    color : var( --gray-225 );
+
+                } // end of container > div1 > div3 > div3 > img
 
                 > h3 {
 

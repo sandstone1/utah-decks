@@ -108,7 +108,7 @@ export default function TrustSignalsComponent() {
                 </div>
     
                 <div>
-    
+
                     <FaRegStar style={ { verticalAlign: '-5.5px', fontSize: '2.3rem', margin: '0 1.0rem 0 0' } } />
     
                     <span>300+ Happy Customers</span>

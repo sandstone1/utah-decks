@@ -3,10 +3,10 @@
 
 // import in the useEffect, useRef hooks
 import { useEffect, useRef } from 'react';
-// import in the navigate component
-import { navigate } from 'astro:transitions/client';
-// import in the Material Design phone icon
-import { MdOutlinePhoneAndroid } from "react-icons/md";
+// import in the Font Awesome layer group icon
+import { FaLayerGroup } from "react-icons/fa6";
+// import in the Font Awesome mountain sun icon
+import { FaMountainSun } from "react-icons/fa6";
 // import in Animating Gradient Blur Component
 import AnimatingGradientBackground from '../animations/animating-gradient/animating-gradient-background-v26';
 // import in our stylesheet
@@ -1083,8 +1083,8 @@ export default function DeckMaterialsComponent() {
                         <img
                             src="/images/logo_trex_03.png"
                             alt=""
-                            width="120"
-                            height="41"
+                            width="81"
+                            height="30"
                             loading="lazy"
                         />
 
@@ -1111,10 +1111,10 @@ export default function DeckMaterialsComponent() {
                     >
 
                         <img
-                            src="/images/logo_trex_03.png"
+                            src="/images/logo_timbertech_01.png"
                             alt=""
-                            width="120"
-                            height="41"
+                            width="102.98"
+                            height="60"
                             loading="lazy"
                         />
 
@@ -1141,14 +1141,8 @@ export default function DeckMaterialsComponent() {
                         ref={ badge3Ref }
                     >
 
-                        <img
-                            src="/images/logo_trex_03.png"
-                            alt=""
-                            width="120"
-                            height="41"
-                            loading="lazy"
-                        />
-
+                        <FaLayerGroup />
+                        
                         <h3>Choosing the Right Tier</h3>
 
                         <p>
@@ -1172,13 +1166,7 @@ export default function DeckMaterialsComponent() {
                         ref={ badge4Ref }
                     >
 
-                        <img
-                            src="/images/logo_trex_03.png"
-                            alt=""
-                            width="120"
-                            height="41"
-                            loading="lazy"
-                        />
+                        <FaMountainSun />
 
                         <h3>Why Composite Works in Utah</h3>
 
