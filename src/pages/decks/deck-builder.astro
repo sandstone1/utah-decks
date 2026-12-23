@@ -19,10 +19,10 @@ import DeckMaterialsComponent from '../../components/react/deck-builder/deck-mat
 import DeckPricingComponent from '../../components/react/deck-builder/deck-pricing-v1';
 // import in the Built for Utah component
 import BuiltForUtahComponent from '../../components/react/deck-builder/built-for-utah-v1';
-// import in the Get Started component
-import GetStartedComponent from '../../components/react/get-started/get-started-v2';
-// import in the Best Time of the Year to Repair component
-import BestTimeOfTheYearToRepairComponent from '../../components/react/deck-repair/best-time-of-the-year-to-repair-v2';
+// import in the Our Process component
+import OurProcessComponent from '../../components/react/deck-builder/our-process-v1';
+// import in the Best Time of the Year to Build component
+import BestTimeOfTheYearToBuildComponent from '../../components/react/deck-builder/best-time-of-the-year-to-build-v1';
 // import in the Reviews component
 import ReviewsComponent from '../../components/react/reviews/reviews-v1';
 // import in the Owners Story component
@@ -303,20 +303,20 @@ import styles from './deck-builder.module.scss';
         {
             /*
                 // ==============================
-                // container > ( get started )
+                // container > ( our process )
                 // ==============================
             */
         }
-        <GetStartedComponent client:visible />
+        <OurProcessComponent client:visible />
 
         {
             /*
                 // ==============================
-                // container > ( get started )
+                // container > ( best time of the year to build )
                 // ==============================
             */
         }
-        <BestTimeOfTheYearToRepairComponent client:visible />
+        <BestTimeOfTheYearToBuildComponent client:visible />
 
         {
             /*

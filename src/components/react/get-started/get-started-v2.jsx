@@ -1411,11 +1411,11 @@ export default function GetStartedComponent() {
                         }
                         <picture>
                             <source 
-                                srcSet="/images/mj_contractor_team_07_300.webp"
+                                srcSet="/images/mj_contractor_team_07_600.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_contractor_team_07_300.jpg"
+                                src="/images/mj_contractor_team_07_600.jpg"
                                 width={ 300 }
                                 height={ 300 }
                                 loading="lazy"
@@ -1466,11 +1466,11 @@ export default function GetStartedComponent() {
                         }
                         <picture>
                             <source 
-                                srcSet="/images/mj_deck_01_300.webp"
+                                srcSet="/images/mj_deck_02_600.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_deck_01_300.jpg"
+                                src="/images/mj_deck_02_600.jpg"
                                 width={ 300 }
                                 height={ 300 }
                                 loading="lazy"
