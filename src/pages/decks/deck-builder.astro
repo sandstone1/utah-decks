@@ -17,6 +17,8 @@ import DeckTypesComponent from '../../components/react/deck-builder/deck-types-v
 import DeckMaterialsComponent from '../../components/react/deck-builder/deck-materials-v1';
 // import in the Deck Pricing component
 import DeckPricingComponent from '../../components/react/deck-builder/deck-pricing-v1';
+// import in the Built for Utah component
+import BuiltForUtahComponent from '../../components/react/deck-builder/built-for-utah-v1';
 // import in the Get Started component
 import GetStartedComponent from '../../components/react/get-started/get-started-v2';
 // import in the Best Time of the Year to Repair component
@@ -279,6 +281,15 @@ import styles from './deck-builder.module.scss';
             */
         }
         <DeckMaterialsComponent client:visible />
+
+        {
+            /*
+                // ==============================
+                // container > ( built for Utah )
+                // ==============================
+            */
+        }
+        <BuiltForUtahComponent client:visible />
 
         {
             /*
