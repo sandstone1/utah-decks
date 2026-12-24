@@ -19,6 +19,10 @@ import DeckRepairSignsComponent from '../../components/react/deck-repair/deck-re
 import GetStartedComponent from '../../components/react/get-started/get-started-v2';
 // import in the Best Time of the Year to Repair component
 import BestTimeOfTheYearToRepairComponent from '../../components/react/deck-repair/best-time-of-the-year-to-repair-v2';
+// import in the Contact Us component
+import WhyChooseUsComponent from '../../components/react/why-choose-us/why-choose-us-v7';
+// import in the By The Numbers component
+import ByTheNumbersComponent from '../../components/react/by-the-numbers/by-the-numbers-v3';
 // import in the Reviews component
 import ReviewsComponent from '../../components/react/reviews/reviews-v1';
 // import in the Owners Story component
@@ -29,20 +33,6 @@ import OurPledgeComponent from '../../components/react/our-pledge/our-pledge-v2'
 import AreasWeServeComponent from '../../components/react/areas-we-serve/areas-we-serve-v2';
 // import in the Ready To Transform component
 import ReadyToTransformComponent from '../../components/react/ready-to-transform/ready-to-transform-v3';
-// import in the Material Design phone icon
-import { MdOutlinePhoneAndroid } from "react-icons/md";
-// import in the Bootstrap shield icon
-import { BsShieldCheck } from "react-icons/bs";
-// import in the Font Awesome star icon
-import { FaRegStar } from "react-icons/fa6";
-// import in the Feather layer outline icon
-import { FiLayers } from "react-icons/fi";
-// import in the Bootstrap pin map icon
-import { BsPinMap } from "react-icons/bs";
-// import in the Font Awesome map marker icon
-import { FaMapMarkerAlt } from "react-icons/fa";
-// import in the Font Awesome map icon
-import { FaRegMap } from "react-icons/fa";
 // import in our stylesheet
 import styles from './deck-repair.module.scss';
 
@@ -309,6 +299,24 @@ import styles from './deck-repair.module.scss';
             */
         }
         <BestTimeOfTheYearToRepairComponent client:visible />
+
+        {
+            /*
+                // ==============================
+                // container > ( why choose us )
+                // ==============================
+            */
+        }
+        <WhyChooseUsComponent client:visible />
+        
+        {
+            /*
+                // ==============================
+                // container > ( by the numbers )
+                // ==============================
+            */
+        }
+        <ByTheNumbersComponent client:visible />
 
         {
             /*
