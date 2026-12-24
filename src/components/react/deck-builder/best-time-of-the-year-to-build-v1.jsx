@@ -1288,11 +1288,11 @@ export default function BestTimeOfTheYearToBuildComponent() {
                         }
                         <picture>
                             <source 
-                                srcSet="/images/mj_seasons_summer_01_300.webp"
+                                srcSet="/images/mj_seasons_summer_04_600.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_seasons_summer_01_300.jpg"
+                                src="/images/mj_seasons_summer_04_600.jpg"
                                 width={ 300 }
                                 height={ 300 }
                                 loading="lazy"
@@ -1423,12 +1423,13 @@ export default function BestTimeOfTheYearToBuildComponent() {
                         ref={ badge5Ref }
                     >
 
-                        <h3>Don&apos;t let winter make it worse</h3>
+                        <h3>Beat the Spring Rush</h3>
 
                         <p>
-                            The best time to repair a damaged deck is before winter makes it worse.
-                            Schedule a free inspection, and we&apos;ll tell you whether your repair can
-                            happen now or should wait until spring.
+                            The best time to plan a new deck is before spring schedules
+                            fill up. Book your free on-site estimate now, and we'll design
+                            your deck, lock in your price and get permits in place so
+                            we can start building as soon as the weather allows.
                         </p>
 
                         {
@@ -1441,10 +1442,10 @@ export default function BestTimeOfTheYearToBuildComponent() {
                         <div>
             
                             <a
-                                href="/decks/deck-repair#calendar-section"
+                                href="/decks/deck-builder#calendar-section"
                             >
                                 <FaRegCalendarCheck />
-                                Sche&shy;dule Your Free Deck Inspec&shy;tion
+                                Sche&shy;dule Your Free Estimate
                             </a>
                 
                         </div>

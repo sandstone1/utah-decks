@@ -19,12 +19,8 @@ import HighlightTextComponentLink6 from './highlight-text-link-6';
 import HighlightTextComponentLink7 from './highlight-text-link-7';
 // import in the Highlight text component link 8
 import HighlightTextComponentLink8 from './highlight-text-link-8';
-// import in the Font Awesome phone icon
-import { FaPhoneAlt } from "react-icons/fa";
-// import in the Font Awesome location icon
-import { FaLocationDot } from "react-icons/fa6";
-// import in the Font Awesome clock icon
-import { FaClock } from "react-icons/fa6";
+// import in the Highlight text component link 9
+import HighlightTextComponentLink9 from './highlight-text-link-9';
 // import in our stylesheet
 import styles from './footer-v4.module.scss';
 
@@ -164,15 +160,18 @@ export default function Footer() {
                         <h2>Services</h2>
 
                         <div>
-                            <HighlightTextComponentLink6 />
+                            <HighlightTextComponentLink9 />
                         </div>
                         <div>
-                            <HighlightTextComponentLink8 />
+                            <HighlightTextComponentLink6 />
                         </div>
                         <div>
                             <HighlightTextComponentLink7 />
                         </div>
                         <p>Railings & Stairs</p>
+                        <div>
+                            <HighlightTextComponentLink8 />
+                        </div>
                         <p>Base­ment Finishing</p>
                         <p>Design & Planning</p>
 

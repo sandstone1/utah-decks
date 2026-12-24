@@ -96,7 +96,7 @@ export default function HighlightTextComponentLink6() {
                         // ==============================
                     */
                 }
-                <a href="/decks" data-astro-reload>
+                <a href="/decks/deck-builder" data-astro-reload>
                     <span data-content="Deck Builder" aria-hidden="true"></span>
                     Deck Builder
                 </a>

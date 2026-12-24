@@ -23,16 +23,20 @@ import BuiltForUtahComponent from '../../components/react/deck-builder/built-for
 import OurProcessComponent from '../../components/react/deck-builder/our-process-v1';
 // import in the Best Time of the Year to Build component
 import BestTimeOfTheYearToBuildComponent from '../../components/react/deck-builder/best-time-of-the-year-to-build-v1';
+// import in the Why Choose Us component
+import WhyChooseUsComponent from '../../components/react/why-choose-us/why-choose-us-v6';
+// import in the By The Numbers component
+import ByTheNumbersComponent from '../../components/react/by-the-numbers/by-the-numbers-v3';
 // import in the Reviews component
 import ReviewsComponent from '../../components/react/reviews/reviews-v1';
 // import in the Owners Story component
-import OwnersStoryComponent from '../../components/react/owners-story/owners-story-v3';
+import OwnersStoryComponent from '../../components/react/owners-story/owners-story-v5';
 // import in the Our Pledge component
 import OurPledgeComponent from '../../components/react/our-pledge/our-pledge-v2';
 // import in the Areas We Serve component
 import AreasWeServeComponent from '../../components/react/areas-we-serve/areas-we-serve-v2';
 // import in the Ready To Transform component
-import ReadyToTransformComponent from '../../components/react/ready-to-transform/ready-to-transform-v3';
+import ReadyToTransformComponent from '../../components/react/ready-to-transform/ready-to-transform-v5';
 // import in our stylesheet
 import styles from './deck-builder.module.scss';
 
@@ -318,6 +322,24 @@ import styles from './deck-builder.module.scss';
         }
         <BestTimeOfTheYearToBuildComponent client:visible />
 
+        {
+            /*
+                // ==============================
+                // container > ( why choose us )
+                // ==============================
+            */
+        }
+        <WhyChooseUsComponent client:visible />
+        
+        {
+            /*
+                // ==============================
+                // container > ( by the numbers )
+                // ==============================
+            */
+        }
+        <ByTheNumbersComponent client:visible />
+        
         {
             /*
                 // ==============================

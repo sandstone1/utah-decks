@@ -298,6 +298,8 @@
                     align-self   : end; 
                     justify-self : center;
 
+                    padding : 0 0 2.0rem 0;
+
                     > img {
 
                         display : block;
@@ -315,7 +317,7 @@
                 } // end of container > div1 > div2 > div1 > picture
 
                 // ==============================
-                // container > div 1 > div 2 > div 1 > div 1
+                // container > div 1 > div 2 > div 1 > div 4
                 // ==============================
 
                 > div {
@@ -323,15 +325,13 @@
                     // parent
                     grid-area : div4;
 
+                    display      : flex;
+                    align-items  : center;
                     justify-self : center;
-
-                    visibility : hidden;
-
-                    padding : 2.0rem 0 0 0;
 
                     > a {
 
-                        // @include text-large-light;
+                        @include text-base-large-dark;
                 
                         display  : inline-flex;
                         position : relative;
@@ -339,16 +339,17 @@
                         // nearby links
                         overflow : hidden;
 
-                        display : none;
+                        padding : 0 0.75rem 0.10rem 0;
 
-                        @include text-base-dark;
+                        color : var( --green-290 );
 
                         @media all and ( max-width : $bp-620 ) {
                 
                             margin : 0 0 0 0; // get rid of the right margin on smaller screens
                 
-                        } // end of container > div1 > div1 > p:nth-child( 1 ) > bp-620
-
+                        } // end of container > div1 > div2 > div1 > div4 > a > bp-620
+                        
+                
                         /*
                             please see the sritcle for details on this effect :
                             https://css-tricks.com/4-ways-to-animate-the-color-of-a-text-link-on-hover/
@@ -392,22 +393,22 @@
                 
                                 display : none;
                             
-                            }// container > div 1 > div 2 > div 1 > div 1 > a > span:nth-child( 1 ) > bp-768
+                            } // end of container > div1 > div2 > div1 > div4 > a > span:nth-child( 1 ) > bp-768
                 
-                        } // container > div 1 > div 2 > div 1 > div 1 > a > span:nth-child( 1 )
+                        } // end of container > div1 > div2 > div1 > div4 > a > span:nth-child( 1 )
                 
                         &:hover span:nth-child( 1 ) {
-
+                
                             transform : translateX( 0 );
                 
-                        } // container > div 1 > div 2 > div 1 > div 1 > a > &:hover span:nth-child( 1 )
+                        } // end of container > div1 > div2 > div1 > div4 > a > &:hover span:nth-child( 1 )
                 
                         // this is the text and it slides in from the right
                         > span:nth-child( 1 )::before {
                 
                             display : inline-flex;
                 
-                            color           : var( --gray-870 );
+                            // color           : var( --gray-870 );
                             text-decoration : underline;
                 
                             transform  : translateX( 100% );
@@ -422,21 +423,36 @@
                 
                                 display : none;
                             
-                            } // container > div 1 > div 2 > div 1 > div 1 > a > span:nth-child( 1 )::before > bp-768
+                            } // end of container > div1 > div2 > div1 > div4 > a > span:nth-child( 1 )::before > bp-768
                 
-                        } // container > div 1 > div 2 > div 1 > div 1 > a > > span:nth-child( 1 )::before
+                        } // end of container > div1 > div2 > div1 > div4 > a > > span:nth-child( 1 )::before
                 
                         &:hover span:nth-child( 1 ):before {
                 
                             transform : translateX( 0 );
                 
-                        } // container > div 1 > div 2 > div 1 > div 1 > a > &:hover span:nth-child( 1 ):before
+                        } // end of container > div1 > div2 > div1 > div4 > a > &:hover span:nth-child( 1 ):before
+
+                    } // end of container > div1 > div2 > div1 > div4 > a
+
+                    > svg {
+
+                        width  : 1.95rem;
+                        height : 1.95rem;
+
+                        color : var( --green-290 );
+
+                        @media all and ( max-width : $bp-375 ) {
                 
-                    } // container > div 1 > div 2 > div 1 > div 1 > a
+                            display : none;
+                        
+                        } // end of container > div1 > div2 > div1 > div4 > svg > bp-375
 
-                } // container > div 1 > div 2 > div 1 > div 1
+                    } // end of container > div1 > div2 > div1 > div4 > svg
 
-            } // container > div 1 > div 2 > div 1
+                } // end of container > div1 > div2 > div1 > div4
+
+            } // end of container > div1 > div2 > div1
 
             // ==============================
             // container > div 1 ( wrapper div ) > div 2 ( wrapper div for badges ) > div 2 ( badge 2 )
@@ -537,7 +553,7 @@
                 } // end of container > div1 > div2 > div2 > picture
 
                 // ==============================
-                // container > div 1 > div 2 > div 1 > div 1
+                // container > div 1 > div 2 > div 2 > div 4
                 // ==============================
 
                 > div {
@@ -567,7 +583,7 @@
                 
                             margin : 0 0 0 0; // get rid of the right margin on smaller screens
                 
-                        } // end of container > div1 > div1 > p:nth-child( 1 ) > bp-620
+                        } // end of container > div1 > div2 > div2 > div4 > bp-620
                         
                 
                         /*
@@ -613,15 +629,15 @@
                 
                                 display : none;
                             
-                            }// container > div 1 > div 2 > div 1 > div 1 > a > span:nth-child( 1 ) > bp-768
+                            } // end of container > div1 > div2 > div2 > div4 > a > span:nth-child( 1 ) > bp-768
                 
-                        } // container > div 1 > div 2 > div 1 > div 1 > a > span:nth-child( 1 )
+                        } // end of container > div1 > div2 > div2 > div4 > a > span:nth-child( 1 )
                 
                         &:hover span:nth-child( 1 ) {
                 
                             transform : translateX( 0 );
                 
-                        } // container > div 1 > div 2 > div 1 > div 1 > a > &:hover span:nth-child( 1 )
+                        } // end of container > div1 > div2 > div2 > div4 > a > a > &:hover span:nth-child( 1 )
                 
                         // this is the text and it slides in from the right
                         > span:nth-child( 1 )::before {
@@ -643,17 +659,17 @@
                 
                                 display : none;
                             
-                            } // container > div 1 > div 2 > div 1 > div 1 > a > span:nth-child( 1 )::before > bp-768
+                            } // end of container > div1 > div2 > div2 > div4 > a > span:nth-child( 1 )::before > bp-768
                 
-                        } // container > div 1 > div 2 > div 1 > div 1 > a > > span:nth-child( 1 )::before
+                        } // end of container > div1 > div2 > div2 > div4 > a > span:nth-child( 1 )::before
                 
                         &:hover span:nth-child( 1 ):before {
                 
                             transform : translateX( 0 );
                 
-                        } // container > div 1 > div 2 > div 1 > div 1 > a > &:hover span:nth-child( 1 ):before
+                        } // end of container > div1 > div2 > div2 > div4 > a > &:hover span:nth-child( 1 ):before
 
-                    } // container > div 1 > div 2 > div 1 > div 1 > a
+                    } // end of container > div1 > div2 > div2 > div4 > a
 
                     > svg {
 
@@ -666,11 +682,11 @@
                 
                             display : none;
                         
-                        } // container > div 1 > div 2 > div 1 > div 1 > svg > bp-375
+                        }  // end of container > div1 > div2 > div2 > div4 > svg > bp-375
 
-                    } // container > div 1 > div 2 > div 1 > div 1 > svg
+                    }  // end of container > div1 > div2 > div2 > div4 > svg
 
-                } // container > div 1 > div 2 > div 1 > div 1
+                } // end of container > div1 > div2 > div2 > div4
 
             } // end of container > div1 > div2 > div2
 
@@ -777,7 +793,7 @@
                 } // end of container > div1 > div2 > div3 > picture
 
                 // ==============================
-                // container > div 1 > div 2 > div 1 > div 1
+                // container > div 1 > div 2 > div 3 > div 4
                 // ==============================
 
                 > div {
@@ -807,7 +823,7 @@
                 
                             margin : 0 0 0 0; // get rid of the right margin on smaller screens
                 
-                        } // end of container > div1 > div1 > p:nth-child( 1 ) > bp-620
+                        } // end of container > div1 > div2 > div3 > div4 > a > bp-620
                         
                 
                         /*
@@ -853,15 +869,15 @@
                 
                                 display : none;
                             
-                            }// container > div 1 > div 2 > div 1 > div 1 > a > span:nth-child( 1 ) > bp-768
+                            } // end of container > div1 > div2 > div3 > div4 > a > span:nth-child( 1 ) > bp-768
                 
-                        } // container > div 1 > div 2 > div 1 > div 1 > a > span:nth-child( 1 )
+                        } // end of container > div1 > div2 > div3 > div4 > a > span:nth-child( 1 )
                 
                         &:hover span:nth-child( 1 ) {
                 
                             transform : translateX( 0 );
                 
-                        } // container > div 1 > div 2 > div 1 > div 1 > a > &:hover span:nth-child( 1 )
+                        } // end of container > div1 > div2 > div3 > div4 > a > &:hover span:nth-child( 1 )
                 
                         // this is the text and it slides in from the right
                         > span:nth-child( 1 )::before {
@@ -883,19 +899,19 @@
                 
                                 display : none;
                             
-                            } // container > div 1 > div 2 > div 1 > div 1 > a > span:nth-child( 1 )::before > bp-768
+                            } // end of container > div1 > div2 > div3 > div4 > a > span:nth-child( 1 )::before > bp-768
                 
-                        } // container > div 1 > div 2 > div 1 > div 1 > a > > span:nth-child( 1 )::before
+                        } // end of container > div1 > div2 > div3 > div4 > a > > span:nth-child( 1 )::before
                 
                         &:hover span:nth-child( 1 ):before {
                 
                             transform : translateX( 0 );
                 
-                        } // container > div 1 > div 2 > div 1 > div 1 > a > &:hover span:nth-child( 1 ):before
+                        } // end of container > div1 > div2 > div3 > div4 > a > &:hover span:nth-child( 1 ):before
                 
-                    } // container > div 1 > div 2 > div 1 > div 1 > a
+                    } // end of container > div1 > div2 > div3 > div4 > a
 
-                } // container > div 1 > div 2 > div 1 > div 1
+                } // end of container > div1 > div2 > div3 > div4
 
             } // end of container > div1 > div2 > div3
 
@@ -997,7 +1013,7 @@
                 } // end of container > div1 > div2 > div4 > picture
 
                 // ==============================
-                // container > div 1 > div 2 > div 1 > div 1
+                // container > div 1 > div 2 > div 4 > div 4
                 // ==============================
 
                 > div {
@@ -1029,7 +1045,7 @@
                 
                             margin : 0 0 0 0; // get rid of the right margin on smaller screens
                 
-                        } // end of container > div1 > div1 > p:nth-child( 1 ) > bp-620
+                        }  // end of container > div1 > div2 > div4 > div4 > a > bp-620
                         
                 
                         /*
@@ -1075,15 +1091,15 @@
                 
                                 display : none;
                             
-                            }// container > div 1 > div 2 > div 1 > div 1 > a > span:nth-child( 1 ) > bp-768
+                            } // end of container > div1 > div2 > div4 > div4 > a > span:nth-child( 1 ) > bp-768
                 
-                        } // container > div 1 > div 2 > div 1 > div 1 > a > span:nth-child( 1 )
+                        } // end of container > div1 > div2 > div4 > div4 > a > span:nth-child( 1 )
                 
                         &:hover span:nth-child( 1 ) {
                 
                             transform : translateX( 0 );
                 
-                        } // container > div 1 > div 2 > div 1 > div 1 > a > &:hover span:nth-child( 1 )
+                        } // end of container > div1 > div2 > div4 > div4 > a > &:hover span:nth-child( 1 )
                 
                         // this is the text and it slides in from the right
                         > span:nth-child( 1 )::before {
@@ -1105,19 +1121,19 @@
                 
                                 display : none;
                             
-                            } // container > div 1 > div 2 > div 1 > div 1 > a > span:nth-child( 1 )::before > bp-768
+                            } // end of container > div1 > div2 > div4 > div4 > a > span:nth-child( 1 )::before > bp-768
                 
-                        } // container > div 1 > div 2 > div 1 > div 1 > a > > span:nth-child( 1 )::before
+                        } // end of container > div1 > div2 > div4 > div4 > a > > span:nth-child( 1 )::before
                 
                         &:hover span:nth-child( 1 ):before {
                 
                             transform : translateX( 0 );
                 
-                        } // container > div 1 > div 2 > div 1 > div 1 > a > &:hover span:nth-child( 1 ):before
+                        } // end of container > div1 > div2 > div4 > div4 > a > &:hover span:nth-child( 1 ):before
                 
-                    } // container > div 1 > div 2 > div 1 > div 1 > a
+                    } // end of container > div1 > div2 > div4 > div4 > a
 
-                } // container > div 1 > div 2 > div 1 > div 1
+                } // end of container > div1 > div2 > div4 > div4
 
             } // end of container > div1 > div2 > div4
 

@@ -1011,7 +1011,7 @@ export default function DeckServicesComponent() {
 
                         <div>
 
-                            <a href="">
+                            <a href="/decks/deck-builder">
                                 <span data-content="Learn more" aria-hidden="true"></span>
                                 Learn more
                             </a>
