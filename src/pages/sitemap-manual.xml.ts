@@ -9,6 +9,7 @@ export async function GET() {
     const pages = [
         '',
         'decks',
+        'decks/deck-builder',
         'decks/deck-repair',
         'pergolas',
         'request-service',
