@@ -1528,7 +1528,8 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
                                         </span>
                                         {
 
-                                            window.innerWidth <= 375 ? 'Deck Builder' : 'Deck Builder Services'
+                                            window.innerWidth <= 375 ? 'Deck Services' : 'Deck Services' // remember, before the changes, this was
+                                            // window.innerWidth <= 375 ? 'Deck Builder' : 'Deck Builder Services'
 
                                         }
                                     </a>
@@ -1576,7 +1577,8 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
                                         
                                         {
 
-                                            window.innerWidth <= 375 ? 'Pergolas Builder' : 'Pergolas Builder Services'
+                                            window.innerWidth <= 375 ? 'Pergola Services' : 'Pergola Services' // remember, before the changes, this was
+                                            // window.innerWidth <= 375 ? 'Pergolas Builder' : 'Pergolas Builder Services'
 
                                         }
                                     </a>

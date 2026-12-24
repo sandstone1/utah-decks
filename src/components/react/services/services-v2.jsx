@@ -1249,7 +1249,7 @@ export default function ServicesComponent() {
 
                         <div>
 
-                            <a href="/decks">
+                            <a href="/decks/deck-builder">
                                 <span data-content="Learn more" aria-hidden="true"></span>
                                 Learn more
                             </a>

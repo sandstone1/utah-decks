@@ -581,45 +581,51 @@
 
         @media all and ( min-width: 1441px ) and ( max-width: 2560px ) {
 
-            min-height: calc( 254.19px + 20px ) !important; // !important likely needed to override the grid/JS-calculated height for this range only
+            min-height: calc( 284.19px + 20.0px ) !important; // !important likely needed to override the grid/JS-calculated height for this range only
 
-        }// container > div 1 > 1441x - 2560px
+        } // container > div 1 > 1441px - 2560px
 
         @media all and ( min-width: 1033px ) and ( max-width: 1440px ) {
 
-            min-height: calc( 245.19px + 20.0px ) !important; // !important likely needed to override the grid/JS-calculated height for this range only
+            min-height: calc( 275.19px + 20.0px ) !important; // !important likely needed to override the grid/JS-calculated height for this range only
 
-        }// container > div 1 > 1441x - 2560px
+        } // container > div 1 > 1032px - 1440px
 
         @media all and ( min-width: 769px ) and ( max-width: 1032px ) {
 
-            min-height: calc( 220.67px + 20.0px ) !important; // !important likely needed to override the grid/JS-calculated height for this range only
+            min-height: calc( 230.67px + 20.0px ) !important; // !important likely needed to override the grid/JS-calculated height for this range only
 
-        }// container > div 1 > 1441x - 2560px
+        } // container > div 1 > 769px - 1032px
 
         @media all and ( min-width: 621px ) and ( max-width: 768px ) {
 
             min-height: calc( 230.16px + 20.0px ) !important; // !important likely needed to override the grid/JS-calculated height for this range only
 
-        }// container > div 1 > 1441x - 2560px
+        } // container > div 1 > 621px - 768px
 
         @media all and ( min-width: 481px ) and ( max-width: 620px ) {
 
             min-height: calc( 265.07px + 20.0px ) !important; // !important likely needed to override the grid/JS-calculated height for this range only
 
-        }// container > div 1 > 1441x - 2560px
+        } // container > div 1 > 481px - 620px
 
         @media all and ( min-width: 401px ) and ( max-width: 480px ) {
 
-            min-height: calc( 295.27px + 20.0px ) !important; // !important likely needed to override the grid/JS-calculated height for this range only
+            min-height: calc( 335.27px + 20.0px ) !important; // !important likely needed to override the grid/JS-calculated height for this range only
 
-        }// container > div 1 > 1441x - 2560px
+        } // container > div 1 > 401px - 480px
 
-        @media all and ( max-width: 400px ) {
+        @media all and ( min-width: 361px ) and ( max-width: 400px ) {
+
+            min-height: calc( 393.24px + 20.0px ) !important; // !important likely needed to override the grid/JS-calculated height for this range only
+
+        } // container > div 1 > 361px - 400px
+
+        @media all and ( max-width: 360px ) {
 
             min-height: calc( 443.24px + 20.0px ) !important; // !important likely needed to override the grid/JS-calculated height for this range only
 
-        }// container > div 1 > 420px - 439px
+        } // container > div 1 > 360px
 
         // ==============================
         // container > div 1 > div 1

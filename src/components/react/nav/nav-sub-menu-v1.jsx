@@ -442,7 +442,7 @@ export default function NavComponent() {
                                         // className={ currentPath.startsWith( '/decks' ) ? styles.navActive : '' }
                                     >
                                         <span data-content="Deck Builder Services" aria-hidden="true"></span>
-                                        Deck Builder Services
+                                        Deck Services
                                     </span>
                                     <p>Custom decks, repair, replacement & railings</p>
 
@@ -503,7 +503,7 @@ export default function NavComponent() {
                                         // className={ currentPath.startsWith( '/decks' ) ? styles.navActive : '' }
                                     >
                                         <span data-content="Pergolas Builder Services" aria-hidden="true"></span>
-                                        Pergola Builder Services
+                                        Pergola Services
                                     </span>
                                     <p>Custom vinyl, cedar, aluminum & louvered pergolas</p>
 

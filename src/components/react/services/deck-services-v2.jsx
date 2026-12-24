@@ -944,7 +944,7 @@ export default function DeckServicesComponent() {
                 <h2
                     ref={ h2Ref }
                 >
-                    Deck Builder Services in Midvale, Utah
+                    Deck Services in Midvale, Utah
                 </h2>
 
                 {
@@ -973,7 +973,7 @@ export default function DeckServicesComponent() {
                         ref={ badge1Ref }
                     >
 
-                        <h3 className="service-1-h3">Custom Trex & Timber&shy;Tech Decks</h3>
+                        <h3 className="service-1-h3">Custom Deck Building</h3>
 
                         <p className="service-1-p">
                             Low-maintenance Trex and TimberTech decks designed around your home and built

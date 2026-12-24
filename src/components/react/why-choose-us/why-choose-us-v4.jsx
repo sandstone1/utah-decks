@@ -1581,8 +1581,9 @@ export default function WhyChooseUsComponent() {
                         <h3>Trex & Timber&shy;Tech Decks</h3>
 
                         <p>
-                            Low-maintenance composite boards that never need staining
-                            or sealing, backed by manufacturer warranties up to 50 years.
+                            We install the two most trusted names in composite decking,
+                            with color and tier options for every style and budget,
+                            backed by manufacturer warranties.
                         </p>
 
                         {

@@ -148,10 +148,10 @@ export default function AreasWeServeComponent() {
                             <li>South Jordan</li>
                             <li>Spanish Fork</li>
                             <li>Springville</li>
-                            <li>St. George</li>
                             <li>Syracuse</li>
                             <li>Taylorsville</li>
                             <li>Tooele</li>
+                            <li>West Haven</li>
                             <li>West Jordan</li>
                         </ul>
                     </div>

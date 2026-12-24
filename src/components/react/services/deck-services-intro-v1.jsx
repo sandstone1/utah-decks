@@ -562,19 +562,19 @@ export default function DeckServicesIntroComponent() {
                     <h2
                         ref={ h2Ref }
                     >
-                        Deck Building in Northern Utah: Built for Sun, Snow, and Freeze-Thaw
+                        Decks Built for Northern Utah's Sun, Snow, and Freeze-Thaw Cycles
                     </h2>
 
                     <p
                         ref={ pRef }
                     >
-                        Most deck failures start below the surface. Utah's heavy snow,
+                        Most deck problems start below the surface. Utah&apos;s heavy snow,
                         intense sun, and repeated freeze-thaw cycles put stress on footings
-                        and framing that weren't built for the conditions. Utah Decks & Pergolas
-                        builds every deck with properly set footings, composite decking that
-                        never needs staining, and a 2-year workmanship guarantee, so your deck
-                        still looks and performs well years from now. From permits to the final
-                        walkthrough, we handle every step of your deck construction.
+                        and framing that weren&apos;t built for the conditions. Whether you
+                        need a new custom deck, a repair, or a full replacement, Utah
+                        Decks & Pergolas builds with properly set footings, composite decking
+                        that never needs staining, and a 2-year workmanship guarantee. From
+                        permits to the final walkthrough, we handle every step.
                     </p>
                 
                 </div> 
