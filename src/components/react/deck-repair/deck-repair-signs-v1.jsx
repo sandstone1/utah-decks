@@ -21,6 +21,14 @@ import { IoShieldCheckmark } from "react-icons/io5";
 import { HiShieldCheck } from "react-icons/hi2";
 // import in the Github Octicons icons shield icon
 import { GoShieldCheck } from "react-icons/go";
+// import in the Font Awesome sun icon
+import { FaSun } from "react-icons/fa6";
+// import in the Font Awesome sun icon
+import { FaRegSun } from "react-icons/fa6";
+// import in the Bootstrap sun icon
+import { BsSunFill } from "react-icons/bs";
+// import in the Bootstrap sun icon
+import { BsSun } from "react-icons/bs";
 // import in the Phosphor number 2 icon
 import { PiNumberCircleTwoFill } from "react-icons/pi";
 // import in our stylesheet
@@ -960,31 +968,31 @@ export default function DeckRepairSignsComponent() {
                     <ul>
 
                         <li>
-                            <BsShieldFillCheck />
+                            <BsSunFill />
                             Soft, spongy or cracked boards
                         </li>
                         <li>
-                            <BsShieldFillCheck />
+                            <BsSunFill />
                             Railings that wobble or feel loose
                         </li>
                         <li>
-                            <BsShieldFillCheck />
+                            <BsSunFill />
                             Popped nails or loose screws
                         </li>
                         <li>
-                            <BsShieldFillCheck />
+                            <BsSunFill />
                             Dark stains, mold or rot, especially near the house
                         </li>
                         <li>
-                            <BsShieldFillCheck />
+                            <BsSunFill />
                             Posts that are leaning or sinking
                         </li>
                         <li>
-                            <BsShieldFillCheck />
+                            <BsSunFill />
                             A deck that bounces or sways when you walk on it
                         </li>
                         <li>
-                            <BsShieldFillCheck />
+                            <BsSunFill />
                             Water stains on the ceiling below the deck
                         </li>
 

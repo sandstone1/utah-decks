@@ -1289,11 +1289,11 @@ export default function BestTimeOfTheYearToRepairComponent() {
                         }
                         <picture>
                             <source 
-                                srcSet="/images/mj_seasons_summer_01_300.webp"
+                                srcSet="/images/mj_seasons_summer_04_600.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_seasons_summer_01_300.jpg"
+                                src="/images/mj_seasons_summer_04_600.jpg"
                                 width={ 300 }
                                 height={ 300 }
                                 loading="lazy"
@@ -1397,11 +1397,11 @@ export default function BestTimeOfTheYearToRepairComponent() {
                         }
                         <picture>
                             <source 
-                                srcSet="/images/mj_seasons_winter_03_300.webp"
+                                srcSet="/images/mj_seasons_winter_04_600.webp"
                                 type="image/webp"
                             />
                             <img
-                                src="/images/mj_seasons_winter_03_300.jpg"
+                                src="/images/mj_seasons_winter_04_600.jpg"
                                 width={ 300 }
                                 height={ 300 }
                                 loading="lazy"

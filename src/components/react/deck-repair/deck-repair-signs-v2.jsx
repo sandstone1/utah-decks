@@ -7,6 +7,8 @@ import { useEffect, useRef } from 'react';
 import AnimatingGradientBackground from '../animations/animating-gradient/animating-gradient-background-v23';
 // import in the Phosphor number 2 icon
 import { PiNumberCircleTwoFill } from "react-icons/pi";
+// import in the Font Awesome sun icon
+import { FaSun } from "react-icons/fa6";
 // import in our stylesheet
 import styles from './deck-repair-signs-v2.module.scss';
 
