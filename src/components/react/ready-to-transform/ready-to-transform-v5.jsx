@@ -873,7 +873,7 @@ export default function ReadyToTransformComponent() {
                 <p
                     ref={ p2Ref }
                 >
-                    Get a free, no-pressure on-site deck estimate from Utah Decks & Pergolas
+                    Get a free, no-pressure on-site deck design and estimate from Utah Decks & Pergolas.
                 </p>
 
                 {
