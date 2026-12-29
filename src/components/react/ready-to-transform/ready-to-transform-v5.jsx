@@ -805,7 +805,7 @@ export default function ReadyToTransformComponent() {
 
             if ( wrapperRef.current ) {
 
-                wrapperRef.current.style.opacity     = 1;
+                wrapperRef.current.style.opacity = 1;
 
             } // end of if
         
@@ -891,7 +891,7 @@ export default function ReadyToTransformComponent() {
                     <a
                         href="/decks/deck-builder#calendar-section"
                     >
-                        <FaRegCalendarCheck style={ { verticalAlign: '-3.0px', fontSize: '2.25rem', margin: '0 1.0rem 0 0' } } />
+                        <FaRegCalendarCheck />
                         Schedule Your Free Deck Estimate
                     </a>
 

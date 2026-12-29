@@ -1450,7 +1450,7 @@ export default function DeckPricingComponent() {
                     {
                         /*
                             // ==============================
-                            // container > div 1 > div 9 CTA ) > div 3 ( schedule your free deck inspection button )
+                            // container > div 1 > div 9 CTA ) > div 3 ( schedule your free deck estimate button )
                             // ==============================
                         */
                     }
@@ -1460,7 +1460,7 @@ export default function DeckPricingComponent() {
                             href="/decks/deck-builder#calendar-section"
                         >
                             <FaRegCalendarCheck />
-                            Sche&shy;dule Your Free Estimate
+                            Sche&shy;dule Your Free Deck Estimate
                         </a>
             
                     </div>

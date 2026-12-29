@@ -629,7 +629,7 @@ export default function OwnersStoryComponent() {
             {
                 /*
                     // ==============================
-                    // container > div 2 ( schedule your free estimate button )
+                    // container > div 2 ( schedule your free deck estimate button )
                     // ==============================
                 */
             }
@@ -638,8 +638,8 @@ export default function OwnersStoryComponent() {
             >
 
                 <a href="/decks/deck-builder#calendar-section">
-                    <FaRegCalendarCheck style={ { verticalAlign: '-3.0px', fontSize: '2.25rem', margin: '0 1.0rem 0 0' } } />
-                    Schedule Your Free Estimate
+                    <FaRegCalendarCheck />
+                    Schedule Your Free Deck Estimate
                 </a>
 
             </div>

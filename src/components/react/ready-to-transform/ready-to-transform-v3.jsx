@@ -891,7 +891,7 @@ export default function ReadyToTransformComponent() {
                     <a
                         href="/decks/deck-repair#calendar-section"
                     >
-                        <FaRegCalendarCheck style={ { verticalAlign: '-3.0px', fontSize: '2.25rem', margin: '0 1.0rem 0 0' } } />
+                        <FaRegCalendarCheck />
                         Schedule Your Free Deck Repair Inspection
                     </a>
         

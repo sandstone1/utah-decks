@@ -420,23 +420,27 @@
 
             display     : flex;
             align-items : center;
-            gap         : 0 1.0rem;
+            gap         : 0 2.0rem;
 
-            color : var( --black );
-            color : var( --white );
+            color      : var( --white );
+            text-align : left;
 
-            background : var( --green-23-9 );
             background : var( --green-290 );
     
             transition : all 0.3s ease-out;
 
+            @media all and ( max-width : $bp-375 ) {
+
+                text-align : center;
+
+            } // end of container > div2 > a > $bp-375
+
             // hover selector for the navigation tabs
             &:hover {
 
-                background : var( --green-30 );
                 background : var( --green-448 );
 
-            } // end of container > div2 > &:hover
+            } // end of container > div2 > a > &:hover
 
             > svg {
 
@@ -445,6 +449,12 @@
                 font-size : 2.25rem;
 
                 transform  : translateY( -0.125rem ); // optically centers the icon with the text
+
+                @media all and ( max-width : $bp-375 ) {
+
+                    display : none;
+
+                } // end of container > div2 > a > svg > $bp-375
 
             } // end of container > div2 > a > svg
 

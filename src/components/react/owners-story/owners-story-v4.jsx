@@ -651,7 +651,7 @@ export default function OwnersStoryComponent() {
                         }
                     }
                 >
-                    <FaRegCalendarCheck style={ { verticalAlign: '-3.0px', fontSize: '2.25rem', margin: '0 1.0rem 0 0' } } />
+                    <FaRegCalendarCheck />
                     Sche&shy;dule Your Free Pergola Esti&shy;mate
                 </a>
     

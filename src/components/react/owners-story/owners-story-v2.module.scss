@@ -253,7 +253,7 @@
 
         z-index : 1; // make this section sit above the animating gradient
         width   : min( 192.0rem, 100% ); // browser will select the smaller of 192.0rem or 100%
-        margin  : 12.0rem 0 0 0; // visual preference
+        margin  : 6.0rem 0 0 0; // visual preference
 
         opacity : 0; // needed for the opacity and slide up animation
 
@@ -275,13 +275,20 @@
 
             display     : flex;
             align-items : center;
-            gap         : 0 1.0rem;
+            gap         : 0 2.0rem;
 
-            color : var( --black );
+            color      : var( --black );
+            text-align : left;
 
             background : var( --green-23-9 );
     
             transition : all 0.3s ease-out;
+
+            @media all and ( max-width : $bp-375 ) {
+
+                text-align : center;
+
+            } // end of container > div2 > a > $bp-375
 
             // hover selector for the navigation tabs
             &:hover {
@@ -297,6 +304,12 @@
                 font-size : 2.25rem;
 
                 transform  : translateY( -0.125rem ); // optically centers the icon with the text
+
+                @media all and ( max-width : $bp-375 ) {
+
+                    display : none;
+
+                } // end of container > div2 > $bp-375
 
             } // end of container > div2 > a > svg
 

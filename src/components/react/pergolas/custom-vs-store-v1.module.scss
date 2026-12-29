@@ -105,6 +105,21 @@
     //background : var( --gray-867 );
     // background-image : conic-gradient( from 0deg at center, var( --gray-867 ) 30%, var( --gray-872 ) 0% );
     // background-image : conic-gradient( from 0deg at center, var( --gray-872 ) 70%, var( --gray-867 ) 0% );
+    // background : rgba( 13, 58, 216, 1 );
+    //background-image : linear-gradient( to bottom, rgba( 32, 40, 52, 0.975 ),  rgba( 32, 40, 52, 0.975 ) ), url( /images/mj_tree_bark_04_500.webp );
+    // background-image : conic-gradient( from 0deg at center, var( --gray-872 ) 70%, var( --blue-85-2 ) 0% );
+    // background-image : conic-gradient( from 270deg at 50% 40.0rem, var( --blue-85-2 ) 25%, var( --gray-872 ) 0 );
+    /*
+    &::after {
+
+        content    : "";
+        position   : absolute;
+        inset      : 0;
+
+        background : rgba( 13, 58, 216, 0.05 );
+
+    }
+    */
 
     // ==============================
     // end of background
@@ -124,6 +139,20 @@
 
     // ==============================
     // end of tighten up side margins
+    // ==============================
+
+    // ==============================
+    // remove or decrease the opacity of the tree bark background on mobile devices
+    // ==============================
+
+    @media all and ( max-width : $bp-620 ) {
+
+        // background : var( --gray-872 );
+    
+    } // end of container > bp-620
+
+    // ==============================
+    // end of remove or decrease the decrease opacity of the tree bark background on mobile devices
     // ==============================
 
     // ==============================
@@ -157,7 +186,7 @@
                                 "div7 div7 div7";
 
         // make this section sit above the animating gradient
-        // z-index : 1;
+        z-index : 1;
         width : min( 172.8rem, 100% ); // browser will select the smaller of 144.0rem or 100%
 
         @media all and ( max-width : $bp-1440 ) {
@@ -238,7 +267,7 @@
         }  // end of container > div1 > p2
 
         // ==============================
-        // container > div 1 ( wrapper div ) > div 3 ( first table labels )
+        // container > div 1 ( wrapper div ) > div 3 ( labels for the first table )
         // ==============================
 
         > div:nth-child( 3 ) {
@@ -410,7 +439,7 @@
         } // end of container > div1 > div4
 
         // ==============================
-        // container > div 1 ( wrapper div ) > div 5 ( second table labels )
+        // container > div 1 ( wrapper div ) > div 5 ( labels for the second table )
         // ==============================
 
         > div:nth-child( 5 ) {
@@ -725,26 +754,27 @@
 
                     display     : flex;
                     align-items : center;
-                    gap         : 0 1.0rem;
+                    gap         : 0 2.0rem;
 
-                    color : var( --black );
-
+                    color      : var( --black );
+                    text-align : left;
+        
                     background : var( --green-23-9 );
             
                     transition : all 0.3s ease-out;
-
-                    @media all and ( max-width : 359px ) {
-
-                        padding : 1.6rem; // visually looked better
-
-                    } // end of container > div1 > div7 > div3 > a > 359px
+        
+                    @media all and ( max-width : $bp-375 ) {
+        
+                        text-align : center;
+        
+                    } // end of container >div1 > div7 > div3 > a > $bp-375
 
                     // hover selector for the navigation tabs
                     &:hover {
 
                         background : var( --green-30 );
 
-                    } // end of container > div1 > div7 > div3 > a > &:hover
+                    } // end of container >div1 > div7 > div3 > a > &:hover
 
                     > svg {
 
@@ -758,9 +788,9 @@
 
                             display : none;
 
-                        } // end of container > div1 > div7 > div3 > a > svg > $bp-375
+                        } // end of container >div1 > div7 > div3 > a > $bp-375
 
-                    } // end of container > div1 > div7 > div3 > a > svg
+                    } // end of container >div1 > div7 > div3 > a > svg
 
                 } // end of container > div1 > div7 > div3 > a
 
@@ -784,13 +814,23 @@
 
         display : none;
 
-        @media all and ( max-width : $bp-1536 ) {
-
-            // margin : 40.0rem 0 0 0;
-
-        } // end of container > div2 > bp-1536
-
     } // end of container > div2
+
+    // ==============================
+    // container > div 3 ( animating backgrounds )
+    // ==============================
+
+    > div:nth-child( 3 ) {
+
+        display : block; // hide the blob and show the animating backgrounds
+        z-index : 0; // remember, this container has to sit behind the parent container
+        // which has a z-index of 1
+
+        opacity : 1;
+
+        display : none;
+
+    } // end of container > div3
 
 } // end of container
 

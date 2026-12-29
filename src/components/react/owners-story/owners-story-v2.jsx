@@ -638,7 +638,7 @@ export default function OwnersStoryComponent() {
             >
 
                 <a href="/get-started#calendar-section">
-                    <FaRegCalendarCheck style={ { verticalAlign: '-3.0px', fontSize: '2.25rem', margin: '0 1.0rem 0 0' } } />
+                    <FaRegCalendarCheck />
                     Schedule Your Free Estimate
                 </a>
     

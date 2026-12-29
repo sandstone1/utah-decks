@@ -5,6 +5,10 @@
 import { useEffect, useRef } from 'react';
 // import in Animating Gradient Blur Component
 import AnimatingGradientBackground from '../animations/animating-gradient/animating-gradient-background-v23';
+// import in Animating Gradient Blur component
+// import AnimatingGradientBackground from '../animations/animating-gradient/animating-gradient-background-v26';
+// import in Animating Gradient Blur component
+import AnimatingGradientBackground2 from '../animations/animating-gradient/animating-gradient-background-v27';
 // import in the Font Awesome calendar check icon
 import { FaRegCalendarCheck } from "react-icons/fa6";
 // import in the Font Awesome sun icon
@@ -1172,7 +1176,6 @@ export default function CustomVsStoreComponent() {
 
             </div>
 
-
             {
                 /*
                     // ==============================
@@ -1183,11 +1186,25 @@ export default function CustomVsStoreComponent() {
             {
                 /*
                     <AnimatingGradientBackground />
+                    <CircleComponent />
                 */
             }
             <div>
-
+                
                 <AnimatingGradientBackground />
+
+            </div>
+
+            {
+                /*
+                    // ==============================
+                    // container > div 3 ( animating backgrounds )
+                    // ==============================
+                */
+            }
+            <div>
+                
+                <AnimatingGradientBackground2 />
 
             </div>
 
