@@ -879,7 +879,7 @@ export default function ReadyToTransformComponent() {
                 {
                     /*
                         // ==============================
-                        // container > div 1 ( wrapper div ) > div 3 ( schedule your free estimate button )
+                        // container > div 1 ( wrapper div ) > div 3 ( schedule your free pergola estimate button )
                         // ==============================
                     */
                 }
@@ -892,7 +892,7 @@ export default function ReadyToTransformComponent() {
                         href="/pergolas#calendar-section"
                     >
                         <FaRegCalendarCheck style={ { verticalAlign: '-3.0px', fontSize: '2.25rem', margin: '0 1.0rem 0 0' } } />
-                        Schedule Your Free Estimate
+                        Sche&shy;dule Your Free Pergola Esti&shy;mate
                     </a>
         
                 </div>
