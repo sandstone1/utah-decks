@@ -189,25 +189,36 @@ export default function RecentWorkComponent() {
             {
                 /*
                     // ==============================
-                    // container > div 2 ( schedule your free pergola estimate button )
+                    // container > div 2 ( CTA )
                     // ==============================
                 */
             }
             <div>
 
-                <a
-                    href="#"
-                    onClick={ 
-                        ( e ) => {
-                            e.preventDefault();
-                            document.getElementById( 'calendar-section' ).scrollIntoView( { behavior : 'smooth' } ); 
-                        }
-                    }
-                >
-                    <FaRegCalendarCheck />
-                    Sche&shy;dule Your Free Pergola Esti&shy;mate
-                </a>
-    
+                <h3>Shade That&apos;s Built to Last</h3>
+
+                <p>
+                    From vinyl and cedar to aluminum and louvered systems, each
+                    pergola is designed around the home and built to stand up to
+                    every Utah season.
+                </p>
+
+                {
+                    /*
+                        // ==============================
+                        // container > div 2 > div 3 ( schedule your free pergola estimate button )
+                        // ==============================
+                    */
+                }
+                <div>
+
+                    <a href="#calendar-section">
+                        <FaRegCalendarCheck />
+                        Sche&shy;dule Your Free Pergola Esti&shy;mate
+                    </a>
+
+                </div>
+
             </div>
 
         </div>

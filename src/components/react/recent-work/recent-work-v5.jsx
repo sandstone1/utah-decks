@@ -186,6 +186,40 @@ export default function RecentWorkComponent() {
             {
                 /*
                     // ==============================
+                    // container > div 2 ( CTA )
+                    // ==============================
+                */
+            }
+            <div>
+
+                <h3>Custom Decks, Built to Last</h3>
+
+                <p>
+                    This recent project shows the materials, details, and craftsmanship
+                    that go into every deck we build.
+                </p>
+
+                {
+                    /*
+                        // ==============================
+                        // container > div 2 > div 3 ( schedule your free deck estimate button )
+                        // ==============================
+                    */
+                }
+                <div>
+
+                    <a href="#calendar-section">
+                        <FaRegCalendarCheck />
+                        Schedule Your Free Deck Estimate
+                    </a>
+
+                </div>
+
+            </div>
+
+            {
+                /*
+                    // ==============================
                     // container > div 2 ( schedule your free deck estimate button )
                     // ==============================
                 */

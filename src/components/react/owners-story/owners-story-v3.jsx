@@ -629,7 +629,7 @@ export default function OwnersStoryComponent() {
             {
                 /*
                     // ==============================
-                    // container > div 2 ( schedule your free estimate button )
+                    // container > div 2 ( CTA )
                     // ==============================
                 */
             }
@@ -637,10 +637,29 @@ export default function OwnersStoryComponent() {
                 ref={ div2Ref }
             >
 
-                <a href="/decks/deck-repair#calendar-section">
-                    <FaRegCalendarCheck />
-                    Schedule Your Free Deck Inspection
-                </a>
+                <h3>Meet Jordan in Your Backyard</h3>
+
+                <p>
+                    Book a free deck inspection, and he'll come out himself to
+                    look over the deck, explain what he finds, and answer every
+                    question.
+                </p>
+
+                {
+                    /*
+                        // ==============================
+                        // container > div 1 > div 2 > div 3 ( schedule your free deck inspection button )
+                        // ==============================
+                    */
+                }
+                <div>
+
+                    <a href="/decks/deck-repair#calendar-section">
+                        <FaRegCalendarCheck />
+                        Schedule Your Free Deck Inspection
+                    </a>
+        
+                </div>
 
             </div>
 

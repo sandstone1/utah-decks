@@ -740,7 +740,7 @@ export default function ReadyToTransformComponent() {
                 <p
                     ref={ p2Ref }
                 >
-                    When deck projects go sideways, it&apos;s usually not the work itself.
+                    When projects go sideways, it&apos;s usually not the work itself.
                     It&apos;s that no one owns the job. At Utah Decks
                     & Pergolas, that&apos;s exactly what we fix. One team, one process, and
                     one accountable point of contact from the first conversation to the final

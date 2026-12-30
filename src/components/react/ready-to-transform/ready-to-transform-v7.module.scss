@@ -334,7 +334,7 @@
 
             > a {
 
-                @include h2-light-hero;
+                @include h2-light-title;
 
                 color       : var( --green-23-9 );
                 line-height : 1.05; // reduce and match the line height of the h2 above so that

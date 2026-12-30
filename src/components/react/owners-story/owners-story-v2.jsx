@@ -629,7 +629,7 @@ export default function OwnersStoryComponent() {
             {
                 /*
                     // ==============================
-                    // container > div 2 ( schedule your free estimate button )
+                    // container > div 2 ( CTA )
                     // ==============================
                 */
             }
@@ -637,11 +637,29 @@ export default function OwnersStoryComponent() {
                 ref={ div2Ref }
             >
 
-                <a href="/get-started#calendar-section">
-                    <FaRegCalendarCheck />
-                    Schedule Your Free Estimate
-                </a>
-    
+                <h3>Meet Jordan in Your Backyard</h3>
+
+                <p>
+                    Book a free estimate, and he'll come out himself to see
+                    the space, share ideas, and answer every question.
+                </p>
+
+                {
+                    /*
+                        // ==============================
+                        // container > div 1 > div 2 > div 3 ( schedule your free estimate button )
+                        // ==============================
+                    */
+                }
+                <div>
+
+                    <a href="/get-started#calendar-section">
+                        <FaRegCalendarCheck />
+                        Schedule Your Free Estimate
+                    </a>
+        
+                </div>
+
             </div>
 
             {

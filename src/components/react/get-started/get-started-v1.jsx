@@ -1923,25 +1923,35 @@ export default function GetStartedComponent() {
             {
                 /*
                     // ==============================
-                    // container > div 2 ( schedule your free estimate button )
+                    // container > div 2 ( CTA )
                     // ==============================
                 */
             }
             <div>
 
-                <a 
-                    href="#"
-                    onClick={ 
-                        ( e ) => {
-                            e.preventDefault();
-                            document.getElementById( 'calendar-section' ).scrollIntoView( { behavior : 'smooth' } ); 
-                        }
-                    }
-                >
-                    <FaRegCalendarCheck />
-                    Schedule Your Free Estimate
-                </a>
-    
+                <h3>Ready for Step One?</h3>
+
+                <p>
+                    It starts with a free on-site inspection. We'll look at your
+                    space, talk through ideas, and give you clear, upfront pricing.
+                </p>
+
+                {
+                    /*
+                        // ==============================
+                        // container > div 2 > div 3 ( schedule your free estimate button )
+                        // ==============================
+                    */
+                }
+                <div>
+
+                    <a href="#calendar-section">
+                        <FaRegCalendarCheck />
+                        Schedule Your Free Estimate
+                    </a>
+
+                </div>
+
             </div>
 
             {

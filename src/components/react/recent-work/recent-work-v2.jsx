@@ -189,17 +189,36 @@ export default function RecentWorkComponent() {
             {
                 /*
                     // ==============================
-                    // container > div 2 ( schedule your free estimate button )
+                    // container > div 2 ( CTA )
                     // ==============================
                 */
             }
             <div>
 
-                <a href="/get-started#calendar-section">
-                    <FaRegCalendarCheck />
-                    Schedule Your Free Estimate
-                </a>
-    
+                <h3>Craftsmanship You Can See</h3>
+
+                <p>
+                    From custom decks and pergolas to repairs and basement finishing,
+                    every project gets the same quality materials and attention to
+                    detail.
+                </p>
+
+                {
+                    /*
+                        // ==============================
+                        // container > div 2 > div 3 ( schedule your free estimate button )
+                        // ==============================
+                    */
+                }
+                <div>
+
+                    <a href="/get-started#calendar-section">
+                        <FaRegCalendarCheck />
+                        Schedule Your Free Estimate
+                    </a>
+
+                </div>
+
             </div>
 
         </div>

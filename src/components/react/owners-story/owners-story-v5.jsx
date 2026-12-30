@@ -629,7 +629,7 @@ export default function OwnersStoryComponent() {
             {
                 /*
                     // ==============================
-                    // container > div 2 ( schedule your free deck estimate button )
+                    // container > div 2 ( CTA )
                     // ==============================
                 */
             }
@@ -637,10 +637,28 @@ export default function OwnersStoryComponent() {
                 ref={ div2Ref }
             >
 
-                <a href="/decks/deck-builder#calendar-section">
-                    <FaRegCalendarCheck />
-                    Schedule Your Free Deck Estimate
-                </a>
+                <h3>Meet Jordan in Your Backyard</h3>
+
+                <p>
+                    Book a free deck estimate, and he'll come out himself to see
+                    the space, share ideas, and answer every question.
+                </p>
+
+                {
+                    /*
+                        // ==============================
+                        // container > div 1 > div 2 > div 3 ( schedule your free deck estimate button )
+                        // ==============================
+                    */
+                }
+                <div>
+
+                    <a href="/decks/deck-builder#calendar-section">
+                        <FaRegCalendarCheck />
+                        Schedule Your Free Deck Estimate
+                    </a>
+        
+                </div>
 
             </div>
 

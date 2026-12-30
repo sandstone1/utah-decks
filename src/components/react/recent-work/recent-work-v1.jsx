@@ -186,25 +186,35 @@ export default function RecentWorkComponent() {
             {
                 /*
                     // ==============================
-                    // container > div 2 ( schedule your free estimate button )
+                    // container > div 2 ( CTA )
                     // ==============================
                 */
             }
             <div>
 
-                <a
-                    href="#"
-                    onClick={ 
-                        ( e ) => {
-                            e.preventDefault();
-                            document.getElementById( 'calendar-section' ).scrollIntoView( { behavior : 'smooth' } ); 
-                        }
-                    }
-                >
-                    <FaRegCalendarCheck />
-                    Schedule Your Free Estimate
-                </a>
-    
+                <h3>Built Right, Built to Last</h3>
+
+                <p>
+                    Every project we take on gets the same materials, details, and
+                    craftsmanship, whether it's a new deck, a pergola, or a repair.
+                </p>
+
+                {
+                    /*
+                        // ==============================
+                        // container > div 2 > div 3 ( schedule your free deck estimate button )
+                        // ==============================
+                    */
+                }
+                <div>
+
+                    <a href="#calendar-section">
+                        <FaRegCalendarCheck />
+                        Schedule Your Free Estimate
+                    </a>
+
+                </div>
+
             </div>
 
         </div>

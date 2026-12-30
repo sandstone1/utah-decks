@@ -361,17 +361,36 @@ export default function RecentWorkComponent() {
             {
                 /*
                     // ==============================
-                    // container > div 2 ( schedule your free estimate button )
+                    // container > div 2 ( CTA )
                     // ==============================
                 */
             }
             <div>
 
-                <a href="/decks/deck-repair#calendar-section">
-                    <FaRegCalendarCheck />
-                    Schedule Your Free Deck Inspection
-                </a>
-    
+                <h3>See the Quality We Bring to Every Job</h3>
+
+                <p>
+                    Whether we're fixing a few boards or rebuilding a whole deck,
+                    we use the same care, materials, and attention to detail you
+                    see here.
+                </p>
+
+                {
+                    /*
+                        // ==============================
+                        // container > div 2 > div 3 ( schedule your free deck inspection button )
+                        // ==============================
+                    */
+                }
+                <div>
+
+                    <a href="/decks/deck-repair#calendar-section">
+                        <FaRegCalendarCheck />
+                        Schedule Your Free Deck Inspection
+                    </a>
+
+                </div>
+
             </div>
 
         </div>
