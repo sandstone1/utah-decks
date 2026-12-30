@@ -922,17 +922,17 @@ export default function ReadyToTransformComponent() {
                     ref={ p2Ref }
                 >
                     When deck projects go sideways, it&apos;s usually not the work itself.
-                    It&apos;s that no one owns the whole job. At Utah Decks
-                    & Pergolas, that&apos;s exactly what we fix. One team, one process, one
-                    accountable point of contact from the first conversation to the final
+                    It&apos;s that no one owns the job. At Utah Decks
+                    & Pergolas, that&apos;s exactly what we fix. One team, one process, and
+                    one accountable point of contact from the first conversation to the final
                     walkthrough.
                 </p>
 
                 <p
                     ref={ p3Ref }
                 >
-                    Ready to talk about your project? Schedule a time for Jordan to come out,
-                    see your space, and walk you through your options.
+                    Ready to get started? Pick a time for Jordan to stop by, check out
+                    the space, and talk through what&apos;s possible.
                 </p>
 
                 {
