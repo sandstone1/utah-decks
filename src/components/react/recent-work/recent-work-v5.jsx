@@ -217,30 +217,6 @@ export default function RecentWorkComponent() {
 
             </div>
 
-            {
-                /*
-                    // ==============================
-                    // container > div 2 ( schedule your free deck estimate button )
-                    // ==============================
-                */
-            }
-            <div>
-
-                <a
-                    href="#"
-                    onClick={ 
-                        ( e ) => {
-                            e.preventDefault();
-                            document.getElementById( 'calendar-section' ).scrollIntoView( { behavior : 'smooth' } ); 
-                        }
-                    }
-                >
-                    <FaRegCalendarCheck />
-                    Schedule Your Free Deck Estimate
-                </a>
-    
-            </div>
-
         </div>
 
     );

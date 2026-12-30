@@ -231,7 +231,7 @@
             grid-area : div4;
 
             display       : grid;
-            justify-items : center;
+            justify-items : start;
 
             z-index : 1; // make this section sit above the animating gradient
             margin  : 4.0rem 0 0 0; // visual preference
