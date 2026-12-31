@@ -258,20 +258,7 @@
                                 "p"
                                 "div3";
 
-        // ==============================
-        // Important!
-        //
-        // center this card below the other 4 cards
-        // ==============================
-
-        justify-self : center;
-
         width  : min( 80.0rem, 100% ); // browser will select the smaller of 192.0rem or 100%
-
-        // ==============================
-        // end of Important!
-        // ==============================
-
         margin : 12.0rem 0 0 0;
 
         // ==============================
@@ -297,36 +284,12 @@
             grid-template-rows    : repeat( 3, auto );
             grid-template-columns : 1fr;
             align-items           : center;
-            justify-self          : start;
-            justify-items         : start;
             grid-gap              : 2.0rem 0;
             grid-template-areas   : "h3"
                                     "p"
                                     "div3";
 
-        } // end of container > div1 > div2 > bp-1280
-
-
-        @media all and ( max-width : $bp-768 ) {
-
-            margin : 6.0rem 0 0 0;
-
-        } // end of container > div1 > div2 > bp-768
-
-        @media all and ( max-width : $bp-375 ) {
-
-            grid-template-rows    : repeat( 3, auto );
-            grid-template-columns : 1fr;
-            align-items           : center;
-            justify-items         : start;
-            grid-gap              : 2.0rem 0;
-            grid-template-areas   : "h3"
-                                    "p"
-                                    "div3";
-            
-            // padding : 5.0rem; // lower this so we make 212px at bp-320
-
-        }  // end of container > div1 > div2 > bp-375
+        } // end of container > div1 > div2 > bp-1440
 
         // ==============================
         // container > div 1 > div 2 > h3
