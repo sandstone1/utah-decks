@@ -662,7 +662,7 @@ export default function OwnersStoryComponent() {
                         href="/pergolas#calendar-section"
                     >
                         <FaRegCalendarCheck />
-                        Sche&shy;dule Your Free Pergola Esti&shy;mate
+                        Sche&shy;dule Your Free Per&shy;gola Esti&shy;mate
                     </a>
         
                 </div>

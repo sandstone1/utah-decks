@@ -1445,7 +1445,7 @@ export default function BestTimeOfTheYearToRepairComponent() {
                                 href="/decks/deck-repair#calendar-section"
                             >
                                 <FaRegCalendarCheck />
-                                Sche&shy;dule Your Free Deck Inspec&shy;tion
+                                Sche&shy;dule Your Free Deck Ins&shy;pec&shy;tion
                             </a>
                 
                         </div>

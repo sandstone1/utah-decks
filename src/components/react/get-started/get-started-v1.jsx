@@ -1947,7 +1947,7 @@ export default function GetStartedComponent() {
 
                     <a href="#calendar-section">
                         <FaRegCalendarCheck />
-                        Schedule Your Free Estimate
+                        Sche&shy;dule Your Free Esti&shy;mate
                     </a>
 
                 </div>

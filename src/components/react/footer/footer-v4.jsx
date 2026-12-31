@@ -283,10 +283,10 @@ export default function Footer() {
                 }
                 <div>
 
-                    <p>Copyright &copy; 2026 by Utah Decks & Pergolas LLC.</p>
+                    <p>Copyright &copy; { new Date().getFullYear() } Utah Decks & Pergolas LLC.</p>
                     <p>All rights reserved.</p>
 
-                    <p>Copyright &copy; 2026 by Utah Decks & Pergolas LLC. All rights reserved.</p>
+                    <p>Copyright &copy; { new Date().getFullYear() } Utah Decks & Pergolas LLC. All rights reserved.</p>
 
                 </div>
 

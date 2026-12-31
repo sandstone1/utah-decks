@@ -655,7 +655,7 @@ export default function OwnersStoryComponent() {
 
                     <a href="/get-started#calendar-section">
                         <FaRegCalendarCheck />
-                        Schedule Your Free Estimate
+                        Sche&shy;dule Your Free Esti&shy;mate
                     </a>
         
                 </div>

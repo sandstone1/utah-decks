@@ -1460,7 +1460,7 @@ export default function DeckPricingComponent() {
                             href="/decks/deck-builder#calendar-section"
                         >
                             <FaRegCalendarCheck />
-                            Sche&shy;dule Your Free Deck Estimate
+                            Sche&shy;dule Your Free Deck Esti&shy;mate
                         </a>
             
                     </div>

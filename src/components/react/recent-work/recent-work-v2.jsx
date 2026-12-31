@@ -195,7 +195,7 @@ export default function RecentWorkComponent() {
             }
             <div>
 
-                <h3>Craftsmanship You Can See</h3>
+                <h3>Crafts&shy;manship You Can See</h3>
 
                 <p>
                     From custom decks and pergolas to repairs and basement finishing,
@@ -214,7 +214,7 @@ export default function RecentWorkComponent() {
 
                     <a href="/get-started#calendar-section">
                         <FaRegCalendarCheck />
-                        Schedule Your Free Estimate
+                        Sche&shy;dule Your Free Esti&shy;mate
                     </a>
 
                 </div>

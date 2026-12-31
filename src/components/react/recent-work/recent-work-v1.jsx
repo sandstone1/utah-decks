@@ -196,7 +196,7 @@ export default function RecentWorkComponent() {
 
                 <p>
                     Every project we take on gets the same materials, details, and
-                    craftsmanship, whether it's a new deck, a pergola, or a repair.
+                    crafts&shy;manship, whether it's a new deck, a pergola, or a repair.
                 </p>
 
                 {
@@ -210,7 +210,7 @@ export default function RecentWorkComponent() {
 
                     <a href="#calendar-section">
                         <FaRegCalendarCheck />
-                        Schedule Your Free Estimate
+                        Sche&shy;dule Your Free Esti&shy;mate
                     </a>
 
                 </div>

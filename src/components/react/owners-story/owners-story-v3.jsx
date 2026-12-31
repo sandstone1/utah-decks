@@ -656,7 +656,7 @@ export default function OwnersStoryComponent() {
 
                     <a href="/decks/deck-repair#calendar-section">
                         <FaRegCalendarCheck />
-                        Schedule Your Free Deck Inspection
+                        Sche&shy;dule Your Free Deck Ins&shy;pec&shy;tion
                     </a>
         
                 </div>

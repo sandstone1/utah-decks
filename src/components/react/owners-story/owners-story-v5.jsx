@@ -655,7 +655,7 @@ export default function OwnersStoryComponent() {
 
                     <a href="/decks/deck-builder#calendar-section">
                         <FaRegCalendarCheck />
-                        Schedule Your Free Deck Estimate
+                        Sche&shy;dule Your Free Deck Esti&shy;mate
                     </a>
         
                 </div>

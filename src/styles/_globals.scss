@@ -444,7 +444,8 @@ html[ data-initial-load ] #site-navbar {
     --blue-350          : rgba( 57, 79, 124, 1 );
     --blue-400          : rgba( 64, 99, 171, 1 );
     --blue-500          : rgba( 44, 79, 151, 1 );
-    --blue-590          : rgba( 13, 18, 190, 1 );
+    --blue-540          : rgba( 13, 18, 190, 1 );
+    --blue-550          : rgba( 52, 72, 96, 1 ); // great muted blue and good against --yellow-40
     --blue-600          : rgba( 24, 59, 131, 1 );
     --blue-650          : rgba( 26, 32, 44, 1 ); // good dark background color
     --blue-700          : rgba( 25, 25, 112, 1 );
@@ -515,7 +516,9 @@ html[ data-initial-load ] #site-navbar {
     --brown-120         : rgba( 139, 90, 43, 1 ); // good brown color
     --brown-200         : rgba( 165, 42, 42, 1 );
     --brown-300         : rgba( 139, 69, 19, 1 );
+    --brown-400         : rgba( 64, 60, 56, 1 ); // warm charcoal and good brown color
     --brown-500         : rgba( 81, 60, 6, 1 );
+    --brown-600         : rgba( 52, 40, 32, 1 ); // good looking brown color
     --sienna-dark       : rgba( 140, 62, 35, 1 );
     --orange-20         : rgba( 255, 239, 239, 1 ); // BetterLinks orange and great highlight color
     --orange-25         : rgba( 250, 235, 235, 1 );
@@ -597,6 +600,7 @@ html[ data-initial-load ] #site-navbar {
     --green-440         : rgba( 50, 100, 95, 1 ); // great text highlight color
     --green-445         : rgba( 13, 119, 93, 1 ); // good text color - #2
     --green-448         : rgba( 17, 105, 94, 1 ); // good hover color to --green-290
+    --green-449         : rgba( 46, 90, 88, 1 ); // good green slate color
     --green-450         : rgba( 30, 90, 95, 1 );
     --green-500         : rgba( 22, 101, 52, 1 );
     --green-700         : rgba( 68, 73, 57, 1 );

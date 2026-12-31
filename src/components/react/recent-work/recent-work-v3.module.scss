@@ -669,10 +669,15 @@
 
         border-radius : 0.6rem;
 
-        background : var( --yellow-120 );
+        background : var( --yellow-130 );
         // background : var( --gray-868-300 );
         // background: rgba( 13, 58, 216, 0.1 );
         background : var( --gray-872 );
+        // background : var( --green-449 );
+        //background : var( --brown-600 );
+        background : var( --blue-550 );
+        //background : var( --brown-400 );
+        background : var( --blue-54 );
 
         // ==============================
         // end of create a card
@@ -723,7 +728,7 @@
             // parent
             grid-area : h3;
 
-            @include h4-light-title;
+            @include h4-dark-title;
 
             line-height : 1.3; // visual preference and needed for when the
             // h1 splits into 2 lines
@@ -739,7 +744,7 @@
             // parent
             grid-area : p;
 
-            @include text-base-light;
+            @include text-base-dark;
 
         } // end of container > div1 > div2 > p
 
@@ -767,10 +772,10 @@
                 align-items : center;
                 gap         : 0 2.0rem;
 
-                color      : var( --black );
+                color      : var( --white );
                 text-align : left;
     
-                background : var( --green-23-9 );
+                background : var( --green-290 );
         
                 transition : all 0.3s ease-out;
     
@@ -783,7 +788,8 @@
                 // hover selector for the navigation tabs
                 &:hover {
 
-                    background : var( --green-30 );
+                    // background : var( --green-30 );
+                    background : var( --green-448 );
 
                 } // end of container >div1 > div2 > div3 > a > &:hover
 

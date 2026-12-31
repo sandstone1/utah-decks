@@ -195,7 +195,7 @@ export default function RecentWorkComponent() {
                 <h3>Custom Decks, Built to Last</h3>
 
                 <p>
-                    This recent project shows the materials, details, and craftsmanship
+                    This recent project shows the materials, details, and crafts&shy;manship
                     that go into every deck we build.
                 </p>
 
@@ -210,7 +210,7 @@ export default function RecentWorkComponent() {
 
                     <a href="#calendar-section">
                         <FaRegCalendarCheck />
-                        Schedule Your Free Deck Estimate
+                        Sche&shy;dule Your Free Deck Esti&shy;mate
                     </a>
 
                 </div>
