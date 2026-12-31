@@ -11,10 +11,6 @@ import {
     SplitText,
     // CustomEase
 } from '../../../../lib/gsap';
-// import in the Bootstrap people icon
-import { BsFillPeopleFill } from "react-icons/bs";
-// import in the Font Awesome phone icon
-import { FaPhone } from "react-icons/fa6";
 // import in the Material Design phone icon
 import { MdOutlinePhoneAndroid } from "react-icons/md";
 // import in the Bootstrap shield icon
