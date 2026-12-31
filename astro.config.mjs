@@ -44,7 +44,8 @@ export default defineConfig(
         },
         site    : process.env.SITE || 'https://utahdecks.net', // include site url when ready ( right now using Netlify generated url ) ( before I added 'https://utahdecks.net', I had 'http://localhost:3038', )
         build   : {
-            inlineStylesheets : 'always'
+            inlineStylesheets : 'always',
+            format            : 'file'
         },
         integrations : [// tell Astro exactly which folders belong to which framework
         react( { include: ['**/components/react/**'] } ), solidJs( { include: ['**/components/solid/**'] } ), sitemap()],
