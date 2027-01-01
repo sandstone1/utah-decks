@@ -64,6 +64,9 @@ export default defineConfig(
                 dedupe : [ 'react', 'react-dom' ]
             },
             optimizeDeps : {
+                // if I ever add three.js, add 'three', '@react-three/fiber' and '@react-three/drei'
+                // to optimizeDeps.include below to avoid a dev-mode delay ( see enchantingapps.com
+                // config )
                 include  : [ 'solid-icons/bs', 'react-dom/client' ]
             },
             ssr : {

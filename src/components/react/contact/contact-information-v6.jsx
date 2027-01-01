@@ -174,26 +174,26 @@ export default function ContactInformationComponent() {
                         <h5>Business hours</h5>
 
                         <ul>
-                            <div>
-                                <li>Monday - Friday</li>
-                                <li>8:00 am - 7:00 pm</li>
-                            </div>
-                            <div>
-                                <li>Saturday</li>
-                                <li>8:00 am - 12:00 pm</li>                        
-                            </div>
-                            <div>
-                                <li>Sunday</li>
-                                <li className={ styles.lastLi }>Closed</li>                        
-                            </div>       
+                            <li>
+                                <span>Monday - Friday</span>
+                                <span>8:00 am - 7:00 pm</span>
+                            </li>
+                            <li>
+                                <span>Saturday</span>
+                                <span>8:00 am - 12:00 pm</span>                        
+                            </li>
+                            <li>
+                                <span>Sunday</span>
+                                <span className={ styles.lastSpan }>Closed</span>                        
+                            </li>
                         </ul>
-        
+
                     </div>
-                
+
                 </div>
 
             </div>
-                
+
         </Fragment>
 
     );

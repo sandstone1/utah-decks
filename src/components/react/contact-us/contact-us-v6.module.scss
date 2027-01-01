@@ -289,7 +289,7 @@
 
                 text-align : left;
 
-                opacity : 0; // needed for the animation
+                // opacity : 0; // needed for the animation
 
                 @media all and ( max-width : $bp-480 ) {
 
@@ -356,7 +356,7 @@
                 // background-color : var( --yellow-120 );
                 // background-color : var( --yellow-110 ); // second best
 
-                opacity : 0; // needed for the animation
+                // opacity : 0; // needed for the animation
 
             } // end of container > div1 > div2 > div1
 
@@ -401,7 +401,7 @@
                 // background : var( --green-10 );
                 background : var( --blue-54 );
 
-                opacity : 0; // needed for the animation
+                // opacity : 0; // needed for the animation
 
                 > h3 {
 

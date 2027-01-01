@@ -240,7 +240,7 @@
             align-items           : center;
             grid-gap              : 0 4.0rem;
             grid-template-areas   : "div h5"
-                                    "div  a";
+                                    "div ul";
 
             padding : 0 0 0 0;
 
@@ -252,7 +252,7 @@
                 grid-gap              : 0 0;
                 grid-template-areas   : "div"
                                         " h5"
-                                        "  a";
+                                        " ul";
 
             } // end of container > div3 > div3 > bp-620
 
@@ -283,86 +283,70 @@
 
                     margin : 2.0rem 0 1.0rem 0;
      
-                 } // end of container > div3 > div3 > bp-620
+                 } // end of container > div3 > div3 > h5 > bp-620
 
             } // end of container > div3 > div3 > h5
 
             > ul {
 
+                // parent
+                grid-area : ul;
+
                 align-self : start;
 
-                > div {
+                > li {
 
                     display         : flex;
                     justify-content : space-between;
-
-                    @media all and ( max-width : $bp-1728 ) {
-
-                        // display : grid;
-        
-                    } // end of container div3 > div3 > picture > bp-1728
-
-                    @media all and ( max-width : $bp-1280 ) {
-
-                        display : flex;
-        
-                    } // end of container div3 > div3 > picture > bp-1280
 
                     @media all and ( max-width : $bp-620 ) {
 
                         display : grid;
         
-                    } // end of container div3 > div3 > picture > bp-620
+                    } // end of container div3 > div3 > ul > li > bp-620
 
-                    > li {
+                    > span {
             
                         @include text-base-dark;
             
                         font-size : 1.75rem;
             
-                    } // end of container > div3 > div3 > ul > div > li
+                    } // end of container > div3 > div3 > ul > li > span
             
-                    > li:nth-child( 1 ), li:nth-child( 2 ) {
+                    > span:nth-child( 1 ), span:nth-child( 2 ) {
             
                        margin : 0 0 1.0rem 0;
             
-                    } // end of container > div3 > div3 > ul > div > li1, li2
+                    } // end of container > div3 > div3 > ul > li > span1, span2
 
-                    .lastLi {
+                    .lastSpan {
 
                         margin : 0 !important;
 
-                    } // end of container > div3 > div3 > ul > div > .lastLi
+                    } // end of container > div3 > div3 > ul > li > .lastSpan
 
-                } // end of container > div3 > div3 > ul > div
+                } // end of container > div3 > div3 > ul > li
 
-                > div:nth-child( 1 ),  div:nth-child( 2 ) {
+                > li:nth-child( 1 ),  li:nth-child( 2 ) {
 
                     margin : 0 0 1.0rem 0;
 
                     border-bottom : 0.1rem solid var( --gray-340 );
 
-                    @media all and ( max-width : $bp-1728 ) {
-
-                        // make sure the border only stretches as far as the content
-                        // width : fit-content;
-        
-                    } // end of container div3 > div3 > ul > div1, div2 > bp-1728
-
                     @media all and ( max-width : $bp-1280 ) {
 
                         width : 100%;
         
-                    } // end of container div3 > div3 > ul > div1, div2 > bp-1280
+                    } // end of container div3 > div3 > ul > li1, li2 > bp-1280
 
                     @media all and ( max-width : $bp-620 ) {
 
                         // make sure the border only stretches as far as the content
                         width : fit-content;
         
-                    } // end of container div3 > div3 > ul > div1, div2 > bp-620
+                    } // end of container div3 > div3 > ul > li1, li2 > bp-620
 
-                } // end of container > div3 > div3 > ul > div1, div2
+                } // end of container > div3 > div3 > ul > li1, li2
             
             } // end of container > div3 > div3 > ul
 
