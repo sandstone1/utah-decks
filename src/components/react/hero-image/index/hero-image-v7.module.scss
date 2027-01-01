@@ -1016,17 +1016,17 @@
         gap             : 0 4.0rem;
 
         // z-index : 1; // needed in order to appear on top
-        width   : min( 100.0rem, 100% ); // browser will select the smaller of 100.0rem or 100%
-        margin  : 4.0rem 0 0 0;
+        width  : min( 100.0rem, 100% ); // browser will select the smaller of 100.0rem or 100%
+        margin : 4.0rem 0 0 0;
 
-        @media all and ( max-width : $bp-620 ) {
+        @media all and ( max-width : 664px ) {
 
             display       : grid;
             align-content : center;
             justify-items : center;
             gap           : 4.0rem 0;
     
-        } // end of container > div2 > bp-620
+        } // end of container > div3 > 664px
 
         > div:nth-child( 1 ) {
     

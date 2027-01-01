@@ -1,8 +1,6 @@
 
 
 
-// import in the Font Awesome calendar check icon
-import { FaRegCalendarCheck } from "react-icons/fa6";
 // import in the Material Design phone icon
 import { MdOutlinePhoneAndroid } from "react-icons/md";
 // import in the Bootstrap shield icon
