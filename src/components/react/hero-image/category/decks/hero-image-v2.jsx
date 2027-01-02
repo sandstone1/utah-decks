@@ -2,8 +2,8 @@
 
 
 
-// import in the Fragment, useEffect, useRef and useState hooks
-import { Fragment, useEffect, useRef, useState } from 'react';
+// import in the Fragment, useEffect and useRef hooks
+import { Fragment, useEffect, useRef } from 'react';
 // import in the gsap, ScrollTrigger, SplitText and CustomEase
 import { 
     gsap,
@@ -204,44 +204,11 @@ export default function HeroImageComponent() {
 
             if (
                 isMobile &&
-                div1Ref.current &&
-                div2Ref.current
+                div1Ref.current
             ) {
 
-                // get the first hero h1
-                const firstHeroH1Text = SplitText.create( '.first-hero-h1', { 
-                    type      : 'lines, words, chars',
-                    smartWrap : true
-                } );
-                // get the first hero h5
-                const firstHeroH5Text = SplitText.create( '.first-hero-h5', { 
-                    type      : 'lines, words, chars',
-                    smartWrap : true
-                } );
-
-                gsap.timeline( { delay : 0.70 } ) // 0.70 gives the mobile device time to settle before displaying the animation
-                    .from( firstHeroH1Text.words, 
-                    {
-                        opacity  : 0,
-                        duration : 1.8,
-                        delay    : 0.0,
-                        stagger  : 0.05,
-                        x        : -140,
-                        ease     : 'elastic.out( 1.2, 0.75 )'          
-                    } 
-                ),
-
-                gsap.from( firstHeroH5Text.words,
-                    { 
-                        opacity  : 0,
-                        duration : 1.8,
-                        delay    : 0.0,
-                        stagger  : 0.015,
-                        x        : -140,
-                        ease     : 'elastic.out( 1.2, 0.75 )'
-                    },
-                '-=1.60' ) // start 1.30s before the h2 animation ends and remember, use this
-                // number as our delay
+                // on mobile, the hero h1 and h5 are not animated so they show right away
+                // ( the h1 / h5 are the largest text on screen, so this keeps LCP fast )
 
             } // end of if ()
 
@@ -251,8 +218,7 @@ export default function HeroImageComponent() {
 
             else if ( 
                 is1376 &&
-                div1Ref.current &&
-                div2Ref.current
+                div1Ref.current
             ) {
 
                 // ==============================
@@ -312,16 +278,6 @@ export default function HeroImageComponent() {
                 } );
                 // get the first hero h5
                 const firstHeroH5Text = SplitText.create( '.first-hero-h5', { 
-                    type      : 'lines, words, chars',
-                    smartWrap : true
-                } );
-                // get the second hero h2
-                const secondHeroH2Text = SplitText.create( '.second-hero-h2', { 
-                    type      : 'lines, words, chars',
-                    smartWrap : true
-                } );
-                // get the second hero h5
-                const secondHeroH5Text = SplitText.create( '.second-hero-h5', { 
                     type      : 'lines, words, chars',
                     smartWrap : true
                 } );
@@ -520,7 +476,7 @@ export default function HeroImageComponent() {
                         </h5>
 
                     </div>
-                
+
                 </div>
 
                 {
