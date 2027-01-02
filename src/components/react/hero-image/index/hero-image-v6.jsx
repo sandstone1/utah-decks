@@ -360,27 +360,26 @@ export default function HeroImageComponent() {
 
                 gsap.timeline( { delay : 0.70 } ) // 0.70 gives the mobile device time to settle before displaying the animation
                     .from( firstHeroH1Text.words, 
-                    {
-                        opacity  : 0,
-                        duration : 1.8,
-                        delay    : 0.0,
-                        stagger  : 0.05,
-                        x        : -140,
-                        ease     : 'elastic.out( 1.2, 0.75 )'          
-                    } 
-                ),
-
-                gsap.from( firstHeroH5Text.words,
-                    { 
-                        opacity  : 0,
-                        duration : 1.8,
-                        delay    : 0.0,
-                        stagger  : 0.015,
-                        x        : -140,
-                        ease     : 'elastic.out( 1.2, 0.75 )'
-                    },
-                '-=1.60' ), // start 1.30s before the h2 animation ends and remember, use this
-                // number as our delay
+                        {
+                            opacity  : 0,
+                            duration : 1.8,
+                            delay    : 0.0,
+                            stagger  : 0.05,
+                            x        : -140,
+                            ease     : 'elastic.out( 1.2, 0.75 )'          
+                        }
+                    )
+                    .from( firstHeroH5Text.words,
+                        { 
+                            opacity  : 0,
+                            duration : 1.8,
+                            delay    : 0.0,
+                            stagger  : 0.015,
+                            x        : -140,
+                            ease     : 'elastic.out( 1.2, 0.75 )'
+                        },
+                    '-=1.60' ); // start 1.30s before the h2 animation ends and remember, use this
+                    // number as our delay
 
                 timeoutId = setTimeout( () => {
 
@@ -463,26 +462,26 @@ export default function HeroImageComponent() {
 
                 gsap.timeline( { delay : 0.70 } ) // 0.70 gives the mobile device time to settle before displaying the animation
                     .from( firstHeroH1Text.words, 
-                    {
-                        opacity  : 0,
-                        duration : 1.8,
-                        delay    : 0.0,
-                        stagger  : 0.05,
-                        x        : -125,
-                        ease     : 'elastic.out( 1.4, 0.70 )'
-                    } 
-                ),
-                gsap.from( firstHeroH5Text.words,
-                    {
-                        opacity  : 0,
-                        duration : 1.8,
-                        delay    : 0.0,
-                        stagger  : 0.05,
-                        x        : -125,
-                        ease     : 'elastic.out( 1.4, 0.70 )'
-                    },
-                '-=1.40' ), // start 2.20s before the h2 animation ends and remember, use this
-                // number as our delay
+                        {
+                            opacity  : 0,
+                            duration : 1.8,
+                            delay    : 0.0,
+                            stagger  : 0.05,
+                            x        : -125,
+                            ease     : 'elastic.out( 1.4, 0.70 )'
+                        } 
+                    )
+                    .from( firstHeroH5Text.words,
+                        {
+                            opacity  : 0,
+                            duration : 1.8,
+                            delay    : 0.0,
+                            stagger  : 0.05,
+                            x        : -125,
+                            ease     : 'elastic.out( 1.4, 0.70 )'
+                        },
+                    '-=1.40' ); // start 2.20s before the h2 animation ends and remember, use this
+                    // number as our delay
 
                 timeoutId = setTimeout( () => {
 

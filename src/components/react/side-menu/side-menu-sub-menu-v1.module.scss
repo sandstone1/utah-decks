@@ -339,14 +339,50 @@
 
             position : relative;
 
-            > a {
+            > button {
 
                 // children
-                display     : flex;
+                display     : inline-flex;
                 align-items : center;
-
+                width       : 25.0rem; // add some extra spacing for touch events
                 // add some spacing between the anchor tag and the svg chevron
-                padding : 1.5rem 1.0rem 1.5rem 0; // needed for animation
+                // height      : 55.36px;
+                padding     : 1.5rem 2.2rem 1.5rem 0; // match a element padding above
+
+                // keep the size for border-bottom at 0.1px and not 0.1rem otherwise the
+                // border will tend to disappear as the viewport shrinks
+                border-bottom : 1px inset rgba( 255, 255, 255, .15 );
+                border-top    : none;
+                border-right  : none;
+                border-left   : none;
+
+                // match a element styling above
+                font-family    : var( --font-primary-5 );
+                font-size      : 1.85rem;
+                font-weight    : 400;
+                color          : var( --white );
+                letter-spacing : 0.5px;
+                line-height    : inherit; // fix part 1 and this makes the button the same
+                // height as the other anchor elements
+
+                background : none;
+
+                transition : all 0.2s ease-out;
+
+                @media all and ( max-width : $bp-1032 ) {
+
+                    font-size : 1.90rem; // 1.90rem or 1.71rem looked better than 1.85rem or
+                    // 1.665rem on smaller screens 
+            
+                } // end of container > div1 > ul > li > button > bp-1032
+
+                > span {
+
+                    display : flex; // fix part 2 and this makes the button the same
+                    // height as the other anchor elements ( this removes the gap created
+                    // by the hammer when using inline-flex )
+
+                } // end of container > div1 > ul > li > button > bp-1032
 
                 // ==============================
                 // chevron
@@ -362,7 +398,7 @@
 
                     transition : transform 200ms ease-out;
 
-                } // end of container > ul > .sideMenuContainerServices > a > .chevron
+                } // end of container > ul > .sideMenuContainerServices > button > .chevron
                 
                 > .chevronOpen {
 
@@ -375,16 +411,68 @@
                     transform  : rotate( 180deg );
                     transition : transform 200ms ease-out;
 
-                } // end of container > ul > .sideMenuContainerServices > a > .chevronOpen
+                } // end of container > ul > .sideMenuContainerServices > button > .chevronOpen
 
-            } // end of container > ul > .sideMenuContainerServices > a
+                // ==============================
+                // although we don't need the display key value pair above or the
+                // padding key value pair above or the transition key value pair above
+                // or the &:hover for this app, we will keep all this here for reference
+                // purposes or future use cases
+                // ==============================
 
-            > a.subMenuOpen {
+                // hover selector for the anchor tabs
+                &:hover {
+
+                    border-radius : 6px;
+
+                    background-color : rgba( 255, 255, 255, 0.05 );
+
+                    cursor : pointer;
+
+                    // move the background color up just a little to add a nice hoover effect
+                    transform: translate3d( 0, -3px, 0 );
+
+                    // remove the animation effect for screen sizes under 1376 pixels
+                    @media all and ( max-width : $bp-1376 ) {
+
+                        background-color : inherit;
+
+                        transform: none;
+                
+                    } // end of container > ul > .sideMenuContainerServices > &:hover > bp-1376
+
+                } // end of container > ul > .sideMenuContainerServices > &:hover
+
+                // active, focus selectors for the anchor tabs
+                &:active, &:focus {
+
+                    // on mobile devices, safari was putting a think white background around
+                    // my clicks and " outline : none; " is my attempt to not show any browser
+                    // outline on a click event
+                    outline : 0;
+
+                    // on mobile devices, safari was putting a think white background around
+                    // my clicks and I found the answer on how to solve this problem from
+                    // stackoverflow :
+                    // " https://stackoverflow.com/questions/69594393/tapping-links-in-ios-safari-shows-a-thick-white-border-around-element-how-to-g "
+                    background-color : transparent;
+
+                    // on mobile devices, safari was putting a think white background around
+                    // my clicks and I found the answer on how to solve this problem from
+                    // stackoverflow :
+                    // " https://stackoverflow.com/questions/9784350/mobile-safari-tap-and-hold-a-link-it-will-show-a-gray-shadow-how-to-disable-it?rq=3 "
+                    -webkit-tap-highlight-color : rgba( 0, 0, 0, 0 );
+                
+                } // end of container > ul > .sideMenuContainerServices > &:active, &:focus
+
+            } // end of container > ul > .sideMenuContainerServices > button
+
+            > button.subMenuOpen {
 
                 // hide the border without removing it, so nothing shifts
                 border-bottom-color : transparent;
 
-            } // end of container > ul > .sideMenuContainerServices > a.subMenuOpen
+            } // end of container > ul > .sideMenuContainerServices > button.subMenuOpen
 
             // ==============================
             // sub menu

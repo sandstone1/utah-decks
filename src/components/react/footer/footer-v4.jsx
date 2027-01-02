@@ -252,15 +252,9 @@ export default function Footer() {
                         <div>
 
                             <ul>
-                                <div>
-                                    <li>Monday - Friday: 8:00 am - 7:00 pm</li>
-                                </div>
-                                <div>
-                                    <li>Saturday: 8:00 am - 12:00 pm</li>
-                                </div>
-                                <div>
-                                    <li>Sunday: Closed</li>
-                                </div>                
+                                <li>Monday - Friday: 8:00 am - 7:00 pm</li>
+                                <li>Saturday: 8:00 am - 12:00 pm</li>
+                                <li>Sunday: Closed</li>
                             </ul>
 
                         </div>

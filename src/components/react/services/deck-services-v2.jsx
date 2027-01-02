@@ -1012,8 +1012,8 @@ export default function DeckServicesComponent() {
                         <div>
 
                             <a href="/decks/deck-builder">
-                                <span data-content="Learn more" aria-hidden="true"></span>
-                                Learn more
+                                <span data-content="Learn about deck building" aria-hidden="true"></span>
+                                Learn more about deck building
                             </a>
                             <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
                                 <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"></path>
@@ -1088,8 +1088,8 @@ export default function DeckServicesComponent() {
                         <div>
 
                             <a href="/decks/deck-repair">
-                                <span data-content="Learn more" aria-hidden="true"></span>
-                                Learn more
+                                <span data-content="Learn about deck repair" aria-hidden="true"></span>
+                                Learn more about deck repair
                             </a>
                             <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
                                 <path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"></path>

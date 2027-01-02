@@ -1425,6 +1425,7 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
 
                     <li>
                         <a
+                            href="/"
                             onClick={ async ( e)  => 
                                 {
                                     e.preventDefault(); // stop the browser from navigating immediately
@@ -1466,12 +1467,13 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
                                 // ==============================
                             */
                         }
-                        <a
+                        <button
+                            type="button"
                             className={ isServicesOpen ? styles.subMenuOpen : '' }
                             onClick={ () => setIsServicesOpen( !isServicesOpen ) }
                         >
                             <span>
-                                <FaHammer style={ { verticalAlign : '-3.5px', fontSize : '2.4rem', marginRight : '2.0rem' } } />
+                                <FaHammer style={ { fontSize : '2.4rem', marginRight : '2.0rem' } } />
                             </span>
                             Services
 
@@ -1489,7 +1491,7 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
                                 <path d="M4 6l4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
                             </svg>
 
-                        </a>
+                        </button>
 
                         {
                             /*
@@ -1505,6 +1507,7 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
                                 <div>
 
                                     <a
+                                        href="/decks"
                                         onClick={ async ( e)  => 
                                             {
                                                 e.preventDefault(); // stop the browser from navigating immediately
@@ -1535,6 +1538,7 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
                                     </a>
 
                                     <a
+                                        href="/pergolas"
                                         onClick={ async ( e)  => 
                                             {
                                                 e.preventDefault(); // stop the browser from navigating immediately
@@ -1601,6 +1605,7 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
 
                     <li>
                         <a
+                            href="/request-service"
                             onClick={ async ( e)  => 
                                 {
                                     e.preventDefault(); // stop the browser from navigating immediately
@@ -1633,6 +1638,7 @@ export default function SideMenuComponent( { resetShowSideMenu, showSideMenu } )
 
                     <li>
                         <a
+                            href="/get-started"
                             onClick={ async ( e)  => 
                                 {
                                     e.preventDefault(); // stop the browser from navigating immediately

@@ -349,6 +349,9 @@ export default function NavComponent() {
                         >
 
                             <a
+                                role="button" // this removes Lighthouse warning since Google
+                                // doesn't like links that don't go anywhere
+
                                 // className={ isServicesOpen ? styles.servicesActive : '' } // this keep the underline
                                 // in place even after my cursor leaves the a element area but once my modal is
                                 // removed then the underline slides off
@@ -577,6 +580,8 @@ export default function NavComponent() {
                             ref={ hamburgerMenuRef }
                         >
                             <a
+                                role="button" // this removes Lighthouse warning since Google
+                                // doesn't like links that don't go anywhere
                                 onClick={ ( e ) =>
                                     {
                                         // in order to stop the showSideMenu state from propagating
